@@ -108,6 +108,12 @@ def main():
     rules, compiled, digest = screen1.load_rules(RULES)
     failures = []
 
+    # Fixed examples independent of the rules vocabulary.
+    for title, expected in [("Gramicidin-S", "keep"), ("Gramicidin D", "exclude")]:
+        actual = screen1.decide({"title": title, "year": 1989}, rules, compiled)[0]
+        if actual != expected:
+            failures.append(f"{title}: {actual} instead of {expected}")
+
     for rec in RECORDS:
         want = rec["_expect"]
         decision, reason, matched, population, compound = screen1.decide(
@@ -181,6 +187,14 @@ def main():
         m2 = json.loads((runs / s2["run_id"] / "manifest.json").read_text())
         if m2.get("follows_run") != summary["run_id"]:
             failures.append("manifest does not link to the preceding run")
+
+        try:
+            screen1.run(idx, RULES, runs_dir=runs, follows=s2["run_id"])
+        except ValueError as err:
+            if "sample cannot" not in str(err):
+                raise
+        else:
+            failures.append("sample accepted as complete baseline")
 
         # The complete run's decision log must be untouched by the sample run.
         dec_after = (run_dir / "decisions.csv").read_text().strip().splitlines()

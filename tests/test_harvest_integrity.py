@@ -235,14 +235,19 @@ def t_result_set_changes(mod):
         out, result, err, _ = run_harvest(mod, FakeNCBI(["99","10","11","12","13"]), tmp)
         if err or result != (4,4) or sorted(index_pmids(out)) != ["10","11","12","13"]:
             return False, f"wrong resumed set: {err}"
-        return not Path(str(out)+".missing.json").exists(), "exact frozen set recovered"
+        if Path(str(out)+".missing.json").exists():
+            return False, "stale missing report survives recovery"
+        return True, "exact frozen set recovered"
 
 
 def t_partitions(mod):
+    intervals = []
     class Years(FakeNCBI):
         def _esearch(self, params):
             if int(params["retmax"]) > 2:
                 raise AssertionError("oversized search")
+            if params["retmax"]:
+                intervals.append((params["mindate"], params["maxdate"]))
             self.ids = (["1","2"] if params.get("maxdate") == "1979" else
                         ["3"] if params.get("mindate") == "1980" else ["1","2","3"])
             return super()._esearch(params)
@@ -251,6 +256,8 @@ def t_partitions(mod):
         try:
             mod.ESEARCH_PAGE = 2
             out, result, err, _ = run_harvest(mod, Years([]), tmp, mindate="1979")
+            if intervals != [("1979","1979"), ("1980","1980")]:
+                return False, f"expected year partitions, saw {intervals}"
             return not err and result == (3,3) and index_pmids(out) == ["1","2","3"], str(err or "bounded union")
         finally:
             mod.ESEARCH_PAGE = old
@@ -259,7 +266,9 @@ def t_partitions(mod):
 def t_book(mod):
     records, bad = mod.parse_batch(wrap("<PubmedBookArticle><BookDocument><PMID>77</PMID>"
         "<Book><BookTitle>Book</BookTitle></Book></BookDocument></PubmedBookArticle>"))
-    return not bad and records[0]["title"] == "Book" and records[0]["pmid"] == "77", "book indexed"
+    if bad or not records or records[0]["title"] != "Book" or records[0]["pmid"] != "77":
+        return False, "book missing or malformed"
+    return True, "book indexed"
 
 
 def t_digest(mod):
@@ -274,7 +283,9 @@ def t_digest(mod):
         with gzip.open(frozen,"wt") as fh:
             json.dump(data, fh)
         _, _, err, _ = run_harvest(mod, FakeNCBI([]), tmp)
-        return isinstance(err, mod.HarvestError) and "digest" in str(err), "changed membership detected"
+        if not isinstance(err, mod.HarvestError) or "digest" not in str(err):
+            return False, f"no digest failure: {err}"
+        return True, "changed membership detected"
 
 
 def t_truncated_output(mod):

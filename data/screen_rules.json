@@ -1,6 +1,6 @@
 {
-  "version": "2.0",
-  "note": "Pass-1 structural screening rules. Recall-first: a record is only excluded on an explicit signal, and every exclusion is recorded with its reason. Edit this file rather than the script, so a rerun is checkable against a named rules version. Protection is evaluated BEFORE the publication window, so a tracked compound is never excluded by any rule; an out-of-window protected record is kept and marked as an out-of-window control rather than entering the review population.",
+  "version": "2.1",
+  "note": "Pass-1 structural screening rules. Recall-first: a record is only excluded on an explicit signal, and every exclusion is recorded with its reason. Edit this file rather than the script, so a rerun is checkable against a named rules version. Protection is evaluated BEFORE the publication window, so a recognized alias is retained for manual identification; an out-of-window protected record is kept and marked as an out-of-window control rather than entering the review population.",
   "changelog": [
     {
       "version": "1.0",
@@ -11,6 +11,11 @@
       "version": "2.0",
       "date": "2026-12-22",
       "change": "Protection moved ahead of the window check, resolving the contradiction between the protocol's promise that a tracked compound is never excluded and the code's ordering. never_exclude_compounds replaced by compound_identity, an explicit name-to-terms map, so protection is validated behaviourally per compound instead of by substring overlap."
+    },
+    {
+      "version": "2.1",
+      "date": "2026-12-22",
+      "change": "Recognize hyphenated Gramicidin-S. Alias matches are review leads, not confirmed identities."
     }
   ],
   "window": {
@@ -175,7 +180,8 @@
     ],
     "Gramicidin S": [
       "gramicidin s",
-      "gramicidin soviet"
+      "gramicidin soviet",
+      "gramicidin-s"
     ],
     "Negamycin": [
       "negamycin"

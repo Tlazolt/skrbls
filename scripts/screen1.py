@@ -224,6 +224,12 @@ def run(index_path, rules_path=DEFAULT_RULES, runs_dir=RUNS_DIR, sample=None,
     if sample is not None and sample <= 0:
         raise ValueError("sample must be positive")
     revision = code_revision()
+    if follows and not sample:
+        if Path(follows).name != follows or not follows:
+            raise ValueError("invalid predecessor ID")
+        prior = json.loads((Path(runs_dir) / follows / "manifest.json").read_text())
+        if prior.get("is_sample") is not False:
+            raise ValueError("a sample cannot be the baseline for a complete run")
     run_id, out_dir = make_run_dir(digest, sample, runs_dir)
     rec_dir = out_dir / "records"
 
