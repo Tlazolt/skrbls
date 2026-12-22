@@ -215,51 +215,66 @@ def t_duplicate_identifiers(mod):
 def t_mindate_in_resume_key(mod):
     """Changing the lower date bound must not reuse an incompatible checkpoint."""
     with tempfile.TemporaryDirectory() as tmp:
-        mod.fetch = FakeNCBI(["1", "2"])
-        mod.Throttle.wait = lambda self: None
-        out = Path(tmp) / "idx.jsonl.gz"
-        buf = io.StringIO()
-        with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(buf):
-            mod.harvest("term", out, mindate="1909", maxdate="1980")
-            # Same term and maxdate, different mindate: a different result set.
-            mod.fetch = FakeNCBI(["7", "8", "9"])
-            try:
-                mod.harvest("term", out, mindate="1950", maxdate="1980")
-            except BaseException:              # noqa: BLE001
-                pass
-        got = set(index_pmids(out))
-        if got == {"1", "2"}:
-            return False, ("reused the checkpoint from the 1909 run and fetched "
-                           "nothing for the 1950 run")
-        if not {"7", "8", "9"} <= got:
-            return False, f"did not fetch the new result set; index holds {sorted(got)}"
-        return True, "detected the changed mindate and re-ran the search"
+        out, _, err, _ = run_harvest(mod, FakeNCBI(["1","2"]), tmp, mindate="1909")
+        if err:
+            raise err
+        for kw in (dict(mindate="1950"), dict(mindate="1909", limit=1)):
+            _, _, err, _ = run_harvest(mod, FakeNCBI(["7","8","9"]), tmp, **kw)
+            if not isinstance(err, mod.HarvestError) or "different query" not in str(err):
+                return False, f"incompatible resume not rejected: {err}"
+            if index_pmids(out) != ["1","2"]:
+                return False, "mixed outputs"
+        return True, "changed dates and limits leave the original index intact"
 
 
 def t_result_set_changes(mod):
-    """A result set that changes between sessions must not shift the offsets."""
     with tempfile.TemporaryDirectory() as tmp:
-        mod.fetch = FakeNCBI(["10", "11", "12", "13"], drop=["12", "13"])
-        mod.Throttle.wait = lambda self: None
-        out = Path(tmp) / "idx.jsonl.gz"
-        buf = io.StringIO()
-        with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(buf):
-            try:
-                mod.harvest("term", out, maxdate="1980", batch=2)
-            except BaseException:              # noqa: BLE001
-                pass
-            # PubMed is reindexed: a new record appears at the front.
-            mod.fetch = FakeNCBI(["99", "10", "11", "12", "13"])
-            try:
-                mod.harvest("term", out, maxdate="1980", batch=2)
-            except BaseException:              # noqa: BLE001
-                pass
-        got = set(index_pmids(out))
-        if not {"12", "13"} <= got:
-            return False, (f"resume after a membership change did not fetch the "
-                           f"records it had missed; index holds {sorted(got)}")
-        return True, ("resumed by identifier, so the records missed in session 1 "
-                      "were still fetched after the set changed")
+        out, _, err, _ = run_harvest(mod, FakeNCBI(["10","11","12","13"], drop=["12","13"]), tmp)
+        if not isinstance(err, mod.HarvestError) or "INCOMPLETE" not in str(err):
+            return False, "expected an incomplete initial batch"
+        out, result, err, _ = run_harvest(mod, FakeNCBI(["99","10","11","12","13"]), tmp)
+        if err or result != (4,4) or sorted(index_pmids(out)) != ["10","11","12","13"]:
+            return False, f"wrong resumed set: {err}"
+        return not Path(str(out)+".missing.json").exists(), "exact frozen set recovered"
+
+
+def t_partitions(mod):
+    class Years(FakeNCBI):
+        def _esearch(self, params):
+            if int(params["retmax"]) > 2:
+                raise AssertionError("oversized search")
+            self.ids = (["1","2"] if params.get("maxdate") == "1979" else
+                        ["3"] if params.get("mindate") == "1980" else ["1","2","3"])
+            return super()._esearch(params)
+    with tempfile.TemporaryDirectory() as tmp:
+        old = mod.ESEARCH_PAGE
+        try:
+            mod.ESEARCH_PAGE = 2
+            out, result, err, _ = run_harvest(mod, Years([]), tmp, mindate="1979")
+            return not err and result == (3,3) and index_pmids(out) == ["1","2","3"], str(err or "bounded union")
+        finally:
+            mod.ESEARCH_PAGE = old
+
+
+def t_book(mod):
+    records, bad = mod.parse_batch(wrap("<PubmedBookArticle><BookDocument><PMID>77</PMID>"
+        "<Book><BookTitle>Book</BookTitle></Book></BookDocument></PubmedBookArticle>"))
+    return not bad and records[0]["title"] == "Book" and records[0]["pmid"] == "77", "book indexed"
+
+
+def t_digest(mod):
+    with tempfile.TemporaryDirectory() as tmp:
+        path, _, err, _ = run_harvest(mod, FakeNCBI(["1","2"]), tmp)
+        if err:
+            raise err
+        frozen = str(path)+".ids.json.gz"
+        with gzip.open(frozen,"rt") as fh:
+            data = json.load(fh)
+        data["ids"][0] = "9"
+        with gzip.open(frozen,"wt") as fh:
+            json.dump(data, fh)
+        _, _, err, _ = run_harvest(mod, FakeNCBI([]), tmp)
+        return isinstance(err, mod.HarvestError) and "digest" in str(err), "changed membership detected"
 
 
 def t_truncated_output(mod):
@@ -304,9 +319,9 @@ def t_checkpoint_disagreement(mod):
 def t_short_id_list(mod):
     """ESearch returning fewer IDs than Count must not look like a small corpus."""
     with tempfile.TemporaryDirectory() as tmp:
-        fake = FakeNCBI(["1", "2"], mode="esearch_short", count_override=50_000)
+        fake = FakeNCBI(["1", "2"], mode="esearch_short", count_override=50)
         out, result, err, log = run_harvest(mod, fake, tmp)
-        if err is None:
+        if not isinstance(err, mod.HarvestError) or "short" not in str(err):
             return False, "accepted a short ID list as the whole result set"
         return True, "refused to treat a short ID list as complete"
 
@@ -337,6 +352,9 @@ def t_happy_path(mod):
 
 
 TESTS = [
+    ("bounded dates", t_partitions, False),
+    ("book record", t_book, False),
+    ("frozen membership", t_digest, False),
     ("empty EFetch response",            t_empty_response,        True),
     ("partial batch",                    t_partial_response,      True),
     ("API error inside valid XML",       t_api_error_in_valid_xml, True),

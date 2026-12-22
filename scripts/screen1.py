@@ -112,8 +112,7 @@ def load_rules(path):
 def haystack(rec):
     """Everything a pass-1 rule may look at: title, abstract, MeSH, journal.
 
-    For a pre-1966 record this is the title, the MeSH terms and the journal, and
-    nothing else. That is the whole machine-readable record.
+    Use available fields regardless of publication date.
     """
     parts = [rec.get("title") or "", rec.get("abstract") or "", rec.get("journal") or ""]
     parts.extend(rec.get("mesh") or [])
@@ -197,6 +196,8 @@ def code_revision():
         rev = out.stdout.strip() if out.returncode == 0 else ""
         dirty = subprocess.run(["git", "status", "--porcelain"], cwd=str(ROOT),
                                capture_output=True, text=True, timeout=10)
+        if dirty.returncode:
+            return "unknown"
         return (rev + ("-dirty" if dirty.stdout.strip() else "")) or "unknown"
     except Exception:                                   # noqa: BLE001
         return "unknown"
@@ -220,6 +221,9 @@ def run(index_path, rules_path=DEFAULT_RULES, runs_dir=RUNS_DIR, sample=None,
     index_path = Path(index_path)
     rules_version = f"{rules['version']}+{digest}"
 
+    if sample is not None and sample <= 0:
+        raise ValueError("sample must be positive")
+    revision = code_revision()
     run_id, out_dir = make_run_dir(digest, sample, runs_dir)
     rec_dir = out_dir / "records"
 
@@ -319,7 +323,9 @@ def run(index_path, rules_path=DEFAULT_RULES, runs_dir=RUNS_DIR, sample=None,
             "sha256": hashlib.sha256(Path(rules_path).read_bytes()).hexdigest(),
             "digest_short": digest,
         },
-        "code_revision": code_revision(),
+        "code_revision": revision,
+        "screen_sha256": sha256_file(Path(__file__)),
+        "release_candidate": not sample and revision != "unknown" and not revision.endswith("-dirty"),
         "counts": {
             "total": total,
             "kept": counts["keep"],

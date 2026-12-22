@@ -15,7 +15,7 @@ HOW THIS AVOIDS LOSING RECORDS SILENTLY
 ---------------------------------------
 The harvest runs in two phases.
 
-Phase 1 freezes the result set. ESearch is paged once and every PMID is written
+Phase 1 freezes the result set. Large PubMed searches are split by publication date and every PMID is written
 to a sidecar `.ids.json.gz` with the query, the date bounds, the retrieval
 timestamp and a digest of the sorted ID list. Nothing is counted as retrieved
 until its PMID is on that list.
@@ -57,13 +57,9 @@ EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
 ROOT = Path(__file__).resolve().parent.parent
 TOOL = "skrbls-shelved-antibiotics"
 
-# Official NLM limits, checked against
-# https://www.nlm.nih.gov/dataguide/eutilities/utilities.html on 2026-12-22:
-#   ESearch retmax maximum 100,000 UIDs per request, page with retstart
-#   EFetch  retmax maximum  10,000 records per request, page with retstart
-# We stay well inside both. 200 records per EFetch keeps each XML response
-# small enough to parse and retry cheaply.
-ESEARCH_PAGE = 100_000
+# PubMed-specific limit across the entire query, including retstart.
+# https://ncbiinsights.ncbi.nlm.nih.gov/2022/09/13/updated-pubmed-eutilities/
+ESEARCH_PAGE = 10_000
 EFETCH_MAX = 10_000
 DEFAULT_BATCH = 200
 
@@ -169,9 +165,13 @@ def text_of(node):
 def parse_article(art):
     """One PubmedArticle element -> one index record."""
     cit = art.find("MedlineCitation")
-    if cit is None:
+    book = art.find("BookDocument")
+    if cit is None and book is None:
         return None
-    article = cit.find("Article")
+    if book is not None:
+        cit = article = book
+    else:
+        article = cit.find("Article")
 
     pmid = text_of(cit.find("PMID"))
 
@@ -183,6 +183,8 @@ def parse_article(art):
 
     year = None
     pubdate = article.find("./Journal/JournalIssue/PubDate") if article is not None else None
+    if book is not None:
+        pubdate = book.find("./Book/PubDate")
     if pubdate is not None:
         year = text_of(pubdate.find("Year"))
         if not year:
@@ -217,7 +219,7 @@ def parse_article(art):
         "pmid": pmid,
         "doi": ids.get("doi"),
         "pmc": ids.get("pmc"),
-        "title": text_of(article.find("ArticleTitle")) if article is not None else None,
+        "title": (text_of(article.find("ArticleTitle")) or text_of(article.find("./Book/BookTitle"))) if article is not None else None,
         "journal": text_of(article.find("./Journal/Title")) if article is not None else None,
         "year": int(year) if year and year.isdigit() else None,
         "languages": [l for l in languages if l],
@@ -266,7 +268,7 @@ def write_json_atomic(path, obj):
         raise
 
 
-def read_index(path):
+def read_index(path, retain=False):
     """Read an index, tolerating a truncated tail from an interrupted write.
 
     -> (pmids, good_lines, truncated). gzip raises on a short final member, and
@@ -290,8 +292,9 @@ def read_index(path):
                     truncated = True
                     break
                 pmids.append(str(rec["pmid"]))
-                good.append(line if line.endswith("\n") else line + "\n")
-    except (EOFError, gzip.BadGzipFile, OSError, zlib_error()):
+                if retain:
+                    good.append(line if line.endswith("\n") else line + "\n")
+    except (EOFError, gzip.BadGzipFile, UnicodeDecodeError, zlib_error()):
         truncated = True
     return pmids, good, truncated
 
@@ -304,7 +307,7 @@ def zlib_error():
 def rewrite_index(path, good_lines):
     """Rebuild an index from its known-good lines after a truncated write."""
     path = Path(path)
-    tmp = path.with_suffix(path.suffix + ".rebuild")
+    tmp = path.with_name(path.stem + ".rebuild" + path.suffix)
     with open_out(tmp, "w") as fh:
         for line in good_lines:
             fh.write(line)
@@ -321,49 +324,65 @@ def digest_ids(pmids):
 
 # ------------------------------------------------------------------- phase 1
 
-def search_ids(term, throttle, mindate=None, maxdate=None, limit=None):
-    """Resolve a query to the complete, frozen list of PMIDs."""
-    base = {"db": "pubmed", "term": term, "retmax": 0}
-    if mindate or maxdate:
-        base.update({"datetype": "pdat",
-                     "mindate": mindate or "1780",
-                     "maxdate": maxdate or "3000"})
+def count_of(root):
+    count = root.findtext("Count", "")
+    if not count.isdecimal():
+        raise HarvestError("invalid ESearch count")
+    return int(count)
 
-    root = parse_xml(fetch("esearch.fcgi", base, throttle), "esearch count")
-    total = int(root.findtext("Count") or 0)
+
+def search_ids(term, throttle, mindate=None, maxdate=None, limit=None, count_only=False):
+    """Reconcile the union against the original count before freezing it."""
+    def search(lo, hi, size):
+        params = {"db": "pubmed", "term": term, "retmax": size}
+        if lo or hi:
+            params.update(datetype="pdat", mindate=lo or "1780", maxdate=hi or "3000")
+        return parse_xml(fetch("esearch.fcgi", params, throttle), "esearch")
+
+    total = count_of(search(mindate, maxdate, 0))
     print(f"{total:,} records match")
-    if total == 0:
+    if count_only or not total:
         return total, []
 
-    want = min(total, limit) if limit else total
-    ids = []
-    while len(ids) < want:
-        page = {**base, "retstart": len(ids), "retmax": min(ESEARCH_PAGE, want - len(ids))}
-        root = parse_xml(fetch("esearch.fcgi", page, throttle),
-                         f"esearch page at {len(ids)}")
-        got = [e.text.strip() for e in root.findall("./IdList/Id") if e.text]
-        if not got:
-            raise HarvestError(
-                f"esearch returned no IDs at retstart={len(ids)} while expecting "
-                f"{want - len(ids):,} more. Refusing to treat a short ID list as complete.")
-        ids.extend(got)
-        print(f"  ids {len(ids):,}/{want:,}", flush=True)
+    def resolve(lo, hi, count, want):
+        if want <= ESEARCH_PAGE:
+            page = search(lo, hi, want)
+            ids = [(e.text or "").strip() for e in page.findall("./IdList/Id")]
+            if (count_of(page) != count or len(ids) != want or len(set(ids)) != want
+                    or any(not p.isdecimal() for p in ids)):
+                raise HarvestError("short, duplicate or changed ESearch ID list")
+            return ids
+        left, right = int(lo or 1780), int(hi or 3000)
+        if left >= right:
+            raise HarvestError("single year exceeds PubMed limit; refine search before freezing")
+        mid = (left + right) // 2
+        ids = {}
+        for a, b in [(str(left), str(mid)), (str(mid+1), str(right))]:
+            n = count_of(search(a, b, 0))
+            if n:
+                ids.update(dict.fromkeys(resolve(a, b, n, n)))
+        if len(ids) != count:
+            raise HarvestError("date union disagrees with ESearch count")
+        return list(ids)[:want]
 
-    unique = list(dict.fromkeys(ids))
-    if len(unique) != len(ids):
-        print(f"  note: ESearch returned {len(ids) - len(unique):,} duplicate ID(s); "
-              f"de-duplicated", file=sys.stderr)
-    if not limit and len(unique) != total:
-        print(f"  note: ESearch Count was {total:,} but {len(unique):,} unique IDs were "
-              f"returned. Using the IDs actually retrieved.", file=sys.stderr)
-    return total, unique
+    return total, resolve(mindate, maxdate, total, min(total, limit or total))
 
 
-# ------------------------------------------------------------------- phase 2
+def validated_ids(frozen):
+    ids = frozen["ids"]
+    expected = frozen["esearch_count"]
+    limit = frozen["query"].get("limit")
+    if (len(ids) != min(expected, limit or expected) or len(set(ids)) != len(ids)
+            or digest_ids(ids) != frozen["ids_digest"]):
+        raise HarvestError("invalid frozen list, size or digest")
+    return ids
+
 
 def harvest(term, out_path, mindate=None, maxdate=None, batch=DEFAULT_BATCH,
             limit=None, dry_run=False, throttle=None):
     """-> (total_matched, records_written). Raises HarvestError on data loss."""
+    if batch < 1 or (limit is not None and limit < 1):
+        raise HarvestError("batch and limit must be positive")
     if batch > EFETCH_MAX:
         raise HarvestError(f"batch {batch} exceeds the EFetch maximum of {EFETCH_MAX:,}")
     throttle = throttle or Throttle(10 if os.environ.get("NCBI_API_KEY") else 3)
@@ -375,7 +394,7 @@ def harvest(term, out_path, mindate=None, maxdate=None, batch=DEFAULT_BATCH,
     missing_path = Path(str(out_path) + ".missing.json")
 
     query_key = {"term": term, "db": "pubmed",
-                 "mindate": mindate, "maxdate": maxdate}
+                 "mindate": mindate, "maxdate": maxdate, "limit": limit}
 
     # ---- frozen ID list -------------------------------------------------
     frozen = None
@@ -383,13 +402,11 @@ def harvest(term, out_path, mindate=None, maxdate=None, batch=DEFAULT_BATCH,
         with gzip.open(ids_path, "rt", encoding="utf-8") as fh:
             frozen = json.load(fh)
         if frozen.get("query") != query_key:
-            print("frozen ID list is for a different query; re-running the search")
-            print(f"  stored: {frozen.get('query')}")
-            print(f"  wanted: {query_key}")
-            frozen = None
-
+            raise HarvestError("different query or limit; choose a new output path")
     if frozen is None:
-        total, ids = search_ids(term, throttle, mindate, maxdate, limit)
+        if not dry_run and out_path.exists():
+            raise HarvestError("index without frozen list; choose a new output path")
+        total, ids = search_ids(term, throttle, mindate, maxdate, limit, dry_run)
         if dry_run:
             print("dry run: counted only, nothing fetched")
             return total, 0
@@ -400,8 +417,10 @@ def harvest(term, out_path, mindate=None, maxdate=None, batch=DEFAULT_BATCH,
             "ids": ids,
             "ids_digest": digest_ids(ids),
         }
-        with gzip.open(ids_path, "wt", encoding="utf-8") as fh:
+        tmp = Path(str(ids_path) + ".tmp")
+        with gzip.open(tmp, "wt", encoding="utf-8") as fh:
             json.dump(frozen, fh)
+        os.replace(tmp, ids_path)
         print(f"froze {len(ids):,} PMIDs in {ids_path.name}")
     else:
         total = frozen["esearch_count"]
@@ -412,21 +431,21 @@ def harvest(term, out_path, mindate=None, maxdate=None, batch=DEFAULT_BATCH,
         print("dry run: counted only, nothing fetched")
         return total, 0
 
-    ids = [str(i) for i in frozen["ids"]]
+    ids = validated_ids(frozen)
     ids_digest = frozen["ids_digest"]
 
     # ---- reconcile the checkpoint against what is actually on disk -------
     written_pmids, good_lines, truncated = read_index(out_path)
     if truncated:
+        _, good_lines, _ = read_index(out_path, retain=True)
         print(f"output was truncated mid-write; rebuilding from "
               f"{len(good_lines):,} good line(s)", file=sys.stderr)
         rewrite_index(out_path, good_lines)
         written_pmids, good_lines, truncated = read_index(out_path)
 
     seen = set(written_pmids)
-    if len(seen) != len(written_pmids):
-        print(f"note: index held {len(written_pmids) - len(seen):,} duplicate "
-              f"record(s); they are counted once", file=sys.stderr)
+    if truncated or len(seen) != len(written_pmids) or seen.difference(ids):
+        raise HarvestError("corrupt, duplicate or foreign records in existing index")
 
     if state_path.exists():
         try:
@@ -463,6 +482,8 @@ def harvest(term, out_path, mindate=None, maxdate=None, batch=DEFAULT_BATCH,
                 returned |= {r["pmid"] for r in retry_records}
                 absent = [p for p in chunk if p not in returned]
 
+            if returned.difference(chunk):
+                raise HarvestError("unexpected PMID in EFetch response")
             for rec in records:
                 if rec["pmid"] in seen:
                     continue
@@ -491,8 +512,8 @@ def harvest(term, out_path, mindate=None, maxdate=None, batch=DEFAULT_BATCH,
 
     # ---- reconcile -------------------------------------------------------
     written = len(seen)
-    on_disk, _, _ = read_index(out_path)
-    if len(set(on_disk)) != written:
+    on_disk, _, damaged = read_index(out_path)
+    if damaged or set(on_disk) != seen or len(on_disk) != written:
         raise HarvestError(
             f"checkpoint and output disagree after the run: counted {written}, "
             f"the index holds {len(set(on_disk))}")
@@ -517,6 +538,7 @@ def harvest(term, out_path, mindate=None, maxdate=None, batch=DEFAULT_BATCH,
             f"INCOMPLETE: expected {len(ids):,} records, wrote {written:,}, "
             f"with nothing recorded as missing. Refusing to report success.")
 
+    missing_path.unlink(missing_ok=True)
     print(f"done: {written:,} records in {out_path}")
     print(f"complete: every one of the {len(ids):,} frozen PMIDs is in the index")
     return total, written
@@ -542,7 +564,7 @@ def verify(out_path, throttle=None):
     with gzip.open(ids_path, "rt", encoding="utf-8") as fh:
         frozen = json.load(fh)
 
-    ids = {str(i) for i in frozen["ids"]}
+    ids = set(validated_ids(frozen))
     on_disk, _, truncated = read_index(out_path)
     have = set(on_disk)
 
@@ -564,7 +586,7 @@ def verify(out_path, throttle=None):
                      "mindate": q.get("mindate") or "1780",
                      "maxdate": q.get("maxdate") or "3000"})
     root = parse_xml(fetch("esearch.fcgi", base, throttle), "esearch recount")
-    live = int(root.findtext("Count") or 0)
+    live = count_of(root)
     drift = live - frozen["esearch_count"]
     print(f"live count:   {live:,} (frozen at {frozen['esearch_count']:,}, "
           f"drift {drift:+,})")
@@ -573,7 +595,7 @@ def verify(out_path, throttle=None):
               "describes the frozen set, which is what the review is built on; "
               "report both numbers rather than silently re-harvesting.")
 
-    ok = not missing and not extra and not truncated
+    ok = not missing and not extra and not truncated and len(on_disk) == len(have)
     print("\nVERIFIED" if ok else "\nNOT VERIFIED")
     return 0 if ok else 1
 
@@ -609,7 +631,7 @@ def main():
         if args.verify:
             return verify(out)
         harvest(term, out, mindate=mindate, maxdate=maxdate,
-                batch=min(args.batch, EFETCH_MAX), limit=args.limit,
+                batch=args.batch, limit=args.limit,
                 dry_run=args.dry_run)
     except HarvestError as exc:
         print(f"\nharvest failed: {exc}", file=sys.stderr)

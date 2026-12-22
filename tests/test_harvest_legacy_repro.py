@@ -109,6 +109,8 @@ def main():
     if err is None:
         failures.append("the fixed implementation still reports success on an "
                         "empty EFetch response")
+    elif not isinstance(err, new_harvest.HarvestError) or "INCOMPLETE" not in str(err):
+        failures.append(f"unexpected failure: {err}")
     elif written != 0:
         failures.append(f"fixed implementation wrote {written} records from an "
                         f"empty response")
