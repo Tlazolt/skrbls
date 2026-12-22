@@ -51,7 +51,22 @@ scripts/index_stats.py  summarises a harvested index
 scripts/screen1.py      pass-1 structural screen, with an audit trail
 scripts/validate.py     checks candidates.csv against the vocabulary
 tests/                  offline tests for the parser and the screen
+docs/review-contract.md what every reviewer is asked to check, in order
+.github/workflows/      deterministic CI, plus optional agent review
 ```
+
+## Review
+
+`docs/review-contract.md` is the contract every reviewer answers, human or
+model: six questions in order, each marked pass, fail, or can't tell. The first
+three cover fabricated citations, reasons inferred from secondary sources, and
+rule changes that silently drop a tracked compound — the failures that corrupt
+the dataset rather than merely annoy a reader.
+
+CI runs the deterministic checks on every push, including one that fails the
+build if a compound in the extraction table is not protected from pass-1
+exclusion. Agent review is advisory on top, and each reviewer is a no-op until
+its API key is added to repository secrets.
 
 ## Building the index
 

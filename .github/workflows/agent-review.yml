@@ -1,0 +1,87 @@
+name: agent review
+
+# Advisory review by whichever model reviewers have credentials configured.
+# Each step is gated on its own secret, so this workflow is a no-op until you
+# add one -- it never fails the build and never blocks a merge.
+#
+# To enable a reviewer, add its secret under
+# Settings -> Secrets and variables -> Actions:
+#
+#   ANTHROPIC_API_KEY   enables the Claude reviewer
+#   GEMINI_API_KEY      enables the Gemini reviewer
+#
+# Claude also offers review with no workflow at all, through the GitHub app:
+#   https://code.claude.com/docs/en/github-actions
+#
+# Every reviewer is pointed at docs/review-contract.md, so they answer the same
+# six questions and their findings can be compared rather than just stacked.
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+  issue_comment:
+    types: [created]
+
+permissions:
+  contents: read
+  pull-requests: write
+  issues: write
+
+jobs:
+  claude:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request' || contains(github.event.comment.body, '@claude')
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Review against the contract
+        env:
+          KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        if: env.KEY != ''
+        uses: anthropics/claude-code-action@main
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: |
+            Review this pull request against docs/review-contract.md in this
+            repository. Read that file first and answer its six questions in
+            order, marking each pass, fail, or can't tell.
+
+            This is a research repository. The dataset is the product, so
+            fabricated citations, quotes that do not appear in their source, and
+            reasons inferred from secondary sources are the failures that
+            matter. Style is not.
+
+            If another reviewer has already commented, say where you disagree
+            and why, naming the specific claim. Do not repeat findings you agree
+            with.
+
+  gemini:
+    runs-on: ubuntu-latest
+    if: github.event_name == 'pull_request' || contains(github.event.comment.body, '@gemini')
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Review against the contract
+        env:
+          KEY: ${{ secrets.GEMINI_API_KEY }}
+        if: env.KEY != ''
+        uses: google-github-actions/run-gemini-cli@v0
+        with:
+          gemini_api_key: ${{ secrets.GEMINI_API_KEY }}
+          prompt: |
+            Review this pull request against docs/review-contract.md in this
+            repository. Read that file first and answer its six questions in
+            order, marking each pass, fail, or can't tell.
+
+            This is a research repository. The dataset is the product, so
+            fabricated citations, quotes that do not appear in their source, and
+            reasons inferred from secondary sources are the failures that
+            matter. Style is not.
+
+            If another reviewer has already commented, say where you disagree
+            and why, naming the specific claim. Do not repeat findings you agree
+            with.

@@ -1,0 +1,57 @@
+name: checks
+
+# Deterministic checks. No API keys, no models, no network beyond the runner.
+# These are the gate; agent review is advisory on top.
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Extraction table matches the vocabulary
+        run: python3 scripts/validate.py
+
+      - name: Harvest parser
+        run: python3 tests/test_parse.py
+
+      - name: Pass-1 screening rules
+        run: python3 tests/test_screen1.py
+
+      - name: Rules file is valid JSON
+        run: python3 -c "import json; json.load(open('data/screen_rules.json'))"
+
+      - name: Every tracked compound is protected from pass-1 exclusion
+        # A compound in the extraction table that pass-1 would exclude is a
+        # silent data loss, so it fails the build rather than warning.
+        run: |
+          python3 - <<'PY'
+          import csv, json, re, sys
+          rules = json.load(open("data/screen_rules.json"))
+          protected = [t.lower() for t in rules["never_exclude_compounds"]]
+          missing = []
+          with open("data/candidates.csv", newline="", encoding="utf-8") as fh:
+              for row in csv.DictReader(fh):
+                  name = (row.get("compound") or "").strip()
+                  if not name:
+                      continue
+                  words = re.findall(r"[a-z]{4,}", name.lower())
+                  if not any(any(p in w or w in p for p in protected) for w in words):
+                      missing.append(name)
+          if missing:
+              print("In the extraction table but not protected in screen_rules.json:")
+              for m in missing:
+                  print("  -", m)
+              print("\nAdd each to never_exclude_compounds, or pass 1 may drop it.")
+              sys.exit(1)
+          print("every tracked compound is protected")
+          PY
