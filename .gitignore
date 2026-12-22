@@ -1,0 +1,11 @@
+# The harvested index and its sidecars: large, rebuildable, and the records
+# carry full abstracts. Rebuild with scripts/harvest.py.
+data/index/
+
+# Screening run payloads: the kept/excluded record bodies, which are large and
+# may carry restricted source material. The audit record itself -- manifest,
+# summary, counts and the decision log -- is tracked.
+data/screen_runs/*/records/
+
+__pycache__/
+*.pyc

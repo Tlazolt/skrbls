@@ -1,0 +1,68 @@
+name: checks
+
+# Deterministic checks. No API keys, no models, no network beyond the runner.
+# These are the gate; agent review is advisory on top.
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Extraction table is structurally valid and internally consistent
+        # Structural validity only. This never asserts that a citation resolves
+        # or that a quotation is real -- see docs/citation-audit.md.
+        run: |
+          python3 scripts/validate.py
+          python3 tests/test_evidence.py
+
+      - name: Every tracked compound survives pass 1, checked behaviourally
+        # Runs the real screening function over probe records built to be
+        # excluded on every other ground. The check this replaced compared
+        # substrings of compound names against protected terms, never ran the
+        # screen, and reported a green build on the reviewed commit while the
+        # screen was in fact excluding the eremomycin and siomycin-A records as
+        # out of window.
+        run: python3 scripts/check_protection.py
+
+      - name: Harvest parser
+        run: python3 tests/test_parse.py
+
+      - name: Harvester integrity and resumability
+        run: python3 tests/test_harvest_integrity.py
+
+      - name: Harvester does not report an empty fetch as a complete harvest
+        run: python3 tests/test_harvest_legacy_repro.py
+
+      - name: Pass-1 screening rules
+        run: python3 tests/test_screen1.py
+
+      - name: Rules file is valid JSON
+        run: python3 -c "import json; json.load(open('data/screen_rules.json'))"
+
+      - name: Vocabularies parse to their exact expected shape
+        run: |
+          python3 - <<'PY'
+          import csv, sys
+          bad = []
+          for path, cols in (("data/reason_codes.csv", 3),
+                             ("data/evidence_states.csv", 3)):
+              for i, row in enumerate(csv.reader(open(path, newline="", encoding="utf-8")), 1):
+                  if len(row) != cols:
+                      bad.append(f"{path} line {i}: {len(row)} fields, expected {cols}")
+          if bad:
+              print("Malformed vocabulary file(s) -- most likely an unquoted comma:")
+              for b in bad:
+                  print("  -", b)
+              sys.exit(1)
+          print("vocabularies parse correctly")
+          PY
