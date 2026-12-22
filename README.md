@@ -42,9 +42,26 @@ instead of a pile of notes. See `data/reason_codes.csv`.
 ```
 data/candidates.csv     one row per compound, the extraction table
 data/reason_codes.csv   the controlled vocabulary for "why shelved"
+data/index/             the harvested pointer file (gitignored; rebuild it)
 docs/protocol.md        search strategy, inclusion/exclusion criteria, gates
+docs/scope.md           real corpus counts, and what each stage costs
+scripts/harvest.py      builds the index from PubMed, resumable
+scripts/index_stats.py  summarises a harvested index
 scripts/validate.py     checks candidates.csv against the vocabulary
+tests/test_parse.py     offline tests for the harvest parser
 ```
+
+## Building the index
+
+```sh
+python3 scripts/harvest.py --preset antibacterial-to-1980 --dry-run   # count first
+export NCBI_API_KEY=...                                               # optional, 3/s -> 10/s
+python3 scripts/harvest.py --preset antibacterial-to-1980
+python3 scripts/index_stats.py data/index/antibacterial_to_1980.jsonl.gz
+```
+
+Safe to interrupt — rerun the same command and it resumes. The API is free and
+needs no account; the key only raises the rate limit.
 
 The live working copy of the extraction table is a Claude Sheet; this CSV is the
 version of record that travels with the repo.
