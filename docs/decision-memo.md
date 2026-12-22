@@ -8,8 +8,8 @@ protocol. **None of these has been decided for you.** Where the repository had t
 behave one way or another in the meantime, it takes the conservative option and
 says so.
 
-The three that block registration are **Q2, Q6 and Q9**. The rest can be settled
-in parallel.
+The three originally identified were **Q2, Q6 and Q9**. Additional prerequisites are tracked
+in the readiness checklist.
 
 ---
 

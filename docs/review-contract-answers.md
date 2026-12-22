@@ -1,3 +1,5 @@
+> Historical self-assessment at 1063647. Superseded by [independent findings](independent-review.md), including the PubMed cap, evidence totals and test failures.
+
 # Review-contract answers
 
 A fresh pass through `docs/review-contract.md` against this revision, answered in

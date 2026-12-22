@@ -90,9 +90,7 @@ The one that matters most. For every row added or changed in
   out-of-window controls and rows pending an eligibility decision are six
   different denominators and are never added together.
 - Is `check_protection.py`'s probe count quoted as a recall figure anywhere? It
-  measures that protection works. The tracked compounds are protected by name,
-  so recall on them is 100% by construction and means nothing about finding
-  anything new.
+  measures that protection works. The probes exercise supplied spellings only. They cannot establish recall.
 
 ## How to answer
 

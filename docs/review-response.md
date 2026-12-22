@@ -1,3 +1,5 @@
+> Historical self-assessment at 1063647. Superseded by [independent findings](independent-review.md), including the PubMed cap, evidence totals and test failures.
+
 # Response to the independent review
 
 Reviewed commit: `fb019524ca57327ebd77ed25e9273bc96d01f8ad`

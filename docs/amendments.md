@@ -83,6 +83,23 @@ amendments it produced:
 
 ---
 
+### 2026-12-22 — Independent check of 1063647, before registration
+
+The first revision added LANG in response to review, not during the pilot.
+It requires affirmative evidence of a language barrier. The six commits were
+9519c51, e80d32f, 3184cb4, b22125e, fd1ad13 and 1063647. The last updated
+review instructions. Entry 14 describes planned pass 2, not implemented code.
+
+This review withdrew one NEVER classification, retained class evidence as
+context, documented contributing reasons without assuming priority, and
+corrected the siomycin DOI audit. Four secondary rows remain, three within
+the provisional fourteen. We corrected the PubMed cap and resume behavior,
+replaced unsupported pass thresholds with descriptive checks, separated
+overlapping strata, and corrected the solo-review fallback. No formal
+screening occurred. The preliminary prior-review search is separate.
+
+Rules 2.1 add the hyphenated Gramicidin-S form after a reproducible false exclusion. On the same 16 fixtures, kept counts changed from 10 to 11. No corpus run.
+
 ## Post-registration deviations
 
 None. This section stays empty until an OSF registration exists, and every entry
