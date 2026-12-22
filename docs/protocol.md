@@ -4,9 +4,21 @@ Written before extraction starts, so the rules are not shaped by what we find.
 
 ## Question
 
-For antibiotic compounds reported between 1940 and 1980 and not developed into
-clinical use: what reason is recorded for stopping, and does that reason still
-hold under present-day conditions?
+For antibacterial compounds reported between 1909 and 1980 and not developed
+into sustained clinical use: what reason is recorded for stopping, and does that
+reason still hold under present-day conditions?
+
+The window opens at 1909, with Ehrlich's salvarsan — the first deliberately
+screened antimicrobial, and the start of the practice this review is searching
+through. It takes in the 1920s and 1930s, which matter because that is where
+phage therapy and the early antibacterial dyes were abandoned, and because
+pyocyanase work goes back to 1899. It closes at 1980, after the large natural
+product screening programmes wound down.
+
+Volume is the only reason to have a window at all. The yield is expected to be
+thin at both ends — before penicillin there is little to find, and after the
+1960s little was being shelved — so findings are reported by decade, and the
+thin decades are themselves a result worth stating.
 
 ## Sources
 
@@ -22,14 +34,15 @@ not reading it, and that is itself one of the blockers this review tests.
 
 ## Inclusion
 
-- A natural-product or semi-synthetic antibacterial compound
+- A natural-product, semi-synthetic, or wholly synthetic antibacterial compound
 - With at least one report of antibacterial activity
 - That did not reach clinical use, or reached it and was withdrawn for a reason
   other than lack of efficacy
 
 ## Exclusion
 
-- Compounds in current clinical use
+- Compounds in sustained current clinical use (a compound shelved and later
+  revived stays in, recorded as failing gate 2 — those are the proof cases)
 - Antifungals, antivirals, antiparasitics
 - Compounds whose only report is a structure with no activity data
 - Review mentions with no traceable primary source
@@ -63,3 +76,23 @@ it may also never have been as good as it looked.
 - "Reason not stated" will likely be the largest category, and that is a
   finding, not a gap.
 - No activity is re-tested here. Everything downstream of the screen needs a lab.
+
+## On toxicity
+
+"Too toxic" is a comparison, not a property of a molecule. It means too toxic
+beside whatever else was on the shelf at the time, and the shelf has changed.
+Colistin was dropped for nephrotoxicity and is now given deliberately because
+the alternative became worse; the toxicity never improved, the comparator did.
+Toxicity is also often routed around rather than removed — amphotericin B is
+the same molecule, far better tolerated once it was delivered in a lipid.
+
+So safety-shelved compounds are in scope on the same footing as the rest, and
+carry two extra fields:
+
+- `harm_type` — what the harm was, and to which organ system
+- `route_around` — whether dose, delivery, or chemistry offers a way past it
+
+A row coded `TOX` with no `harm_type` is incomplete, and the validator says so.
+Gate 1 for a safety row is stricter than elsewhere: the question is not whether
+the harm was real, but whether it is still disqualifying given the alternatives
+and the delivery options available now.

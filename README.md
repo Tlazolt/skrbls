@@ -3,8 +3,8 @@
 A scoping review of antibiotic compounds that were discovered and then dropped,
 asking one question per compound: **is the reason it was dropped still true?**
 
-Between roughly 1940 and 1970, screening programs turned up far more antibiotic
-compounds than were ever developed. Many were shelved for reasons that had
+Between roughly 1909 and 1980, screening programmes turned up far more
+antibacterial compounds than were ever developed. Many were shelved for reasons that had
 nothing to do with whether they worked — there were already enough drugs that
 did, or the chemistry was awkward, or the work was published in a language the
 field stopped reading. Antimicrobial resistance has changed what counts as
@@ -27,6 +27,12 @@ A compound that clears all three is a candidate worth a wet lab's attention.
 Compounds that fail a gate stay in the dataset, marked, with the reason
 recorded — the negative results are part of the contribution.
 
+Compounds shelved on safety are in scope on the same footing as the rest.
+"Too toxic" is a comparison with whatever else was available at the time, not a
+property of the molecule, and it is often routed around rather than removed. Those
+rows carry two extra fields: what the harm was, and whether dose, delivery, or
+chemistry offers a way past it.
+
 The critical design decision is that **"why it was shelved" is a fixed
 vocabulary, not free text.** That is what makes the dataset countable at the end
 instead of a pile of notes. See `data/reason_codes.csv`.
@@ -45,4 +51,7 @@ version of record that travels with the repo.
 
 ## Status
 
-Scaffold. No compounds extracted yet.
+First extraction pass. Ten compounds seeded: three with the shelving reason
+verified against a source, seven awaiting full text. Two reason codes were added
+because the first ten rows did not fit the original eight — `EFF` (judged
+ineffective, possibly wrongly) and `REG` (never filed in a given region).

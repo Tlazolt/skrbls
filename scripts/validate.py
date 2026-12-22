@@ -54,6 +54,9 @@ def main():
         if code and code != "NONE" and not quote:
             problems.append(f"row {n} ({name}): code '{code}' given with no supporting quote")
 
+        if code == "TOX" and not (row.get("harm_type") or "").strip():
+            problems.append(f"row {n} ({name}): coded TOX with no harm_type")
+
         if status == "in" and blocker in {"yes", "unknown"}:
             problems.append(
                 f"row {n} ({name}): screened in, but the blocker is '{blocker}' — gate 1 not cleared"
