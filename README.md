@@ -45,10 +45,12 @@ data/reason_codes.csv   the controlled vocabulary for "why shelved"
 data/index/             the harvested pointer file (gitignored; rebuild it)
 docs/protocol.md        search strategy, inclusion/exclusion criteria, gates
 docs/scope.md           real corpus counts, and what each stage costs
+data/screen_rules.json  the pass-1 rules, versioned and editable
 scripts/harvest.py      builds the index from PubMed, resumable
 scripts/index_stats.py  summarises a harvested index
+scripts/screen1.py      pass-1 structural screen, with an audit trail
 scripts/validate.py     checks candidates.csv against the vocabulary
-tests/test_parse.py     offline tests for the harvest parser
+tests/                  offline tests for the parser and the screen
 ```
 
 ## Building the index
@@ -62,6 +64,17 @@ python3 scripts/index_stats.py data/index/antibacterial_to_1980.jsonl.gz
 
 Safe to interrupt — rerun the same command and it resumes. The API is free and
 needs no account; the key only raises the rate limit.
+
+Then screen it:
+
+```sh
+python3 scripts/screen1.py data/index/antibacterial_to_1980.jsonl.gz
+```
+
+Pass 1 is a rules file, not a model. It reads `data/screen_rules.json`, sorts
+every record into kept or excluded with a reason, and writes
+`pass1_decisions.csv` stamped with the rules version — so a rerun is checkable
+and a disagreement is locatable. Change the rules, not the script.
 
 The live working copy of the extraction table is a Claude Sheet; this CSV is the
 version of record that travels with the repo.

@@ -139,3 +139,42 @@ Two practical rules follow:
    is secondary evidence, and several of these reviews imply a reason — through
    what their derivative programmes are trying to fix — without ever stating one.
    Inferring from that is how a scoping review turns into a story.
+
+## Screening
+
+Three passes, each narrower, each recording what it cut.
+
+**Pass 1 — structural.** A rules file applied mechanically: no model, no
+reading, no judgment. Window, discovery signals, and exclusions for
+clinical-only papers, pure methodology, and compounds still in everyday use.
+Deterministic, so anyone rerunning it with the same rules version lands on the
+same set. Recall-first: a record is excluded only on an explicit signal, and a
+record matching nothing is kept. Two ordering rules matter and are tested:
+
+- A compound already in the extraction table is never excluded, whatever else
+  the record says. This is what stops a later rules edit from quietly dropping a
+  candidate. The 1958 Soviet paper *Clinical study of albomycin, colimycin and
+  terramycin* reads as a clinical report and would otherwise be cut.
+- A discovery signal outranks the in-use-compound exclusion, so a paper on
+  isolating a new compound survives even when it names streptomycin as a
+  comparator.
+
+**Pass 2 — reading.** Does the record name a specific compound, and is there any
+sign of development stopping or never starting. From 1966 there is an abstract
+to judge. Before 1966 there is a title and the MeSH terms, so the only possible
+output is *plausible* or *not*, flagged for a person — never a coded reason.
+
+**Pass 3 — full text.** A few hundred papers, read properly, coded against the
+vocabulary.
+
+Every pass writes its decisions to the repository as it goes: `pmid`, decision,
+reason, and the rules version. That record is the paper's flow diagram, and it
+is what makes the method rerunnable rather than a set of conclusions to take on
+trust.
+
+### What is not yet known
+
+The claim that pass 1 cuts 187,815 to roughly 20,000–40,000 is an estimate and
+has not been run. Because the rules are deliberately loose, the kept fraction
+may be far higher. If it is, the response is to tighten the rules and rerun —
+not to start reading — and to report both numbers.
