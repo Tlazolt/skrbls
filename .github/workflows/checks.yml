@@ -21,7 +21,9 @@ jobs:
       - name: Extraction table is structurally valid and internally consistent
         # Structural validity only. This never asserts that a citation resolves
         # or that a quotation is real -- see docs/citation-audit.md.
-        run: python3 scripts/validate.py
+        run: |
+          python3 scripts/validate.py
+          python3 tests/test_evidence.py
 
       - name: Every tracked compound survives pass 1, checked behaviourally
         # Runs the real screening function over probe records built to be

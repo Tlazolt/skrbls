@@ -8,8 +8,8 @@ WHAT "CLEAN" MEANS HERE
 This script checks STRUCTURAL VALIDITY ONLY:
   - the CSVs parse with the exact expected header and field count
   - every coded value is in its vocabulary
-  - the evidence states are mutually consistent
-  - no claim is recorded at a tier its own evidence cannot support
+  - selected incompatible state combinations are rejected
+  - required evidence fields are present for the declared tier
 
 It CANNOT check, and never asserts, that:
   - an identifier resolves to a real record
@@ -136,7 +136,7 @@ def main():
         for field in ("record_class", "extraction_status", "development_status",
                       "evidence_availability", "reason_evidence_tier", "reason_confidence"):
             v = g(field)
-            if v and field in states and v not in states[field]:
+            if v and v not in states.get(field, set()):
                 problems.append(
                     f"row {i} ({name}): {field} '{v}' is not in evidence_states.csv")
 
@@ -180,6 +180,22 @@ def main():
         if tier == "inferred" and row_codes:
             problems.append(f"row {i} ({name}): an inferred reason may never be coded - "
                             f"record the inference in notes instead")
+
+        availability = g("evidence_availability")
+        if availability in {"not_searched", "not_located"} and g("development_status") == "never_exploited":
+            problems.append(f"row {i}: a missing search result cannot establish non-exploitation")
+        if tier == "secondary_reported" and (not row_codes or availability in {"not_searched", "not_located"}):
+            problems.append(f"row {i}: missing secondary reason or inconsistent availability")
+        if {"NONE", "NEVER"}.intersection(row_codes):
+            problems.append(f"row {i}: legacy status codes belong in development_status, leave reasons blank")
+        if tier == "not_established" and g("reason_confidence") != "none":
+            problems.append(f"row {i}: confidence assigned to absent reason")
+        if tier in {"secondary_reported", VERIFIED_TIER} and g("reason_confidence") == "none":
+            problems.append(f"row {i}: assigned reason without confidence")
+        if tier == VERIFIED_TIER and g("development_status") in {"undetermined", "never_exploited"}:
+            problems.append(f"row {i}: no documented cessation for verified reason")
+        if tier == VERIFIED_TIER and g("quote_source") not in g("source_primary"):
+            problems.append(f"row {i}: quote source must appear in primary citation")
 
         # A verified reason needs primary evidence actually in hand.
         if tier == VERIFIED_TIER:
@@ -228,7 +244,7 @@ def main():
 
         # -- gate judgments -----------------------------------------------
         if status == "in":
-            if g("blocker_still_holds").lower() in {"yes", "unknown", ""}:
+            if g("blocker_still_holds").lower() != "no":
                 problems.append(f"row {i} ({name}): screened in, but blocker_still_holds is "
                                 f"'{g('blocker_still_holds')}' - gate 1 is not cleared")
             if tier != VERIFIED_TIER:
@@ -242,6 +258,13 @@ def main():
     verified = tiers.get(VERIFIED_TIER, 0)
     population = classes.get("review_population", 0)
 
+    # Check only the current summary. Historical counts are deliberately preserved.
+    expected = f"Pilot totals — {len(rows)} rows, {verified} verified, {tiers['secondary_reported']} secondary."
+    for document in (ROOT / "README.md", ROOT / "docs/registration.md"):
+        if [line for line in document.read_text(encoding="utf-8").splitlines()
+                if line.startswith("Pilot totals —")] != [expected]:
+            problems.append(f"{document.name} must contain exactly one line: {expected}")
+
     if problems:
         print(f"{len(problems)} problem(s):\n")
         for pr in problems:
@@ -249,7 +272,7 @@ def main():
         return 1
 
     print(f"STRUCTURAL CHECK PASSED: {len(rows)} row(s), {len(codes)} reason code(s).")
-    print("  This says the table is well formed and internally consistent.")
+    print("  The table passed the implemented field and consistency checks.")
     print("  It says nothing about whether any citation or quotation is real.\n")
     print("Record class:      " + ", ".join(f"{k}={v}" for k, v in sorted(classes.items())))
     print("Extraction status: " + ", ".join(f"{k}={v}" for k, v in sorted(extraction.items())))
@@ -260,7 +283,7 @@ def main():
     print(f"Rows in the review population:                          {population}")
     if verified == 0:
         print("\nNo reason in this table is yet verified against a primary source.")
-        print("Any document claiming otherwise is wrong. See docs/citation-audit.md.")
+        print("See docs/citation-audit.md for the status of the pilot.")
     return 0
 
 

@@ -1,117 +1,66 @@
-# Screening validation and rule changes
+# Pass 1 validation
 
-Specified **before** formal screening begins, because the previous protocol said
-only that if too many records survive pass 1 the rules will be tightened and the
-process rerun. That is a researcher degree of freedom pointed straight at the
-outcome: it lets the method be chosen to produce a workload, and the workload
-then looks like a finding.
+## What the checks establish
 
-## What is measured
+Protection probes test routing for listed spellings. They cannot estimate recall.
+Report the kept fraction by version, decade, language and abstract availability.
+A low kept fraction warrants inspection. It does not establish bias by itself.
 
-| Measure | How | Reported as |
-| --- | --- | --- |
-| Pass-1 kept fraction | Count | Both the number and the percentage, per rules version |
-| False exclusion rate | Hand-audit of a random sample of excluded records | Point estimate with a 95% interval, per stratum |
-| Recall on known positives | The tracked compounds, via `check_protection.py` | Pass/fail, not a percentage — see the warning below |
-| Recall on unseen positives | The held-out validation set below | Point estimate with interval |
-| Agreement | Two independent screeners on the same sample | Percent agreement and Cohen's kappa |
-| Stratum coverage | Kept fraction by decade and by language | Table, with any stratum under 50% of its corpus share flagged |
+## Audit of excluded records
 
-## How excluded records are audited
+Measure the proportion of exclusions that should have been retained. Its
+denominator is excluded records, not all eligible records. A small proportion
+can still conceal many missed positives in a rare-outcome review.
 
-A **random sample of 300 excluded records**, drawn with a recorded seed from the
-full exclusion log, screened by hand against the inclusion criteria by someone
-who did not write the rules. Any record that should have been kept is a false
-exclusion.
+Before examining results freeze the run ID and sort exclusions by PMID.
+Use a recorded random seed and sample without replacement. First allocate
+any record with a non-English language to a single group. Partition the
+remaining known-English records by year (before 1940, 1940–55, 1956–65,
+1966–80). Separately enumerate missing language, unknown dates and dates
+outside the window. Audit exceptions separately and exclude no group silently.
+Use up to 60 per main group, census smaller groups, and report actual sizes.
+Do not pool unweighted. For an overall estimate use each group's exclusion
+count as its weight and include exception groups or limit the estimand.
 
-Stratified so the oldest and the non-English material is actually examined:
-60 records from each of pre-1940, 1940–1955, 1956–1965, 1966–1980, and 60 drawn
-from the non-English strata regardless of decade. Without stratification a
-simple random sample is dominated by post-1966 English records, which are the
-easiest cases and the least likely to be wrong.
+The 300 main records are a workload convention. If the true error proportion
+is 5%, 60 independent draws give about a 95.4% chance of detecting at least
+one error (1 − 0.95^60). With zero observed, the exact one-sided 95% upper
+limit is 4.87% for one group. With 3/60 the two-sided Wilson interval is
+1.7–13.7%. No simultaneous guarantee follows. Report counts and 95% Wilson
+intervals, and report census results directly. The earlier 5% cutoff had no
+empirical justification. Feasibility remains unknown.
 
-The false exclusion rate is reported per stratum, because a rate that is
-acceptable overall can hide a stratum where the rules fail badly — and the
-strata where they are most likely to fail are exactly the ones this review is
-about.
+## Independent challenge set
 
-**Threshold:** if the false exclusion rate exceeds 5% in any stratum, pass 1 is
-not fit for purpose in that stratum and the rules are revised. That is a
-pre-specified trigger, not a judgment made after seeing the number.
+Before applying the frozen rules, a separate reader samples up to 30 eligible
+compound–record pairs from a recorded frame, one prespecified PMID each.
+Mix independent archive or catalogue sources with the compendia and review
+lists, log duplicates, selection seed, era, language and unavailable PMIDs.
+Separate failures of retrieval from exclusions by the screen. Check for
+pilot names, synonyms, watchlist and incidental protected matches. Report
+contamination separately. Never insert these examples into the protection list.
 
-## The held-out validation set
+Thirty is a feasibility convention. Even 24/30 retained gives a 95% Wilson
+interval of 62.7–90.5%. Report descriptive retention on this set, without
+an 80% pass mark or inference to the corpus. The interval illustrates sampling
+uncertainty only. Shared source lists can bias coverage even with random draws.
 
-**Do not evaluate screening performance only on the compounds already known.**
-The eighteen tracked compounds are protected by name in `screen_rules.json`, so
-pass-1 recall on them is 100% by construction. `check_protection.py` verifies
-that the protection works; it measures nothing about the screen's ability to
-find anything new, and must never be reported as a recall figure.
+## Decisions and people
 
-So, before screening:
+Any confirmed miss triggers review of the affected group before relying on
+its counts. Record the discrepancy, decision and justification. Repair a
+demonstrated rule defect or route the group to human review. If neither is
+possible, label the group unresolved and report coverage limits. Workload
+alone never justifies tightening. Keep both runs, link them with --follows,
+and publish counts, rule differences and the change in eligible records.
+Use fresh examples after tuning. Never describe reused examples as held out.
 
-1. Assemble **30 compounds not in the extraction table** that meet the inclusion
-   criteria, from Berdy's compendia and from reference lists of reviews written
-   inside the non-English literatures.
-2. Record them in `data/validation_set.csv` with the PMID of a record that
-   should be kept, **and do not add them to `compound_identity`.** They must be
-   invisible to the protection rule.
-3. Run pass 1. Recall on this set is the honest recall estimate.
-4. Report it with its interval, alongside the kept fraction.
+JBI calls for independent dual selection at both stages. Reconcile by discussion
+and refer unresolved differences to an agreed adjudicator. Report agreement
+and kappa only on genuinely paired ratings. A second person reviewing 10%
+is a limited audit. With one person, delayed blinded repeat screening estimates
+within-reader consistency only. Declare any departure and do not claim independent
+validation. Confirm staffing before registration. AI may organize records and
+flag discrepancies. Humans own eligibility, quotations and reason assignments.
 
-Pilot compounds and validation compounds are kept in separate files and never
-mixed in a reported figure.
-
-## What permits a rule revision
-
-A rule may be changed only on one of these, and the trigger is recorded in the
-run manifest:
-
-1. A false exclusion rate above 5% in any stratum.
-2. A recall below 80% on the held-out validation set.
-3. A demonstrated defect — a rule firing on something it was not meant to match,
-   shown with the records it misfired on.
-4. A tracked or validation compound excluded, which is a correctness bug.
-
-**Workload is not on this list.** "Too many records survived" is not evidence
-that the rules are wrong. If the kept set is larger than can be read, the
-response is to report the number and stage the reading, not to tighten the rules
-until the number is comfortable. A kept fraction far above the estimate is a
-finding about the corpus and is reported as one.
-
-## How a rule change is reported
-
-Every revision reports **both** sets of counts, before and after, over the same
-input, with both rules versions named. The run manifest links the new run to the
-one it supersedes via `follows_run`, and neither run's decision log is
-overwritten — which is why each run writes its own directory.
-
-The paper reports: the number of rule versions, what changed in each and why,
-the kept fraction under each, and the effect on the final candidate set. A
-review that reports only its final rules has hidden its degrees of freedom.
-
-## Adjudication
-
-Where two screeners disagree, a third reading decides, and the disagreement is
-logged with the reason. Disagreement rates are reported by stratum.
-
-If only one human reviewer is available, the design must change rather than the
-standard: see decision memo Q6. The fallback is full dual screening of a 10%
-sample by a second reader with kappa reported, plus publishing the complete
-decision log so that any reader can audit any decision. A single screener with a
-published, reproducible decision log and a measured false exclusion rate is a
-defensible design for a scoping review; a single screener with none of those is
-not.
-
-## Where AI assistance may and may not be used
-
-| Task | Permitted | Condition |
-| --- | --- | --- |
-| Pass 1 structural screening | No model is used at all | Deterministic rules file only |
-| Pass 2 triage | Yes, as a first pass | Every *exclusion* is human-checked in the audit sample; a model may not exclude unilaterally |
-| Pass 3 coding a reason | Yes, as a draft | A human verifies the quotation against the source and the code against the quotation before the tier can reach `primary_documented` |
-| Assigning `primary_documented` | **No** | Human-only. This is the project's load-bearing judgment |
-| Gate 1 present-day judgment | **No** | Requires subject-matter expertise; see Q8 |
-| Translation | Yes | Verified by a second route before supporting a coded reason |
-
-The model and version used, and the date, are recorded for any AI-assisted step,
-in the run manifest or in the row's `notes`.
+[Calculator definitions and formulas](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm)

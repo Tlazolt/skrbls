@@ -72,6 +72,8 @@ def main():
     # 2. Every identity term actually protects a record, against every other rule.
     checked = 0
     for name in table:
+        if not identity.get(name) or any(not term.strip() for term in identity[name]):
+            problems.append(f"{name}: missing or empty aliases")
         for term in identity.get(name, []):
             for label, rec in probes(term):
                 rec.setdefault("has_abstract", False)

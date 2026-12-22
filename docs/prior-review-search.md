@@ -1,55 +1,44 @@
-# Prior-review search
+# Prior-review search • 2026-12-22
 
-The registration previously claimed that no comparable review appears to have
-been registered or published. A claim of novelty needs a dated, reproducible
-search behind it. This file is that search, and its result is that **the claim
-must be qualified, not asserted.**
+Does a review systematically map shelved or abandoned antibacterial compounds
+**and** the reasons development stopped? A patient stopping treatment, a trial
+stopping recruitment and a review itself being discontinued are different events.
 
-**Date run:** 2026-12-22
-**Databases searched:** PubMed/MEDLINE, via the NCBI E-utilities API
-**Not yet searched:** PROSPERO, OSF Registries, Epistemonikos, Google Scholar,
-JBI Evidence Synthesis. Those are listed as pending work below, not as searches
-that returned nothing.
+| Source and query | Returned | Screened | Clear matches | Unclear |
+| --- | ---: | ---: | ---: | ---: |
+| PubMed ESearch then EFetch, `(scoping review OR systematic review) AND (abandoned OR discontinued OR shelved OR unexploited) AND antibiotics` | 376 | 376 | 0 | 0 |
+| [OSF public registrations](https://api.osf.io/v2/registrations/?filter%5Btitle%5D=antibiotic), `filter[title]=antibiotic`, pages 1–4 at 100/page | 304 | 304 | 0 | 2 |
+| [PROSPERO](https://www.crd.york.ac.uk/PROSPERO/search), all fields, `(antibiotic* OR antibacterial*) AND (abandoned OR shelved OR unexploited OR discontinued) AND (rediscovery OR "drug development" OR "antibiotic development")` | 1 | 1 | 0 | 0 |
 
-## Queries run, exactly as submitted
+The original second PubMed query, `revisiting unexploited antibiotics historical reasons development discontinued review`, returned zero in the initial log. It was not used as confirmation.
 
-| # | Query | Hits | Screened |
-| --- | --- | --- | --- |
-| 1 | `(scoping review OR systematic review) AND (abandoned OR discontinued OR shelved OR unexploited) AND antibiotics` | **376** | **no** |
-| 2 | `revisiting unexploited antibiotics historical reasons development discontinued review` | 0 | n/a |
+This was an AI-assisted, automated metadata screen with focused follow-up.
+It was not independent human screening or full-text review. The original log
+saved no ID list. The rerun reproduced its count, which cannot prove identical membership.
+All 376 IDs reconciled, including book records 42475455 and 33085409.
+For the former we used BookTitle. The only missing abstract was a correction (42601786).
 
-Query 2 returned nothing because PubMed joins every term with AND; it is
-recorded here as run and unproductive, not as evidence of absence.
+We searched titles and available abstracts or OSF descriptions for historical
+or development signals. We retained missing-text records for title inspection.
+We inspected flagged titles and followed up plausible cases against the scope
+rule above. The low-sensitivity first step may miss synonyms. The search cannot
+establish priority. To repeat the triage, apply this case-insensitive regular
+expression or retain when abstract/description is missing (44 PubMed, 27 OSF).
 
-## What this establishes, and what it does not
+```
+abandon|shelv|unexploit|rediscover|pipeline|repurpos|discover|development of (?:new )?(?:drug|antibiotic|antimicrobial)|(?:drug|antibiotic|pharmaceutical|clinical) development|forgotten|revisit|withdrawn drugs|discontinued (?:agents|drug|compound|antibiotic)|histor(?:y|ical)|neglected|obsolete|reviv|reintroduc|market withdrawal|old antibiotics|disused
+```
 
-It establishes that **376 records match a broad prior-review query and none of
-them has been screened.** Until they are, we cannot say whether a comparable
-review exists. The honest statement for the registration is therefore:
+- PMID 16507149 synthesizes polymyxin toxicity. PMID 27956267 covers clinical use of one agent. Neither maps historical reasons across shelved programmes. PMID 38949476 concerns treatment discontinuation.
+- OSF zj2v4 maps testing context. [vdc8n](https://osf.io/vdc8n/) and [5hc2y](https://osf.io/5hc2y/) share an ambiguous title and have no description. Their registration summaries describe releases. Keep them unresolved pending document inspection. Seven OSF descriptions were missing in all.
+- PROSPERO CRD42025649410 concerns AI tools for antimicrobial resistance. Its discontinued status concerns the review itself.
 
-> A targeted search of PubMed on 2026-12-22 returned 376 records matching a
-> broad query for reviews of abandoned, discontinued or unexploited antibiotics.
-> These have not yet been screened. We are aware of individual compounds being
-> revisited, and of one paper arguing the general case on a single compound
-> (gamma-actinorhodin, Nass et al. 2017, doi:10.1038/s41598-017-17232-1), but we
-> make no claim about whether a comparable review exists until the prior-review
-> search is screened and reported.
+Membership checksums (SHA-256 of lexicographically sorted IDs, LF after each):
 
-The previous wording — that searches "found none" — described a search that had
-not been run in a form anyone could reproduce. Absence of evidence is especially
-weak here, since a registry search finds only what someone registered, and this
-one had no recorded date, database list or query string at all.
+- PubMed `060e55279ca964d6e6bace086380220e5823cd38e6cfc8727aa54a1bbb2be7f5`
+- OSF `ef2e5ae23126f09b506f94037ff1cfa4e305a4bf692746bfc41b7879570af286`
 
-## Pending before registration
-
-1. Screen the 376 records against a one-line inclusion rule: does it
-   systematically map shelved or abandoned antibacterial compounds and the
-   reasons development stopped?
-2. Search PROSPERO and OSF Registries for registered protocols. A registry
-   search is the part that bears most directly on the novelty claim, because an
-   unpublished registered protocol is the most likely form a competitor takes.
-3. Record both searches here with their dates, queries and counts, and move the
-   qualified statement above to whatever the screening supports.
-
-Until step 3 is done the registration uses the qualified wording, and the README
-makes no novelty claim.
+**Defensible statement.** These targeted searches identified no clear equivalent
+in accessible metadata. Two records remain unresolved. The query vocabulary,
+single OSF title filter, restricted PROSPERO search and automated screening
+leave substantial scope for missed work. We make no claim to be first.

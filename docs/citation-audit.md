@@ -40,60 +40,26 @@ on trust from a previous session.
 | 4 | Albomycin | PMID 17459767 / 10.1016/j.ijmm.2007.03.002 | yes | yes (no PMCID; DOI resolves to the same article) | no quote populated | n/a | Journal Article | **primary for activity, silent on cessation** | abstract only | **not stated** |
 | 5 | Streptothricin | PMID 39843956 / 10.1038/s44259-023-00020-5 | yes | yes (PMC11702664) | no quote populated | n/a — reason paraphrased, see below | Review (NPJ Antimicrob Resist) | **secondary** | **yes, full text read in this audit** | **stated** |
 | 6 | Heliomycin | PMID 42302660 / 10.1016/j.ejmech.2026.119060 | yes | yes (no PMCID; DOI resolves to the same article) | no quote populated | n/a | Review (Eur J Med Chem) | **secondary** | abstract only | **not stated — inferred only** |
-| 7 | Eremomycin | PMID 2742419 | yes | no DOI given (none assigned) | no quote populated | n/a | Journal Article (Russian, English abstract) | primary for isolation | English abstract only | **not stated** |
-| 8 | Gramicidin S | PMID 20991452 | yes | no DOI given (none assigned) | no quote populated | n/a | Journal Article (Lancet 1946) | **secondary for the Russian primary record** | abstract not available | **not stated** |
+| 7 | Eremomycin | PMID 2742419 | yes | no DOI in PubMed | no quote populated | n/a | Journal Article (Russian, English abstract) | primary for isolation | English abstract only | **not stated** |
+| 8 | Gramicidin S | PMID 20991452 | yes | no DOI in PubMed | no quote populated | n/a | Journal Article (Lancet 1946) | **secondary for the Russian primary record** | abstract not available | **not stated** |
 | 9 | Negamycin | PMID 41452048 / 10.1021/acsinfecdis.5c00843 | yes | yes (PMC12797225) | yes, 7 words, in the abstract | **no** — establishes only that limitations exist and are surveyed; names none, so no code can be assigned from it | Review (ACS Infect Dis) | **secondary** | abstract only | reported to exist, not identified |
-| 10 | Siomycin A | PMID 7287582 | yes | **DOI 10.7164/antibiotics.34.800 exists in PubMed and is not recorded in the table** | no quote populated | n/a | Journal Article (J Antibiot 1981) | primary for the 1981 derivatives, **not for the historical decision** | abstract only | **not stated — inferred only** |
-| 11 | gamma-Actinorhodin | PMID 29234001 / 10.1038/s41598-017-17232-1 | yes | yes (PMC5727142) | no quote populated | n/a | Journal Article (Sci Rep 2017) | **primary for its own activity data, secondary for the historical non-exploitation** | abstract only | characterised, not located |
+| 10 | Siomycin A | PMID 7287582 | yes | yes, DOI 10.7164/antibiotics.34.800 confirmed in PubMed and already in CSV | no quote populated | n/a | Journal Article (J Antibiot 1981) | primary for the 1981 derivatives, **not for the historical decision** | abstract only | **not stated — inferred only** |
+| 11 | gamma-Actinorhodin | PMID 29234001 / 10.1038/s41598-017-17232-1 | yes | yes (PMC5727142) | no quote populated | n/a | Journal Article (Sci Rep 2017) | **primary for its own activity data, retrospective for clinical non-use** | abstract only | characterised, not located |
 
-## Findings
+## Independent follow-up, 2026-12-22
 
-**No fabricated identifiers.** All eleven PMIDs resolve to real records. Every
-PMID/DOI pair that carries both names the same publication. Nothing in the table
-is invented.
+Rechecked all 11 PubMed entries and available DOI pairs against EFetch XML.
+All four excerpts match their abstracts. The audit table above records the
+initial examination. Further checks below supersede the initial interpretations.
 
-**All four quotations are verbatim** and all are inside the 15-word limit
-(14, 13, 8 and 7 words).
+- Colistin, PMID 33627412, abstract. The 14-word fragment supports class-level toxicity only. Alternatives appear later in that sentence. Keep both as comparator context. Neither the compound-specific decision nor an order of importance is documented.
+- Nitroxoline, PMID 35907036. The 13-word excerpt gives a retrospective perception only. Clioquinol, same review, eight words about danger. Its separate discussion of SMON in Japan (PMC9362210, BioC offset 3576) supports the harm label. Without that separate citation the field should be blank. The two excerpts total 21 words. The limit is per excerpt. Review aggregate use by source before publication and paraphrase where possible.
+- Negamycin, PMID 41452048. Seven words support only a contextual observation. Keep this negative example with no code. Development efforts described in the same abstract rule out a confident never-started label.
+- Streptothricin, PMID 39843956. PMC11702664, BioC offset 11915, reports both toxicity and availability of alternatives. It is a secondary account of declining interest.
+- PMID 29234001 reports original 2017 research. A later paper can document earlier history by citing evidence, but clinical non-use does not prove that no programme began in 1947 or later. Removed NEVER and left development undetermined.
+- PMID 2742419 is a primary 1989 report for its own observations, including isolation and characterization. Its English abstract does not document cessation or establish historical priority.
 
-**But a genuine citation is not a verified claim, and not one reason in this
-table is verified.** Every row whose reason is coded rests on a review or
-scoping review:
-
-- Colistin — Pharmacological Reviews, typed `Review` by PubMed
-- Nitroxoline and clioquinol — both from the same Archives of Microbiology
-  scoping review, typed `Scoping Review`
-- Streptothricin — an NPJ Antimicrobials and Resistance review
-- gamma-Actinorhodin — primary for its own 2017 activity data, secondary for
-  the historical claim that the compound was never exploited
-
-The protocol forbids coding a reason from secondary literature alone. Applying
-the project's own standard, the count of verified shelving reasons is **zero**,
-not three. All five coded rows are now recorded at tier `secondary_reported`,
-which the validator keeps out of the verified count.
-
-**Three quotations do not fully support the claim beside them.** The colistin
-sentence names a second contributing factor; the negamycin quote names no
-limitation at all; the clioquinol `harm_type` asserts SMON, which the quoted
-sentence does not mention. All three are now recorded in `quote_supports`,
-which states for each quote what it does and does not establish.
-
-**One unrecorded identifier.** PMID 7287582 has DOI `10.7164/antibiotics.34.800`
-in PubMed. The table gave no DOI for it. Noted rather than silently added, so
-that the next extraction pass records it from the source.
-
-**One factual error corrected.** The note on streptothricin said the 2024 review
-does not state the commonly reported historical reason. It does. The full text
-of Franck and Crofts (PMC11702664) describes streptothricin-induced
-nephrotoxicity in the renal cortex developing around 48 hours after
-administration, and a Merck human trial in which all four volunteers lost the
-ability to urinate. The review attributes the toxicity work to Inamori et al.,
-which is the route to primary evidence. The note has been corrected and the row
-coded `TOX` at `secondary_reported` — not verified, because the primary sources
-have not been read.
-
-The relevant passage runs well past 15 words, so no quotation is recorded for
-that row; the finding is paraphrased in `notes` instead, and the full text is
-openly available at PMC11702664 for anyone checking.
+No examined citation establishes a primary decision to stop. Four secondary rows remain across the workbook, including one class-level comparator. Three are in the provisional group of fourteen. None is verified. The earlier claim of a missing siomycin DOI was incorrect.
 
 **One date corrected.** Eremomycin carried `first_reported` 1987 with no source.
 The record actually cited, PMID 2742419, is from 1989. A 1987 discovery date is

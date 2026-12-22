@@ -36,10 +36,11 @@ thin decades are themselves a result worth stating.
 
 ## Unit of analysis
 
-**The unit is the compound–region–indication development programme**, and the
-row in `data/candidates.csv` is one compound. Where a compound has more than one
-development history, the row records the histories separately in `notes` and the
-coded fields describe the programme named in `development_status`.
+The proposed unit is a compound–region–indication development programme.
+The current sheet is a pilot inventory of compounds only. Its unique compound
+key cannot represent multiple programmes. Before registration resolve Q2 and
+choose a key. Until then these are provisional labels, not analytic denominators.
+Do not bury additional programmes in notes or count the pilot as search yield.
 
 This needs saying because four units were previously mixed:
 
@@ -56,13 +57,11 @@ nitroxoline is used for urinary infection in parts of Europe; cycloserine is in
 second-line tuberculosis use. A single global verdict on any of these would be
 false. **Whether the review concerns global discontinuation, regional
 discontinuation, or both, is the single most consequential open decision in the
-project** and is Q2 in the decision memo. Until it is answered, rows whose
-eligibility turns on it carry `record_class = pending_eligibility_decision` and
-are held out of every denominator.
+project** and is Q2 in the decision memo. Cycloserine alone is flagged pending. Reassess every regional row before counting any of them.
 
 ### What "sustained clinical use" means
 
-A compound is in sustained clinical use if it is currently used in routine
+Under the provisional global definition, a compound is in sustained clinical use if it is currently used in routine
 clinical practice for a bacterial infection in at least one jurisdiction with a
 functioning regulator, continuously rather than as a recovered last resort.
 
@@ -91,7 +90,7 @@ So:
   been traced to a primary report, and the field says so.
 - A **source** may be of any date. An out-of-window source used as evidence
   about an in-window compound is fine, and is recorded as such.
-- A **record** that names a tracked compound is always kept by pass 1, whatever
+- A **record** matching a listed alias is kept by pass 1, whatever
   its year, but an out-of-window one is marked `control_out_of_window` and
   enters no review denominator.
 
@@ -129,7 +128,7 @@ activity and development then stopped before sustained clinical use. The
 development status is recorded in its own field and takes one of:
 
 - `never_exploited` — published, showed activity, no development programme on
-  record. Gamma-actinorhodin is this case, and it is probably the largest one.
+  record according to explicit historical evidence. No pilot case qualifies.
 - `stopped_before_sustained_use` — development is documented as having begun and
   stopped.
 - `withdrawn_after_clinical_use` — reached the clinic and was pulled. In scope,
@@ -154,7 +153,7 @@ situations were previously collapsed into `NONE`, `NEVER`, a blank field, or
 | Situation | How it is now recorded |
 | --- | --- |
 | A documented decision to stop, for a stated reason | `reason_codes` set, `reason_evidence_tier = primary_documented` |
-| Documented cessation, no stated reason | `development_status = stopped_before_sustained_use`, `reason_codes = NONE`, tier `primary_documented` |
+| Documented cessation, no stated reason | `development_status = stopped_before_sustained_use`, tier `not_established`, leave codes blank |
 | No continuation found in the searches we ran | `evidence_availability = not_located` — a fact about our search, not about the world |
 | Primary material inaccessible or unread | `primary_identified_not_examined` or `inaccessible` |
 | Conflicting historical accounts | `evidence_availability = conflicting`, both accounts in `notes` |
@@ -170,7 +169,7 @@ Four fields carry this, and they are independent:
 Plus `reason_confidence`, which records how firm the classification is even when
 the tier is met.
 
-The rules that follow from this are enforced by `scripts/validate.py`:
+Selected structural implications are checked by `scripts/validate.py`:
 
 - **An unsuccessful search never becomes affirmative evidence.**
   `not_located` cannot be reported as `never_exploited`.
@@ -194,11 +193,12 @@ Where sources disagree, record the earliest primary source's reason, set
 
 ### Contributing reasons
 
-`reason_codes` takes a pipe-separated list, principal reason first. A single
-mutually exclusive code was erasing real history: the colistin source names
-toxicity *and* the availability of safer alternatives in one sentence, so the
-row carries `TOX|ALT`. Counts are reported both as principal-reason counts,
-which sum to the number of rows, and as any-mention counts, which do not.
+Separate contributing codes with a pipe. Order alone does not identify a
+principal reason. Count each mention once per eligible unit. Do not assign
+a principal reason without explicit prioritization by the source. NONE and
+NEVER are legacy status labels, never verified reasons. Leave reason codes
+blank for undocumented cessation and record the development state separately.
+The pilot colistin comparator refers to a class-level account only.
 
 ## Inclusion
 
@@ -345,7 +345,7 @@ reading, no judgment. Deterministic, so anyone rerunning it with the same rules
 version lands on the same set. Recall-first: a record is excluded only on an
 explicit signal, and a record matching nothing is kept. The ordering is tested:
 
-- A compound in the extraction table is never excluded, whatever else the record
+- A record matching a listed alias is kept, whatever else it
   says **including its year**. Protection is evaluated before the window.
   The 1958 Soviet paper *Clinical study of albomycin, colimycin and terramycin*
   reads as a clinical report and would otherwise be cut.
@@ -354,6 +354,10 @@ explicit signal, and a record matching nothing is kept. The ordering is tested:
 - A discovery signal outranks the in-use-compound exclusion, so a paper on
   isolating a new compound survives even when it names streptomycin as a
   comparator.
+
+Six inherited watchlist terms also force retention. They are provisional,
+require sourcing before formal screening and must be excluded from challenge
+set construction. Route any protected match for review, never automatic inclusion.
 
 Every run writes its own directory under `data/screen_runs/` with a manifest
 recording the input and its checksum, the rules version and its checksum, the

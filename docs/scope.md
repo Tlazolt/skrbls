@@ -38,29 +38,16 @@ screening runs in two modes, chosen per record:
 - **Has an abstract** — title plus abstract. Standard screening.
 - **No abstract** — title only. A title like *"The inactivation of the
   antibiotic albomycin"* is the entire machine-readable record. Decisions are
-  coarser and the error rate is higher, so these sort into *plausible* and
+  coarser and the error rate may be higher, so these sort into *plausible* and
   *not*, never into a coded reason.
 
-## What each stage actually costs
+## Workload estimates
 
-**Stage 1 — build the index. Hours, not weeks. Effectively free.**
+About 940 EFetch calls at 200 records each, plus date searches, retries and verification.
+No runtime or output size has been measured for the corpus. The index covers one
+search definition. It cannot represent the whole literature.
 
-PubMed metadata comes from the NCBI E-utilities API, which is free and needs no
-subscription. Fetching 187,815 records in batches of 200 is about 940 requests;
-at the permitted rate that is minutes of wall clock, plus a day of care to get
-the queries, deduplication and storage right. The output is a few hundred MB of
-JSON, or well under 100 MB as compressed CSV.
-
-This is the deliverable worth building first, and the one nobody else has: a
-complete, citable, machine-readable index of the pre-1980 antibacterial
-literature with a pointer to every record, published openly so anyone with lab
-access or a library can pull on any thread in it. It stands on its own even if
-the review is never finished.
-
-**Stage 2 — screen it. Weeks of part-time work.**
-
-Narrow by structured query first — compound-name patterns, journal, MeSH terms —
-before any model reads anything.
+**Stage 2 — screen the index.**
 
 > **The 20,000–40,000 figure below is an unvalidated estimate. The screen has
 > never been run.** It is a workload expectation used for planning, not a
@@ -78,7 +65,7 @@ screened twice.
 
 **Stage 3 — read full text. This is where the money is.**
 
-A few hundred papers at most, chosen deliberately. Open access and PMC are free.
+A few hundred papers is a planning assumption. Open access and PMC are free.
 The rest is interlibrary loan — commonly free through a university, otherwise
 roughly $5 to $30 per article. Soviet-era journals such as *Antibiotiki*,
 *Biokhimiia* and *Izvestiia* are often not digitised at all and may need a
@@ -104,6 +91,6 @@ nothing if your university does.
 
 1. Harvest and publish the index. Small, finishable, useful on its own.
 2. Screen, recording decisions in the repo as they are made.
-3. Read full text only for rows that clear the gates on screening.
+3. Read eligible and uncertain full texts before assigning historical reasons.
 
 Stage 1 is worth doing even if stages 2 and 3 never happen.

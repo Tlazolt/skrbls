@@ -1,3 +1,5 @@
+> Advice only. The three original blockers are a minimum. See [readiness](registration-readiness.md) for additional decisions before registration.
+
 # Decision memo for Duncan
 
 Ten questions that need the principal researcher, not more code. Each has a
@@ -106,7 +108,7 @@ pointers into the primary record. It is simply counted separately.
 
 **Trade-off.** The verified count goes to zero and stays low for a long time.
 That is uncomfortable to look at and is the correct number. A review that
-reports "0 of 14 verified, 5 reported by secondary sources, 9 unresolved" is
+reports "0 of 14 verified, 3 reported by secondary sources, 11 unresolved" is
 publishable and honest; one that reports three verified reasons it cannot
 support is neither.
 
@@ -139,32 +141,18 @@ the protocol forbids.
 
 **Consequence for the protocol.** Secondary question 3, labelled a hypothesis,
 with the `LANG` code requiring a source that states language was a barrier, and
-five separate language fields so that "published in Russian" can never
+six separate language and access fields so that "published in Russian" can never
 substitute for "language was the obstacle".
 
 ---
 
 ## Q6. Who is the independent human reviewer, and what is the defensible design if there is no second? **(blocks registration)**
 
-**Recommendation: name a second reader for a 10% sample if you possibly can. If
-you cannot, register single-reviewer screening openly, with the fallback below —
-and do not imply a dual process that does not exist.**
-
-The form asks for the number of independent human reviewers. The honest answer
-today is one. That is not fatal for a scoping review, but it has to be declared
-and compensated for, not glossed.
-
-A realistic ask: a fellow student, a librarian, or a supervisor, for a few hours
-on a 300-record sample. That is enough for a kappa and a false exclusion rate,
-which is most of the methodological benefit.
-
-**Fallback if no second reader exists:**
-1. Dual screening of a 10% random sample by a second reader of any background,
-   with percent agreement and Cohen's kappa reported.
-2. The complete decision log published, so any reader can audit any decision.
-3. The stratified false exclusion audit in `docs/screening-validation.md`,
-   reported per stratum.
-4. A plain statement in the limitations that screening was single-reviewer.
+**Revised advice, pending Duncan’s decision.** Seek two independent screeners
+at both stages. A 10% sample requires a second person and only measures agreement
+on that sample. With no second reader follow the single-person limitations
+in the validation plan. No independent agreement statistic is available.
+Confirm how the required second check for verified reasons will be provided.
 
 **Trade-off.** Single-reviewer screening will be raised by any reviewer of the
 final paper. A published, reproducible decision log and a measured false

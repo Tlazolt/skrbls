@@ -3,27 +3,26 @@
 A scoping review of antibiotic compounds that were discovered and then dropped,
 asking one question per compound: **is the reason it was dropped still true?**
 
-Between roughly 1909 and 1980, screening programmes turned up far more
-antibacterial compounds than were ever developed. Many were shelved for reasons that had
-nothing to do with whether they worked — there were already enough drugs that
-did, or the chemistry was awkward, or the work was published in a language the
-field stopped reading. Antimicrobial resistance has changed what counts as
-"enough." Colistin, shelved in the 1970s for nephrotoxicity, came back as a
-last-resort drug. The question is how many others are sitting in the same drawer.
+What changed between the original decision and today? To answer that, we
+first need evidence of what happened. A missing source, a later review and
+a documented decision are different things. The historical map can stand on
+its own even if every proposed reassessment remains uncertain.
+
+See [independent review](docs/independent-review.md) and [registration readiness](docs/registration-readiness.md).
 
 ## Method
 
-Each candidate is screened against three gates:
+The proposed later reassessment would screen each candidate against three gates:
 
 1. **The blocker is gone.** The stated reason for shelving no longer applies —
    because the need changed, the tooling changed, or the barrier was a language
-   wall that machine translation has removed.
+   barrier that a checked translation might help researchers investigate.
 2. **Nobody is already on it.** No current clinical, preclinical, or patent
    activity. A citation check since 2015 is the first pass.
 3. **The old evidence holds up.** The original data was not simply small,
    uncontrolled, and flattering.
 
-A compound that clears all three is a candidate worth a wet lab's attention.
+Any recommendation would need independent subject expertise.
 Compounds that fail a gate stay in the dataset, marked, with the reason
 recorded — the negative results are part of the contribution.
 
@@ -142,15 +141,17 @@ Eighteen compounds are seeded in the extraction table:
 
 | | |
 | --- | --- |
-| In the review population | 14 |
+| Provisionally labelled review population | 14 |
 | Revived comparators (proof cases) | 2 |
 | Out-of-window controls | 1 |
 | Held pending an eligibility decision | 1 |
 | Awaiting full text | 11 |
 | Not started | 7 |
 
-**Shelving reasons verified against a primary source: zero.** Five rows carry a
-reason reported by a secondary source only. An earlier version of this README
+Pilot totals — 18 rows, 0 verified, 4 secondary.
+
+**Shelving reasons verified against a primary source: zero.** Four rows carry a
+secondary account, including one class-level comparator. Three are in the provisional fourteen. An earlier version of this README
 and of the registration claimed three verified reasons; all three rested on
 review articles, which the protocol forbids coding from, so by the project's own
 standard the count was zero. `docs/citation-audit.md` audits every reference row

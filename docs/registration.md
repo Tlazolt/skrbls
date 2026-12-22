@@ -1,38 +1,6 @@
 # OSF registration draft
 
-Paste-ready answers for OSF Registries. One heading per form item. Edit freely —
-this is a draft, not a submission.
-
-**NOT YET SUBMITTED. No registration exists and no DOI has been assigned.**
-Everything planned below is written in the future tense, because none of it has
-happened. See `docs/registration-readiness.md` for what must be settled first.
-
-**Where this goes.** The **Generalized Systematic Review Registration Form** is
-a real OSF template and is described there as a general-purpose registration
-form covering systematic reviews, scoping reviews and meta-analyses (confirmed
-on OSF, 2026-12-22). Confirm the exact template name in the OSF interface before
-starting; it has changed before.
-
-**Two claims from the previous draft that we could not verify, and so no longer
-assert:**
-
-1. *That PROSPERO does not accept scoping reviews and points authors to OSF.*
-   PROSPERO describes itself as a registry of systematic reviews with
-   health-related outcomes. We could not read its current inclusion criteria
-   programmatically on 2026-12-22, so whether it would accept this review is
-   **unconfirmed** and must be checked at `crd.york.ac.uk/prospero` before
-   choosing the venue.
-2. *That every item on the OSF form is mandatory.* **Unverified.** Check it in
-   the form itself. The practice of answering every item, and writing "not
-   applicable, because…" rather than leaving a blank, is good regardless.
-
-A public OSF registration is expected to receive a DOI, which becomes the
-registration number cited in the paper — confirm in the interface. Once
-registered the record is frozen; changes go in as an update with a written
-justification, which is normal and expected for a scoping review, since these
-are iterative by design.
-
----
+Working draft. No registration or DOI yet. The active [OSF schema](https://api.osf.io/v2/schemas/registrations/69cbc587cd7e8b69fa11ab52/) lists **Generalized Systematic Review Registration** (v6), with 61 required long-text answers and two optional uploads. These sections still need mapping to that form. [Public registrations receive a DOI](https://help.osf.io/article/330-registrations). PROSPERO currently excludes scoping reviews. See the dated checks and open decisions in [registration readiness](registration-readiness.md).
 
 ## Title
 
@@ -48,11 +16,7 @@ breadth and mapping — what is in the shelved literature and why it was shelved
 not the effect of an intervention. No meta-analysis is planned and none would be
 meaningful.
 
-**On PRISMA-ScR compliance:** naming the guideline is not compliance. Before
-submission the draft will be checked item by item against the PRISMA-ScR
-checklist and the completed checklist deposited with the registration, with any
-item marked not applicable carrying a stated reason. That check has not yet been
-done.
+Use PRISMA-ScR for the completed review. The protocol-stage assessment is in the readiness checklist. Results and discussion await the review.
 
 ## Background and rationale
 
@@ -69,15 +33,7 @@ Individual compounds have been revisited, and one paper has argued the general
 case on a single compound (γ-actinorhodin, Nass et al. 2017,
 doi:10.1038/s41598-017-17232-1).
 
-**On novelty.** A targeted PubMed search on 2026-12-22 returned 376 records
-matching a broad query for reviews of abandoned, discontinued or unexploited
-antibiotics. **These have not been screened.** We therefore make no claim about
-whether a comparable review exists. PROSPERO and OSF Registries have not yet
-been searched. The search, its queries and its date are recorded in
-`docs/prior-review-search.md`, and this paragraph will be replaced by whatever
-the screened search supports. The previous draft's statement that searches
-"found none" described a search with no recorded date, database list or query
-string, and has been withdrawn.
+**Prior reviews.** On 2026-12-22 a targeted metadata screen of 376 PubMed records, 304 OSF registrations and one PROSPERO record identified no clear equivalent. Two OSF records remain unresolved. We make no priority claim. See [queries and limitations](prior-review-search.md).
 
 ## Objectives and review questions
 
@@ -96,12 +52,10 @@ Secondary:
 1. How often is no reason recorded at all, and how often did we simply fail to
    locate one? These are reported as separate counts.
 2. What proportion of the relevant primary literature is not in English?
-3. **Hypothesis, not objective:** whether a documented language barrier is
-   associated with abandonment. Tested only on the screened corpus and only on
-   rows where a source *states* that language was a barrier. Publication in a
-   non-English language is not itself evidence of this.
-4. Which compounds clear all three screening gates and therefore merit
-   laboratory re-evaluation.
+3. How often do sources explicitly identify a language barrier? Report
+   missing decision evidence separately. An abandoned-only sample cannot
+   estimate whether language predicts abandonment.
+4. Pending Q1 and Q8, should an expert-led review later reassess these accounts?
 
 ### PCC
 
@@ -165,12 +119,7 @@ query to a frozen list of PMIDs, records it with the query and retrieval date,
 and fetches those records by identifier, so the harvested set is reproducible
 and any later drift against the live count is reported rather than absorbed.
 
-Retrieval limits were confirmed against the NLM *Insider's Guide to Accessing
-NLM Data* on 2026-12-22: ESearch returns at most 100,000 UIDs per request and
-EFetch at most 10,000 records per request, both paged with `retstart`. The
-planned corpus is therefore retrievable in full by the documented route. Nothing
-in the documentation guarantees stable result ordering between sessions, which
-is why the harvest is keyed to identifiers rather than offsets.
+[PubMed ESearch](https://ncbiinsights.ncbi.nlm.nih.gov/2022/09/13/updated-pubmed-eutilities/) limits retrieval to the first 10,000 IDs per query. We will split large searches by publication year, reconcile the distinct union to the parent count and stop if a single year exceeds that cap. [EFetch](https://www.nlm.nih.gov/dataguide/eutilities/utilities.html) permits up to 10,000 records per request. We request 200. We will archive the frozen identifiers and query bounds. Coverage remains untested at full scale. Identical counts do not guarantee identical membership.
 
 **Last search update policy:** the search will be rerun immediately before
 submission of the final review. Both counts will be reported, with their dates,
@@ -183,7 +132,7 @@ Within PubMed, deduplication is by PMID at harvest; the harvester collapses a
 PMID returned more than once and reports the count. Across sources, records are
 linked by DOI where present and otherwise by title, first author and year, and
 every merge is logged. Where a historical event is reported by several sources,
-the compound row records the earliest primary source's account, lists the others
+the pilot row records the earliest primary account provisionally, lists the others
 in `notes`, and sets `evidence_availability = conflicting` where they disagree —
 so one event reported five times is one row, not five.
 
@@ -220,15 +169,7 @@ in the project repository as they are made.
 
 ### Screening validation
 
-Specified in advance in `docs/screening-validation.md`: a stratified hand-audit
-of 300 excluded records for the false exclusion rate, a held-out validation set
-of 30 compounds that are deliberately **not** protected by name, pre-specified
-triggers for revising a rule, and a requirement that both sets of counts be
-reported whenever a rule changes. Workload is explicitly not a permitted reason
-to tighten the rules.
-
-Recall against the eighteen already-known compounds is 100% by construction,
-since they are protected by name, and will never be reported as a recall figure.
+See [validation plan](screening-validation.md) for an exclusion audit of up to 300 main records plus exceptions, a 30-pair challenge sample, uncertainty intervals and discrepancy handling. Protection probes test software only. Report all rule versions and counts. Workload alone cannot justify tightening.
 
 ## Data extraction / charting
 
@@ -240,7 +181,7 @@ whether the blocker still holds; harm type and route around it for
 safety-shelved compounds; year first reported and how that year is known;
 chemical class and producing organism; a verbatim supporting quotation, its
 source, and what it does and does not establish; primary and secondary sources;
-five separate language and access fields; citations since 2015; current revival
+six language, access and translation fields; citations since 2015; current revival
 activity; screen status; and notes.
 
 The closed vocabulary for "reason shelved" is the central design decision: it is
@@ -270,26 +211,16 @@ reason" are different findings and are counted separately.
 
 ## Reviewer roles and responsibilities
 
-**To be completed before submission — see decision memo Q6 and Q9.** The form
-requires real names and real roles, and this project currently has one named
-researcher.
+**To be completed before submission — see decision memo Q6 and Q9.** Confirm the actual contributors and their roles.
 
 | Role | Who | Responsibility |
 | --- | --- | --- |
 | Principal researcher | Duncan (confirm full name and affiliation) | Protocol, eligibility decisions, final gate judgments, guarantor |
-| Second reviewer | **not yet identified** | Independent screening of the validation sample; adjudication |
+| Second reviewer | **not yet identified** | Independent screening and primary-source checks, subject to staffing |
 | Third reviewer / adjudicator | **not yet identified** | Resolves disagreement between the first two |
 | Subject-matter adviser | **not yet identified** | Gate 1 present-day judgments (see Q8) |
 
-**Number of independent human reviewers: currently one.** If a second cannot be
-secured, the fallback design in `docs/screening-validation.md` applies — dual
-screening of a 10% sample with kappa reported, plus publication of the complete
-decision log — and the registration will say so plainly rather than implying a
-dual-reviewer process that does not exist.
-
-**Conflict resolution:** disagreements go to a third reading, and the
-disagreement and its resolution are logged. With a single reviewer, unresolved
-judgment calls are recorded as unresolved in the row's notes and reported.
+**Staffing pending.** One reviewer is currently available. Seek independent dual screening at both stages. Resolve disagreements by consensus or an agreed third reader. A limited audit or a solo repeat must be disclosed as a departure from JBI. Without independent verification leave primary claims pending. Finalize the design and roles before registration.
 
 ## Role and limits of AI assistance
 
@@ -340,17 +271,19 @@ secondary-reported reasons; revived comparators; out-of-window controls; and
 rows pending an eligibility decision. The last four are reported separately and
 never folded into a prevalence figure.
 
-Planned outputs: counts of compounds by principal reason and by any-mention
+Planned outputs: counts by explicitly ranked principal reason (otherwise unranked) and by any-mention
 reason, by decade, and by language of primary source; cross-tabulation of reason
 against whether the blocker still holds; counts of each evidence state,
 including unresolved ones; and a narrative account of compounds clearing all
 three gates.
 
-The three gates: (1) the stated blocker no longer applies; (2) no current
+Proposed subsequent assessment, pending Q1 and Q8. The three gates: (1) the stated blocker no longer applies; (2) no current
 clinical or preclinical programme exists; (3) the original evidence withstands
 scrutiny. A compound may clear gate 1 only on a reason at `primary_documented`.
 
 ## Current status and timeline
+
+Classes below are provisional workbook labels. No pilot row enters a formal denominator without rescreening.
 
 **Piloting has already taken place and is declared here.** Eighteen compounds
 have been seeded into the extraction table. Of those: 14 are in the review
@@ -358,17 +291,19 @@ population, 2 are revived comparators, 1 is an out-of-window control and 1 is
 held pending an eligibility decision. Eleven are awaiting full text and seven
 have not been started.
 
-**Reasons verified against a primary source: zero.** Five rows carry a reason
+Pilot totals — 18 rows, 0 verified, 4 secondary.
+
+**Reasons verified against a primary source: zero.** Four rows carry a reason
 reported by a secondary source only. The previous draft stated that three
 reasons had been verified; that was wrong, and `docs/citation-audit.md` shows
 why. The screening rules were piloted against real records from the Soviet
-albomycin literature, and the vocabulary was revised three times as a result.
+albomycin literature, and three codes arose during piloting. LANG followed independent review.
 
 No systematic screening of the harvested corpus has begun. The corpus has not
 been harvested.
 
-Planned sequence: resolve the open decisions in `docs/decision-memo.md`; screen
-the prior-review search; assemble the validation set; harvest and deposit the
+Planned sequence: resolve the open decisions in `docs/decision-memo.md`; follow up
+the unresolved OSF records; assemble the validation set; harvest and deposit the
 index; run pass 1 and report the counts, with before-and-after counts if the
 rules are revised; pass 2; pass 3; write-up.
 
