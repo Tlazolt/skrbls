@@ -1,0 +1,9 @@
+code,label,definition
+TOX,Toxicity,Dropped for toxicity in animals or humans. Record the organ system if stated.
+ALT,Better alternative existed,Dropped because a drug already in use covered the same indication.
+NEED,No commercial need,Dropped for want of a market rather than for any property of the compound.
+FORM,Unstable / formulation,Dropped because it could not be stabilised or delivered.
+COST,Too costly to make,Dropped on yield or synthesis cost.
+SPEC,Narrow spectrum,Dropped for covering too few organisms to be worth developing.
+PK,Poor absorption / PK,Dropped on absorption, distribution, or half-life.
+NONE,Reason not stated,The record shows the work stopping and gives no reason. Do not infer one.

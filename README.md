@@ -1,0 +1,48 @@
+# skrbls — shelved antibiotics rediscovery screen
+
+A scoping review of antibiotic compounds that were discovered and then dropped,
+asking one question per compound: **is the reason it was dropped still true?**
+
+Between roughly 1940 and 1970, screening programs turned up far more antibiotic
+compounds than were ever developed. Many were shelved for reasons that had
+nothing to do with whether they worked — there were already enough drugs that
+did, or the chemistry was awkward, or the work was published in a language the
+field stopped reading. Antimicrobial resistance has changed what counts as
+"enough." Colistin, shelved in the 1970s for nephrotoxicity, came back as a
+last-resort drug. The question is how many others are sitting in the same drawer.
+
+## Method
+
+Each candidate is screened against three gates:
+
+1. **The blocker is gone.** The stated reason for shelving no longer applies —
+   because the need changed, the tooling changed, or the barrier was a language
+   wall that machine translation has removed.
+2. **Nobody is already on it.** No current clinical, preclinical, or patent
+   activity. A citation check since 2015 is the first pass.
+3. **The old evidence holds up.** The original data was not simply small,
+   uncontrolled, and flattering.
+
+A compound that clears all three is a candidate worth a wet lab's attention.
+Compounds that fail a gate stay in the dataset, marked, with the reason
+recorded — the negative results are part of the contribution.
+
+The critical design decision is that **"why it was shelved" is a fixed
+vocabulary, not free text.** That is what makes the dataset countable at the end
+instead of a pile of notes. See `data/reason_codes.csv`.
+
+## Layout
+
+```
+data/candidates.csv     one row per compound, the extraction table
+data/reason_codes.csv   the controlled vocabulary for "why shelved"
+docs/protocol.md        search strategy, inclusion/exclusion criteria, gates
+scripts/validate.py     checks candidates.csv against the vocabulary
+```
+
+The live working copy of the extraction table is a Claude Sheet; this CSV is the
+version of record that travels with the repo.
+
+## Status
+
+Scaffold. No compounds extracted yet.
