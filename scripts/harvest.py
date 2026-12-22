@@ -1,21 +1,51 @@
 #!/usr/bin/env python3
-"""Harvest PubMed metadata into a resumable JSONL index.
+"""Harvest PubMed metadata into a resumable, reconcilable JSONL index.
 
 Builds the pointer file: one line per record, every line carrying enough to
 find the paper again. Does not fetch full text.
 
+    python3 scripts/harvest.py --preset antibacterial-to-1980 --dry-run
     python3 scripts/harvest.py --preset antibacterial-to-1980
-    python3 scripts/harvest.py --query 'albomycin' --out data/index/albomycin.jsonl
+    python3 scripts/harvest.py --preset antibacterial-to-1980 --verify
 
 Set NCBI_API_KEY in the environment to go from 3 to 10 requests a second.
 Safe to interrupt: rerun the same command and it picks up where it stopped.
+
+HOW THIS AVOIDS LOSING RECORDS SILENTLY
+---------------------------------------
+The harvest runs in two phases.
+
+Phase 1 freezes the result set. ESearch is paged once and every PMID is written
+to a sidecar `.ids.json.gz` with the query, the date bounds, the retrieval
+timestamp and a digest of the sorted ID list. Nothing is counted as retrieved
+until its PMID is on that list.
+
+Phase 2 fetches those PMIDs explicitly, in batches, by ID. Progress is measured
+by PMIDs actually written, never by the size of a batch that was requested. A
+batch that returns fewer records than it asked for is retried once and anything
+still absent is written to a `.missing.json` report; the run then exits non-zero.
+
+This matters because the previous implementation advanced its counter by the
+requested batch size regardless of what came back, so a syntactically valid but
+empty PubmedArticleSet produced "2/2 (100.0%) - 0 written / done: 0 records"
+with a checkpoint reading done=2, total=2, and exit status 0. A later resume saw
+a complete harvest and fetched nothing.
+
+Paging a live history server by numeric offset is also not reproducible: the
+offsets address a result set that can change between sessions as PubMed is
+reindexed, so an interrupted run resumed days later can skip or repeat records
+with nothing to show for it. Fetching a frozen ID list by ID removes that class
+of failure, and `--verify` rechecks the live count against the frozen list and
+reports any drift rather than hiding it.
 """
 
 import argparse
 import gzip
+import hashlib
 import json
 import os
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.parse
@@ -27,8 +57,17 @@ EUTILS = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils"
 ROOT = Path(__file__).resolve().parent.parent
 TOOL = "skrbls-shelved-antibiotics"
 
+# Official NLM limits, checked against
+# https://www.nlm.nih.gov/dataguide/eutilities/utilities.html on 2026-12-22:
+#   ESearch retmax maximum 100,000 UIDs per request, page with retstart
+#   EFetch  retmax maximum  10,000 records per request, page with retstart
+# We stay well inside both. 200 records per EFetch keeps each XML response
+# small enough to parse and retry cheaply.
+ESEARCH_PAGE = 100_000
+EFETCH_MAX = 10_000
+DEFAULT_BATCH = 200
+
 PRESETS = {
-    # The main corpus. 187,815 records as of 2026-12-21.
     "antibacterial-to-1980": {
         "term": '"anti-bacterial agents"[Pharmacological Action]',
         "maxdate": "1980",
@@ -45,6 +84,10 @@ PRESETS = {
         "out": "data/index/antibacterial_japanese_to_1980.jsonl.gz",
     },
 }
+
+
+class HarvestError(RuntimeError):
+    """A failure that must stop the harvest rather than be counted as progress."""
 
 
 # ---------------------------------------------------------------- networking
@@ -68,15 +111,16 @@ def fetch(path, params, throttle, attempts=5):
     params = {**params, "tool": TOOL}
     if key:
         params["api_key"] = key
-    url = f"{EUTILS}/{path}?" + urllib.parse.urlencode(params)
+    data = urllib.parse.urlencode(params).encode("ascii")
+    url = f"{EUTILS}/{path}"
 
     for attempt in range(attempts):
         throttle.wait()
         try:
-            with urllib.request.urlopen(url, timeout=120) as resp:
+            # POST: an explicit ID list can exceed a safe URL length.
+            with urllib.request.urlopen(url, data=data, timeout=120) as resp:
                 return resp.read()
         except urllib.error.HTTPError as exc:
-            # 429 is the rate limiter; 5xx is NCBI having a moment. Both retry.
             if exc.code in (429, 500, 502, 503, 504) and attempt < attempts - 1:
                 backoff = 2 ** attempt
                 print(f"  HTTP {exc.code}, retrying in {backoff}s", file=sys.stderr)
@@ -90,7 +134,27 @@ def fetch(path, params, throttle, attempts=5):
                 time.sleep(backoff)
                 continue
             raise
-    raise RuntimeError("unreachable")
+    raise HarvestError("retries exhausted")
+
+
+def parse_xml(xml_bytes, what):
+    """Parse, and treat an API error carried inside valid XML as a failure."""
+    if not xml_bytes or not xml_bytes.strip():
+        raise HarvestError(f"{what}: empty response body")
+    try:
+        root = ET.fromstring(xml_bytes)
+    except ET.ParseError as exc:
+        raise HarvestError(f"{what}: response is not well-formed XML ({exc})") from exc
+
+    # NCBI returns 200 with <ERROR> or <ErrorList> inside otherwise valid XML.
+    err = root.find("ERROR")
+    if err is not None and (err.text or "").strip():
+        raise HarvestError(f"{what}: NCBI reported an error: {err.text.strip()}")
+    errlist = root.find("ErrorList")
+    if errlist is not None and len(errlist):
+        detail = "; ".join(f"{e.tag}={(e.text or '').strip()}" for e in errlist)
+        raise HarvestError(f"{what}: NCBI ErrorList: {detail}")
+    return root
 
 
 # ------------------------------------------------------------------- parsing
@@ -117,7 +181,6 @@ def parse_article(art):
         if t and aid.text:
             ids[t] = aid.text.strip()
 
-    # Year: prefer the article's own date, fall back to the MedlineDate string.
     year = None
     pubdate = article.find("./Journal/JournalIssue/PubDate") if article is not None else None
     if pubdate is not None:
@@ -168,87 +231,351 @@ def parse_article(art):
 
 
 def parse_batch(xml_bytes):
-    root = ET.fromstring(xml_bytes)
-    out = []
-    for art in root.findall("PubmedArticle"):
+    """-> (records, malformed_count). A record with no PMID cannot be indexed."""
+    root = parse_xml(xml_bytes, "efetch")
+    out, malformed = [], 0
+    # PubmedBookArticle also appears in PubMed; count it rather than drop it blind.
+    for art in list(root.findall("PubmedArticle")) + list(root.findall("PubmedBookArticle")):
         rec = parse_article(art)
-        if rec and rec["pmid"]:
+        if rec and rec.get("pmid"):
             out.append(rec)
-    return out
+        else:
+            malformed += 1
+    return out, malformed
 
 
-# ----------------------------------------------------------------- harvesting
+# ------------------------------------------------------------------- storage
 
 def open_out(path, mode):
     return gzip.open(path, mode + "t", encoding="utf-8") if str(path).endswith(".gz") \
         else open(path, mode, encoding="utf-8")
 
 
-def harvest(term, out_path, mindate=None, maxdate=None, batch=200, limit=None, dry_run=False):
-    throttle = Throttle(10 if os.environ.get("NCBI_API_KEY") else 3)
+def write_json_atomic(path, obj):
+    """Write via a temp file in the same directory, then replace."""
+    path = Path(path)
+    fd, tmp = tempfile.mkstemp(dir=str(path.parent), suffix=".tmp")
+    try:
+        with os.fdopen(fd, "w", encoding="utf-8") as fh:
+            json.dump(obj, fh, indent=2)
+            fh.flush()
+            os.fsync(fh.fileno())
+        os.replace(tmp, path)
+    except BaseException:
+        Path(tmp).unlink(missing_ok=True)
+        raise
 
-    search = {"db": "pubmed", "term": term, "usehistory": "y", "retmax": 0}
+
+def read_index(path):
+    """Read an index, tolerating a truncated tail from an interrupted write.
+
+    -> (pmids, good_lines, truncated). gzip raises on a short final member, and
+    a crash mid-write leaves exactly that, so the tail is dropped rather than
+    the whole file being treated as unreadable or, worse, as complete.
+    """
+    pmids, good, truncated = [], [], False
+    if not Path(path).exists():
+        return pmids, good, truncated
+    try:
+        with open_out(path, "r") as fh:
+            for line in fh:
+                if not line.strip():
+                    continue
+                try:
+                    rec = json.loads(line)
+                except json.JSONDecodeError:
+                    truncated = True
+                    break
+                if not rec.get("pmid"):
+                    truncated = True
+                    break
+                pmids.append(str(rec["pmid"]))
+                good.append(line if line.endswith("\n") else line + "\n")
+    except (EOFError, gzip.BadGzipFile, OSError, zlib_error()):
+        truncated = True
+    return pmids, good, truncated
+
+
+def zlib_error():
+    import zlib
+    return zlib.error
+
+
+def rewrite_index(path, good_lines):
+    """Rebuild an index from its known-good lines after a truncated write."""
+    path = Path(path)
+    tmp = path.with_suffix(path.suffix + ".rebuild")
+    with open_out(tmp, "w") as fh:
+        for line in good_lines:
+            fh.write(line)
+    os.replace(tmp, path)
+
+
+def digest_ids(pmids):
+    h = hashlib.sha256()
+    for p in sorted(pmids, key=lambda x: int(x) if str(x).isdigit() else 0):
+        h.update(p.encode("ascii"))
+        h.update(b"\n")
+    return h.hexdigest()
+
+
+# ------------------------------------------------------------------- phase 1
+
+def search_ids(term, throttle, mindate=None, maxdate=None, limit=None):
+    """Resolve a query to the complete, frozen list of PMIDs."""
+    base = {"db": "pubmed", "term": term, "retmax": 0}
     if mindate or maxdate:
-        search.update({"datetype": "pdat", "mindate": mindate or "1780", "maxdate": maxdate or "3000"})
+        base.update({"datetype": "pdat",
+                     "mindate": mindate or "1780",
+                     "maxdate": maxdate or "3000"})
 
-    root = ET.fromstring(fetch("esearch.fcgi", search, throttle))
+    root = parse_xml(fetch("esearch.fcgi", base, throttle), "esearch count")
     total = int(root.findtext("Count") or 0)
-    webenv = root.findtext("WebEnv")
-    query_key = root.findtext("QueryKey")
     print(f"{total:,} records match")
+    if total == 0:
+        return total, []
+
+    want = min(total, limit) if limit else total
+    ids = []
+    while len(ids) < want:
+        page = {**base, "retstart": len(ids), "retmax": min(ESEARCH_PAGE, want - len(ids))}
+        root = parse_xml(fetch("esearch.fcgi", page, throttle),
+                         f"esearch page at {len(ids)}")
+        got = [e.text.strip() for e in root.findall("./IdList/Id") if e.text]
+        if not got:
+            raise HarvestError(
+                f"esearch returned no IDs at retstart={len(ids)} while expecting "
+                f"{want - len(ids):,} more. Refusing to treat a short ID list as complete.")
+        ids.extend(got)
+        print(f"  ids {len(ids):,}/{want:,}", flush=True)
+
+    unique = list(dict.fromkeys(ids))
+    if len(unique) != len(ids):
+        print(f"  note: ESearch returned {len(ids) - len(unique):,} duplicate ID(s); "
+              f"de-duplicated", file=sys.stderr)
+    if not limit and len(unique) != total:
+        print(f"  note: ESearch Count was {total:,} but {len(unique):,} unique IDs were "
+              f"returned. Using the IDs actually retrieved.", file=sys.stderr)
+    return total, unique
+
+
+# ------------------------------------------------------------------- phase 2
+
+def harvest(term, out_path, mindate=None, maxdate=None, batch=DEFAULT_BATCH,
+            limit=None, dry_run=False, throttle=None):
+    """-> (total_matched, records_written). Raises HarvestError on data loss."""
+    if batch > EFETCH_MAX:
+        raise HarvestError(f"batch {batch} exceeds the EFetch maximum of {EFETCH_MAX:,}")
+    throttle = throttle or Throttle(10 if os.environ.get("NCBI_API_KEY") else 3)
+
+    out_path = Path(out_path)
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    ids_path = Path(str(out_path) + ".ids.json.gz")
+    state_path = Path(str(out_path) + ".state.json")
+    missing_path = Path(str(out_path) + ".missing.json")
+
+    query_key = {"term": term, "db": "pubmed",
+                 "mindate": mindate, "maxdate": maxdate}
+
+    # ---- frozen ID list -------------------------------------------------
+    frozen = None
+    if ids_path.exists() and not dry_run:
+        with gzip.open(ids_path, "rt", encoding="utf-8") as fh:
+            frozen = json.load(fh)
+        if frozen.get("query") != query_key:
+            print("frozen ID list is for a different query; re-running the search")
+            print(f"  stored: {frozen.get('query')}")
+            print(f"  wanted: {query_key}")
+            frozen = None
+
+    if frozen is None:
+        total, ids = search_ids(term, throttle, mindate, maxdate, limit)
+        if dry_run:
+            print("dry run: counted only, nothing fetched")
+            return total, 0
+        frozen = {
+            "query": query_key,
+            "retrieved_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+            "esearch_count": total,
+            "ids": ids,
+            "ids_digest": digest_ids(ids),
+        }
+        with gzip.open(ids_path, "wt", encoding="utf-8") as fh:
+            json.dump(frozen, fh)
+        print(f"froze {len(ids):,} PMIDs in {ids_path.name}")
+    else:
+        total = frozen["esearch_count"]
+        print(f"reusing {len(frozen['ids']):,} frozen PMIDs from "
+              f"{frozen['retrieved_at']}")
 
     if dry_run:
         print("dry run: counted only, nothing fetched")
         return total, 0
 
-    target = min(total, limit) if limit else total
-    out_path = Path(out_path)
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    state_path = out_path.with_suffix(out_path.suffix + ".state.json")
+    ids = [str(i) for i in frozen["ids"]]
+    ids_digest = frozen["ids_digest"]
 
-    done = 0
-    if state_path.exists() and out_path.exists():
-        state = json.loads(state_path.read_text())
-        if state.get("term") == term and state.get("maxdate") == maxdate:
-            done = state.get("done", 0)
-            print(f"resuming at record {done:,}")
-        else:
-            print("state file is for a different query; starting over")
+    # ---- reconcile the checkpoint against what is actually on disk -------
+    written_pmids, good_lines, truncated = read_index(out_path)
+    if truncated:
+        print(f"output was truncated mid-write; rebuilding from "
+              f"{len(good_lines):,} good line(s)", file=sys.stderr)
+        rewrite_index(out_path, good_lines)
+        written_pmids, good_lines, truncated = read_index(out_path)
 
-    seen = set()
-    if done:
-        with open_out(out_path, "r") as fh:
-            for line in fh:
-                try:
-                    seen.add(json.loads(line)["pmid"])
-                except (json.JSONDecodeError, KeyError):
-                    pass
+    seen = set(written_pmids)
+    if len(seen) != len(written_pmids):
+        print(f"note: index held {len(written_pmids) - len(seen):,} duplicate "
+              f"record(s); they are counted once", file=sys.stderr)
 
-    written = len(seen)
-    with open_out(out_path, "a" if done else "w") as fh:
-        while done < target:
-            size = min(batch, target - done)
-            xml_bytes = fetch("efetch.fcgi", {
-                "db": "pubmed", "WebEnv": webenv, "query_key": query_key,
-                "retstart": done, "retmax": size, "retmode": "xml",
-            }, throttle)
+    if state_path.exists():
+        try:
+            state = json.loads(state_path.read_text())
+        except json.JSONDecodeError:
+            state = {}
+        if state.get("ids_digest") != ids_digest:
+            print("checkpoint does not match the frozen ID list; ignoring it",
+                  file=sys.stderr)
+        elif state.get("written") != len(seen):
+            # The authority is the output file, never the checkpoint.
+            print(f"checkpoint says {state.get('written')} written, the index holds "
+                  f"{len(seen)}. Trusting the index.", file=sys.stderr)
 
-            for rec in parse_batch(xml_bytes):
+    todo = [p for p in ids if p not in seen]
+    if seen:
+        print(f"resuming: {len(seen):,} already in the index, {len(todo):,} to fetch")
+
+    # ---- fetch ----------------------------------------------------------
+    missing, malformed_total = [], 0
+    with open_out(out_path, "a" if seen else "w") as fh:
+        for start in range(0, len(todo), batch):
+            chunk = todo[start:start + batch]
+            records, malformed = efetch_ids(chunk, throttle)
+            malformed_total += malformed
+
+            returned = {r["pmid"] for r in records}
+            absent = [p for p in chunk if p not in returned]
+            if absent:
+                # One retry: a short response is usually transient.
+                retry_records, retry_malformed = efetch_ids(absent, throttle)
+                malformed_total += retry_malformed
+                records.extend(retry_records)
+                returned |= {r["pmid"] for r in retry_records}
+                absent = [p for p in chunk if p not in returned]
+
+            for rec in records:
                 if rec["pmid"] in seen:
                     continue
                 seen.add(rec["pmid"])
                 fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
-                written += 1
 
-            done += size
             fh.flush()
-            state_path.write_text(json.dumps(
-                {"term": term, "maxdate": maxdate, "done": done, "total": total}))
-            pct = 100 * done / target if target else 100
-            print(f"  {done:,}/{target:,} ({pct:.1f}%) · {written:,} written", flush=True)
+            os.fsync(fh.fileno() if hasattr(fh, "fileno") else fh.myfileobj.fileno())
+
+            if absent:
+                missing.extend(absent)
+                print(f"  {len(absent)} record(s) requested and not returned: "
+                      f"{', '.join(absent[:5])}{'...' if len(absent) > 5 else ''}",
+                      file=sys.stderr)
+
+            write_json_atomic(state_path, {
+                "query": query_key,
+                "ids_digest": ids_digest,
+                "expected": len(ids),
+                "written": len(seen),
+                "missing": len(missing),
+                "updated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
+            })
+            pct = 100 * len(seen) / len(ids) if ids else 100
+            print(f"  {len(seen):,}/{len(ids):,} ({pct:.1f}%) written", flush=True)
+
+    # ---- reconcile -------------------------------------------------------
+    written = len(seen)
+    on_disk, _, _ = read_index(out_path)
+    if len(set(on_disk)) != written:
+        raise HarvestError(
+            f"checkpoint and output disagree after the run: counted {written}, "
+            f"the index holds {len(set(on_disk))}")
+
+    if malformed_total:
+        print(f"\n{malformed_total:,} returned record(s) had no usable PMID and "
+              f"could not be indexed", file=sys.stderr)
+
+    if missing:
+        write_json_atomic(missing_path, {
+            "query": query_key, "ids_digest": ids_digest,
+            "expected": len(ids), "written": written,
+            "missing_count": len(missing), "missing_pmids": missing,
+        })
+        raise HarvestError(
+            f"INCOMPLETE: {written:,} of {len(ids):,} records written, "
+            f"{len(missing):,} requested PMIDs never returned. "
+            f"Listed in {missing_path.name}. Rerun to retry only those.")
+
+    if written != len(ids):
+        raise HarvestError(
+            f"INCOMPLETE: expected {len(ids):,} records, wrote {written:,}, "
+            f"with nothing recorded as missing. Refusing to report success.")
 
     print(f"done: {written:,} records in {out_path}")
+    print(f"complete: every one of the {len(ids):,} frozen PMIDs is in the index")
     return total, written
+
+
+def efetch_ids(pmids, throttle):
+    """Fetch an explicit list of PMIDs. -> (records, malformed_count)."""
+    if not pmids:
+        return [], 0
+    xml_bytes = fetch("efetch.fcgi", {
+        "db": "pubmed", "id": ",".join(pmids), "retmode": "xml",
+    }, throttle)
+    return parse_batch(xml_bytes)
+
+
+def verify(out_path, throttle=None):
+    """Recheck a finished index against its frozen list and the live count."""
+    throttle = throttle or Throttle(10 if os.environ.get("NCBI_API_KEY") else 3)
+    out_path = Path(out_path)
+    ids_path = Path(str(out_path) + ".ids.json.gz")
+    if not ids_path.exists():
+        raise HarvestError(f"no frozen ID list at {ids_path}")
+    with gzip.open(ids_path, "rt", encoding="utf-8") as fh:
+        frozen = json.load(fh)
+
+    ids = {str(i) for i in frozen["ids"]}
+    on_disk, _, truncated = read_index(out_path)
+    have = set(on_disk)
+
+    print(f"frozen list:  {len(ids):,} PMIDs, retrieved {frozen['retrieved_at']}")
+    print(f"index holds:  {len(have):,} unique records "
+          f"({len(on_disk) - len(have):,} duplicate line(s))")
+    if truncated:
+        print("index is TRUNCATED: the final record is incomplete")
+
+    missing = ids - have
+    extra = have - ids
+    print(f"missing:      {len(missing):,}")
+    print(f"not in list:  {len(extra):,}")
+
+    q = frozen["query"]
+    base = {"db": "pubmed", "term": q["term"], "retmax": 0}
+    if q.get("mindate") or q.get("maxdate"):
+        base.update({"datetype": "pdat",
+                     "mindate": q.get("mindate") or "1780",
+                     "maxdate": q.get("maxdate") or "3000"})
+    root = parse_xml(fetch("esearch.fcgi", base, throttle), "esearch recount")
+    live = int(root.findtext("Count") or 0)
+    drift = live - frozen["esearch_count"]
+    print(f"live count:   {live:,} (frozen at {frozen['esearch_count']:,}, "
+          f"drift {drift:+,})")
+    if drift:
+        print("  The result set has changed since the harvest. The index still "
+              "describes the frozen set, which is what the review is built on; "
+              "report both numbers rather than silently re-harvesting.")
+
+    ok = not missing and not extra and not truncated
+    print("\nVERIFIED" if ok else "\nNOT VERIFIED")
+    return 0 if ok else 1
 
 
 def main():
@@ -259,9 +586,12 @@ def main():
     ap.add_argument("--out", help="output path; .gz is compressed")
     ap.add_argument("--from", dest="mindate", help="earliest publication year")
     ap.add_argument("--to", dest="maxdate", help="latest publication year")
-    ap.add_argument("--batch", type=int, default=200, help="records per request (max 200)")
+    ap.add_argument("--batch", type=int, default=DEFAULT_BATCH,
+                    help=f"records per EFetch request (max {EFETCH_MAX:,})")
     ap.add_argument("--limit", type=int, help="stop after this many, for testing")
     ap.add_argument("--dry-run", action="store_true", help="report the count and stop")
+    ap.add_argument("--verify", action="store_true",
+                    help="recheck an existing index against its frozen ID list")
     args = ap.parse_args()
 
     if args.preset:
@@ -275,9 +605,17 @@ def main():
     else:
         ap.error("give --preset or --query")
 
-    harvest(term, out, mindate=mindate, maxdate=maxdate,
-            batch=min(args.batch, 200), limit=args.limit, dry_run=args.dry_run)
+    try:
+        if args.verify:
+            return verify(out)
+        harvest(term, out, mindate=mindate, maxdate=maxdate,
+                batch=min(args.batch, EFETCH_MAX), limit=args.limit,
+                dry_run=args.dry_run)
+    except HarvestError as exc:
+        print(f"\nharvest failed: {exc}", file=sys.stderr)
+        return 1
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
