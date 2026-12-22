@@ -32,6 +32,22 @@ Non-English sources are a deliberate target, not an afterthought. A compound
 described only in Russian or Japanese in 1962 has had sixty years of the field
 not reading it, and that is itself one of the blockers this review tests.
 
+## What counts as shelved
+
+A compound is shelved if it was published with evidence of antibacterial
+activity and development then stopped before sustained clinical use. That takes
+in three distinct cases, which are coded differently:
+
+- **Stopped for a stated reason** — a decision is on record. Code it.
+- **Never exploited** (`NEVER`) — no decision is recorded; the work was
+  published, showed activity, and nobody took it up. Gamma-actinorhodin is this
+  case, and it is probably the largest one.
+- **Withdrawn after use** — reached the clinic and was pulled. In scope, but
+  flagged, because the evidence base is different.
+
+A compound shelved and later revived stays in the dataset and fails gate 2.
+Those rows are the proof cases, not the candidates.
+
 ## Inclusion
 
 - A natural-product, semi-synthetic, or wholly synthetic antibacterial compound
@@ -96,3 +112,30 @@ A row coded `TOX` with no `harm_type` is incomplete, and the validator says so.
 Gate 1 for a safety row is stricter than elsewhere: the question is not whether
 the harm was real, but whether it is still disqualifying given the alternatives
 and the delivery options available now.
+
+## The language wall
+
+Roughly half the first eighteen candidates have their primary literature in
+Russian, Japanese, or French, and this turns out to be the sharpest finding of
+the first pass: for several compounds the English-language record states that
+the work stopped and does not state why.
+
+Albomycin is the clearest instance. Discovered by Gause's group in Moscow in
+1947, used clinically in the USSR, then dropped — and a 2007 mouse study found
+a single 1 mg/kg dose cleared *Streptococcus pneumoniae*. The reason it stopped
+is not in any English source found so far. It is in the Russian literature or it
+is nowhere.
+
+This changes where the effort goes. Reviews written from inside those
+literatures are the way in: the heliomycin review comes from the Gause Institute
+itself, so its reference list is a reading list for the Russian-language record.
+
+Two practical rules follow:
+
+1. Record `language` for every row, as the primary source's language, not the
+   review's. Counting that column is a result in itself.
+2. Where only a review states the reason, mark the row `needs full text` rather
+   than coding from the review. A review's account of why something was dropped
+   is secondary evidence, and several of these reviews imply a reason — through
+   what their derivative programmes are trying to fix — without ever stating one.
+   Inferring from that is how a scoping review turns into a story.

@@ -8,4 +8,5 @@ SPEC,Narrow spectrum,Dropped for covering too few organisms to be worth developi
 PK,Poor absorption / PK,Dropped on absorption, distribution, or half-life.
 EFF,Judged ineffective,Recorded as not working. Distinct from ALT: the claim is about the compound, and may have been wrong.
 REG,Regulatory / never filed,"Blocked by approval or filing, not by any finding about the compound. Often region-specific."
+NEVER,Never exploited,"No decision to stop is recorded. The compound was published, showed activity, and simply was not taken up."
 NONE,Reason not stated,The record shows the work stopping and gives no reason. Do not infer one.
