@@ -1,0 +1,33 @@
+field,value,definition
+record_class,review_population,"Counts in the review's denominators. In window, meets eligibility."
+record_class,out_of_window_control,Retained for audit and calibration only. Reported separately and never in a review denominator.
+record_class,revived_comparator,Shelved and later revived. Retained as a proof case; reported separately from the candidate population.
+record_class,calibration_example,"Seeded to test the screen or the vocabulary, not drawn from the search. Never in a denominator."
+record_class,pending_eligibility_decision,Eligibility turns on an unresolved researcher decision (see docs/decision-memo.md). Held out of every denominator until that decision is made.
+extraction_status,not_started,No extraction attempted.
+extraction_status,in_progress,"Extraction begun, fields incomplete."
+extraction_status,awaiting_full_text,Extraction blocked pending a full text that has been identified.
+extraction_status,blocked_no_access,Full text identified but not obtainable; the obstacle is recorded in notes.
+extraction_status,extracted,Every required field populated from an examined source.
+development_status,undetermined,Not yet established what happened to the programme. The default.
+development_status,never_exploited,Published with activity; no development programme is recorded as having begun.
+development_status,stopped_before_sustained_use,Development is documented as having begun and stopped before sustained clinical use.
+development_status,withdrawn_after_clinical_use,Reached clinical use and was withdrawn.
+development_status,revived_after_discontinuation,"Discontinued, then returned to clinical use."
+development_status,region_specific_use,In use in some jurisdictions and not others. Record which in notes.
+development_status,sustained_current_use,In continuous clinical use. Excluded from the review population.
+evidence_availability,not_searched,No search for decision evidence has been run.
+evidence_availability,not_located,"Searched and no statement of a reason was found. Records the search, not an absence in the world."
+evidence_availability,secondary_only,A reason is stated only in a review or other secondary source.
+evidence_availability,primary_identified_not_examined,A primary source likely to carry the reason has been identified but not read.
+evidence_availability,inaccessible,Primary source identified and not obtainable.
+evidence_availability,primary_examined,A primary source has been read in full.
+evidence_availability,conflicting,Two or more sources give irreconcilable accounts. Record both in notes.
+reason_evidence_tier,not_established,"No reason is assigned. Covers both 'searched, nothing found' and 'not yet searched'; evidence_availability says which."
+reason_evidence_tier,inferred,"A reason is suggested by what a later programme is trying to fix, or by context. Never counts as a finding."
+reason_evidence_tier,secondary_reported,"A secondary source states the reason. Counts in the descriptive secondary table, never in the verified count."
+reason_evidence_tier,primary_documented,"A primary source, examined in full, states the reason. The only tier that counts as verified."
+reason_confidence,none,No basis for a judgment.
+reason_confidence,low,"A single secondary mention, or a contested account."
+reason_confidence,moderate,"Consistent secondary reporting, or a primary source that is indirect."
+reason_confidence,high,Primary source states the reason plainly and nothing contradicts it.

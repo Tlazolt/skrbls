@@ -1,74 +1,266 @@
 #!/usr/bin/env python3
-"""Check candidates.csv against the controlled vocabulary and the gate logic.
+"""Check the extraction table and its vocabularies.
 
 Run from the repo root:  python3 scripts/validate.py
-Exits non-zero if anything is wrong, so it can sit in CI later.
+
+WHAT "CLEAN" MEANS HERE
+-----------------------
+This script checks STRUCTURAL VALIDITY ONLY:
+  - the CSVs parse with the exact expected header and field count
+  - every coded value is in its vocabulary
+  - the evidence states are mutually consistent
+  - no claim is recorded at a tier its own evidence cannot support
+
+It CANNOT check, and never asserts, that:
+  - an identifier resolves to a real record
+  - a quotation appears verbatim in the source it names
+  - the quotation actually supports the claim beside it
+  - a historical reason is correct
+
+Those require a reader. A clean run means "the table is well formed and
+internally consistent", never "the science is verified". The verification
+counts it prints are the honest ones: see docs/citation-audit.md.
 """
 
 import csv
 import sys
+from collections import Counter
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CANDIDATES = ROOT / "data" / "candidates.csv"
 CODES = ROOT / "data" / "reason_codes.csv"
+STATES = ROOT / "data" / "evidence_states.csv"
+
+MAX_QUOTE_WORDS = 15
+
+EXPECTED_HEADER = [
+    "compound", "record_class", "extraction_status", "development_status",
+    "evidence_availability", "reason_codes", "reason_evidence_tier",
+    "reason_confidence", "blocker_still_holds", "harm_type", "route_around",
+    "first_reported", "first_reported_source", "class_origin",
+    "evidence_quote", "quote_source", "quote_supports",
+    "source_primary", "source_secondary",
+    "language_primary_publication", "language_decision_evidence",
+    "language_source_consulted", "full_text_access", "translation_method",
+    "language_barrier_documented", "recent_citations", "already_revived",
+    "screen_status", "notes",
+]
+
+REQUIRED_NONEMPTY = ["compound", "record_class", "extraction_status",
+                     "development_status", "evidence_availability",
+                     "reason_evidence_tier", "reason_confidence", "screen_status"]
 
 BLOCKER_VALUES = {"no", "partly", "yes", "unknown", ""}
 STATUS_VALUES = {"not screened", "in", "out", "needs full text", ""}
-MAX_QUOTE_WORDS = 15
+YESNO = {"yes", "no", ""}
+
+# Only this tier counts as a verified historical reason.
+VERIFIED_TIER = "primary_documented"
+# Tiers that may never carry a reason code.
+NO_CODE_TIERS = {"not_established"}
 
 
-def load_codes():
-    with CODES.open(newline="", encoding="utf-8") as fh:
-        return {row["code"].strip() for row in csv.DictReader(fh)}
+def read_exact(path, expected_cols):
+    """Read a CSV, failing loudly on a field-count mismatch on any row."""
+    problems, rows, header = [], [], None
+    with path.open(newline="", encoding="utf-8") as fh:
+        for i, raw in enumerate(csv.reader(fh), start=1):
+            if i == 1:
+                header = raw
+                if expected_cols and header != expected_cols:
+                    extra = [c for c in header if c not in expected_cols]
+                    missing = [c for c in expected_cols if c not in header]
+                    problems.append(
+                        f"{path.name}: header does not match the expected {len(expected_cols)} "
+                        f"columns (extra: {extra or 'none'}; missing: {missing or 'none'})")
+                continue
+            if len(raw) != len(header):
+                problems.append(
+                    f"{path.name} line {i}: {len(raw)} fields, expected {len(header)} "
+                    f"- an unquoted comma or a stray quote")
+                continue
+            rows.append(dict(zip(header, raw)))
+    return header, rows, problems
+
+
+def load_vocab():
+    problems = []
+    _, code_rows, p = read_exact(CODES, ["code", "label", "definition"])
+    problems += p
+    _, state_rows, p = read_exact(STATES, ["field", "value", "definition"])
+    problems += p
+
+    codes = [r["code"].strip() for r in code_rows]
+    dupes = [c for c, n in Counter(codes).items() if n > 1]
+    if dupes:
+        problems.append(f"reason_codes.csv: duplicate code(s) {sorted(dupes)}")
+
+    states = {}
+    for r in state_rows:
+        states.setdefault(r["field"].strip(), set()).add(r["value"].strip())
+    for field, vals in states.items():
+        pairs = [(r["field"].strip(), r["value"].strip()) for r in state_rows]
+        d = [v for v, n in Counter(pairs).items() if n > 1]
+        if d:
+            problems.append(f"evidence_states.csv: duplicate entries {sorted(d)}")
+            break
+    return set(codes), states, problems
 
 
 def main():
-    codes = load_codes()
     problems = []
+    codes, states, p = load_vocab()
+    problems += p
 
-    with CANDIDATES.open(newline="", encoding="utf-8") as fh:
-        reader = csv.DictReader(fh)
-        rows = list(reader)
-
-    for n, row in enumerate(rows, start=2):  # row 1 is the header
-        name = (row.get("compound") or "").strip() or f"<unnamed row {n}>"
-
-        code = (row.get("why_shelved") or "").strip()
-        if code and code not in codes:
-            problems.append(f"row {n} ({name}): why_shelved '{code}' is not a known code")
-
-        blocker = (row.get("blocker_still_holds") or "").strip().lower()
-        if blocker not in BLOCKER_VALUES:
-            problems.append(f"row {n} ({name}): blocker_still_holds '{blocker}' is not allowed")
-
-        status = (row.get("screen_status") or "").strip().lower()
-        if status not in STATUS_VALUES:
-            problems.append(f"row {n} ({name}): screen_status '{status}' is not allowed")
-
-        quote = (row.get("evidence_quote") or "").strip()
-        if len(quote.split()) > MAX_QUOTE_WORDS:
-            problems.append(
-                f"row {n} ({name}): evidence_quote is {len(quote.split())} words, keep it under {MAX_QUOTE_WORDS}"
-            )
-        if code and code != "NONE" and not quote:
-            problems.append(f"row {n} ({name}): code '{code}' given with no supporting quote")
-
-        if code == "TOX" and not (row.get("harm_type") or "").strip():
-            problems.append(f"row {n} ({name}): coded TOX with no harm_type")
-
-        if status == "in" and blocker in {"yes", "unknown"}:
-            problems.append(
-                f"row {n} ({name}): screened in, but the blocker is '{blocker}' — gate 1 not cleared"
-            )
-
-    if problems:
-        print(f"{len(problems)} problem(s) in {CANDIDATES.name}:\n")
-        for p in problems:
-            print(f"  - {p}")
+    header, rows, p = read_exact(CANDIDATES, EXPECTED_HEADER)
+    problems += p
+    if not rows:
+        print("\n".join(problems) or "no rows read")
         return 1
 
-    print(f"{len(rows)} row(s) checked, all clean.")
+    seen = Counter(r["compound"].strip().lower() for r in rows)
+    for name, n in seen.items():
+        if n > 1:
+            problems.append(f"candidates.csv: compound '{name}' appears {n} times")
+
+    for i, row in enumerate(rows, start=2):
+        name = (row.get("compound") or "").strip() or f"<unnamed row {i}>"
+        g = lambda k: (row.get(k) or "").strip()
+
+        for field in REQUIRED_NONEMPTY:
+            if not g(field):
+                problems.append(f"row {i} ({name}): required field '{field}' is empty")
+
+        # -- vocabularies -------------------------------------------------
+        for field in ("record_class", "extraction_status", "development_status",
+                      "evidence_availability", "reason_evidence_tier", "reason_confidence"):
+            v = g(field)
+            if v and field in states and v not in states[field]:
+                problems.append(
+                    f"row {i} ({name}): {field} '{v}' is not in evidence_states.csv")
+
+        row_codes = [c.strip() for c in g("reason_codes").split("|") if c.strip()]
+        for c in row_codes:
+            if c not in codes:
+                problems.append(f"row {i} ({name}): reason code '{c}' is not a known code")
+        if len(row_codes) != len(set(row_codes)):
+            problems.append(f"row {i} ({name}): reason_codes repeats a code")
+
+        if g("blocker_still_holds").lower() not in BLOCKER_VALUES:
+            problems.append(f"row {i} ({name}): blocker_still_holds "
+                            f"'{g('blocker_still_holds')}' is not allowed")
+        if g("screen_status").lower() not in STATUS_VALUES:
+            problems.append(f"row {i} ({name}): screen_status "
+                            f"'{g('screen_status')}' is not allowed")
+        if g("language_barrier_documented").lower() not in YESNO:
+            problems.append(f"row {i} ({name}): language_barrier_documented must be "
+                            f"yes, no or empty, not '{g('language_barrier_documented')}'")
+
+        # -- quotations ---------------------------------------------------
+        quote = g("evidence_quote")
+        if len(quote.split()) > MAX_QUOTE_WORDS:
+            problems.append(f"row {i} ({name}): evidence_quote is {len(quote.split())} "
+                            f"words, the limit is {MAX_QUOTE_WORDS}")
+        if quote and not g("quote_source"):
+            problems.append(f"row {i} ({name}): a quote is given with no quote_source")
+        if quote and not g("quote_supports"):
+            problems.append(f"row {i} ({name}): a quote is given with no quote_supports - "
+                            f"state what the quote does and does not establish")
+        if g("quote_source") and not quote:
+            problems.append(f"row {i} ({name}): quote_source is set with no quote")
+
+        # -- tier / code consistency --------------------------------------
+        tier = g("reason_evidence_tier")
+        if row_codes and tier in NO_CODE_TIERS:
+            problems.append(f"row {i} ({name}): reason_codes {row_codes} recorded at tier "
+                            f"'{tier}', which may not carry a code")
+        if row_codes and not tier:
+            problems.append(f"row {i} ({name}): reason_codes given with no evidence tier")
+        if tier == "inferred" and row_codes:
+            problems.append(f"row {i} ({name}): an inferred reason may never be coded - "
+                            f"record the inference in notes instead")
+
+        # A verified reason needs primary evidence actually in hand.
+        if tier == VERIFIED_TIER:
+            if not row_codes:
+                problems.append(f"row {i} ({name}): tier is {VERIFIED_TIER} with no reason code")
+            if not g("source_primary"):
+                problems.append(f"row {i} ({name}): tier is {VERIFIED_TIER} with no source_primary")
+            if not quote:
+                problems.append(f"row {i} ({name}): tier is {VERIFIED_TIER} with no evidence_quote")
+            if g("evidence_availability") != "primary_examined":
+                problems.append(
+                    f"row {i} ({name}): tier is {VERIFIED_TIER} but evidence_availability is "
+                    f"'{g('evidence_availability')}' - a reason cannot be primary-documented "
+                    f"from a source nobody has read")
+            if g("extraction_status") != "extracted":
+                problems.append(
+                    f"row {i} ({name}): tier is {VERIFIED_TIER} but extraction_status is "
+                    f"'{g('extraction_status')}'")
+        if tier == "secondary_reported" and not g("source_secondary"):
+            problems.append(f"row {i} ({name}): secondary_reported with no source_secondary")
+
+        if "TOX" in row_codes and not g("harm_type"):
+            problems.append(f"row {i} ({name}): coded TOX with no harm_type")
+        if "LANG" in row_codes and g("language_barrier_documented").lower() != "yes":
+            problems.append(f"row {i} ({name}): coded LANG without "
+                            f"language_barrier_documented = yes")
+
+        # -- eligibility / screening consistency --------------------------
+        cls = g("record_class")
+        dev = g("development_status")
+        status = g("screen_status").lower()
+
+        if cls != "review_population" and status == "in":
+            problems.append(f"row {i} ({name}): record_class '{cls}' cannot be screened 'in' - "
+                            f"only the review population enters the candidate set")
+        if cls == "out_of_window_control" and status not in {"out", "not screened"}:
+            problems.append(f"row {i} ({name}): an out-of-window control must be 'out' "
+                            f"or 'not screened', not '{status}'")
+        if dev == "sustained_current_use" and cls == "review_population":
+            problems.append(f"row {i} ({name}): development_status is sustained_current_use, "
+                            f"which the exclusion criteria remove, but record_class is still "
+                            f"review_population - resolve the eligibility question or reclassify")
+        if dev == "revived_after_discontinuation" and cls == "review_population":
+            problems.append(f"row {i} ({name}): revived compounds are proof cases - "
+                            f"record_class should be revived_comparator")
+
+        # -- gate judgments -----------------------------------------------
+        if status == "in":
+            if g("blocker_still_holds").lower() in {"yes", "unknown", ""}:
+                problems.append(f"row {i} ({name}): screened in, but blocker_still_holds is "
+                                f"'{g('blocker_still_holds')}' - gate 1 is not cleared")
+            if tier != VERIFIED_TIER:
+                problems.append(f"row {i} ({name}): screened in at tier '{tier}' - a candidate "
+                                f"cannot clear the gates on an unverified reason")
+
+    # ---------------------------------------------------------------- report
+    tiers = Counter((r.get("reason_evidence_tier") or "").strip() for r in rows)
+    classes = Counter((r.get("record_class") or "").strip() for r in rows)
+    extraction = Counter((r.get("extraction_status") or "").strip() for r in rows)
+    verified = tiers.get(VERIFIED_TIER, 0)
+    population = classes.get("review_population", 0)
+
+    if problems:
+        print(f"{len(problems)} problem(s):\n")
+        for pr in problems:
+            print(f"  - {pr}")
+        return 1
+
+    print(f"STRUCTURAL CHECK PASSED: {len(rows)} row(s), {len(codes)} reason code(s).")
+    print("  This says the table is well formed and internally consistent.")
+    print("  It says nothing about whether any citation or quotation is real.\n")
+    print("Record class:      " + ", ".join(f"{k}={v}" for k, v in sorted(classes.items())))
+    print("Extraction status: " + ", ".join(f"{k}={v}" for k, v in sorted(extraction.items())))
+    print("Evidence tier:     " + ", ".join(f"{k}={v}" for k, v in sorted(tiers.items())))
+    print(f"\nVERIFIED historical reasons (primary source examined): {verified}")
+    print(f"Reasons reported by a secondary source only:            "
+          f"{tiers.get('secondary_reported', 0)}")
+    print(f"Rows in the review population:                          {population}")
+    if verified == 0:
+        print("\nNo reason in this table is yet verified against a primary source.")
+        print("Any document claiming otherwise is wrong. See docs/citation-audit.md.")
     return 0
 
 
