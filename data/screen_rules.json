@@ -1,53 +1,231 @@
 {
-  "version": "1.0",
-  "note": "Pass-1 structural screening rules. Recall-first: a record is only excluded on an explicit signal, and every exclusion is recorded with its reason. Edit this file rather than the script, so a rerun is checkable against a named rules version.",
-
-  "window": { "from": 1909, "to": 1980, "keep_missing_year": true },
-
+  "version": "2.0",
+  "note": "Pass-1 structural screening rules. Recall-first: a record is only excluded on an explicit signal, and every exclusion is recorded with its reason. Edit this file rather than the script, so a rerun is checkable against a named rules version. Protection is evaluated BEFORE the publication window, so a tracked compound is never excluded by any rule; an out-of-window protected record is kept and marked as an out-of-window control rather than entering the review population.",
+  "changelog": [
+    {
+      "version": "1.0",
+      "date": "2026-12-21",
+      "change": "Initial pilot rules."
+    },
+    {
+      "version": "2.0",
+      "date": "2026-12-22",
+      "change": "Protection moved ahead of the window check, resolving the contradiction between the protocol's promise that a tracked compound is never excluded and the code's ordering. never_exclude_compounds replaced by compound_identity, an explicit name-to-terms map, so protection is validated behaviourally per compound instead of by substring overlap."
+    }
+  ],
+  "window": {
+    "from": 1909,
+    "to": 1980,
+    "keep_missing_year": true
+  },
   "discovery_signals": [
-    "new antibiotic", "new antibiotics", "novel antibiotic", "antibiotic substance",
-    "isolation", "isolated from", "purification", "crystalline",
-    "fermentation", "culture fluid", "culture filtrate", "producing strain",
-    "biosynthesis", "biogenesis", "structure", "constitution", "chemistry",
-    "characterization", "characterisation", "identification",
-    "streptomyces", "actinomyces", "actinomycete", "aspergillus", "penicillium",
-    "bacillus", "micromonospora", "nocardia", "fungus", "mould", "mold",
-    "screening", "search for", "antimicrobial spectrum", "antibacterial spectrum",
-    "in vitro activity", "mode of action", "derivatives", "analogues", "analogs",
-    "synthesis", "semisynthetic", "toxicity", "pharmacology"
+    "new antibiotic",
+    "new antibiotics",
+    "novel antibiotic",
+    "antibiotic substance",
+    "isolation",
+    "isolated from",
+    "purification",
+    "crystalline",
+    "fermentation",
+    "culture fluid",
+    "culture filtrate",
+    "producing strain",
+    "biosynthesis",
+    "biogenesis",
+    "structure",
+    "constitution",
+    "chemistry",
+    "characterization",
+    "characterisation",
+    "identification",
+    "streptomyces",
+    "actinomyces",
+    "actinomycete",
+    "aspergillus",
+    "penicillium",
+    "bacillus",
+    "micromonospora",
+    "nocardia",
+    "fungus",
+    "mould",
+    "mold",
+    "screening",
+    "search for",
+    "antimicrobial spectrum",
+    "antibacterial spectrum",
+    "in vitro activity",
+    "mode of action",
+    "derivatives",
+    "analogues",
+    "analogs",
+    "synthesis",
+    "semisynthetic",
+    "toxicity",
+    "pharmacology"
   ],
-
   "clinical_only_signals": [
-    "case report", "a case of", "our experience", "clinical experience with",
-    "treatment of patients", "therapy of", "in the treatment of",
-    "nursing", "epidemic", "outbreak", "incidence of", "prevalence of",
-    "hospital infection", "cross infection", "prophylaxis in surgery"
+    "case report",
+    "a case of",
+    "our experience",
+    "clinical experience with",
+    "treatment of patients",
+    "therapy of",
+    "in the treatment of",
+    "nursing",
+    "epidemic",
+    "outbreak",
+    "incidence of",
+    "prevalence of",
+    "hospital infection",
+    "cross infection",
+    "prophylaxis in surgery"
   ],
-
   "methods_only_signals": [
-    "assay method", "method of assay", "determination of", "estimation of",
-    "paper chromatography of", "spectrophotometric determination",
-    "disc diffusion", "disk diffusion", "sensitivity testing", "susceptibility testing method",
-    "standardization", "standardisation", "quality control of", "sterility test",
-    "culture medium", "media for"
+    "assay method",
+    "method of assay",
+    "determination of",
+    "estimation of",
+    "paper chromatography of",
+    "spectrophotometric determination",
+    "disc diffusion",
+    "disk diffusion",
+    "sensitivity testing",
+    "susceptibility testing method",
+    "standardization",
+    "standardisation",
+    "quality control of",
+    "sterility test",
+    "culture medium",
+    "media for"
   ],
-
   "in_use_compounds": [
-    "penicillin", "benzylpenicillin", "amoxicillin", "ampicillin", "cloxacillin",
-    "streptomycin", "tetracycline", "oxytetracycline", "doxycycline", "chlortetracycline",
-    "erythromycin", "azithromycin", "clarithromycin", "gentamicin", "tobramycin",
-    "amikacin", "vancomycin", "ciprofloxacin", "nalidixic acid", "sulfamethoxazole",
-    "trimethoprim", "sulfadiazine", "rifampicin", "rifampin", "isoniazid",
-    "ethambutol", "pyrazinamide", "clindamycin", "lincomycin", "metronidazole",
-    "nitrofurantoin", "cephalexin", "cephalothin", "cefazolin", "ceftriaxone",
-    "chloramphenicol", "bacitracin", "neomycin", "polymyxin b"
+    "penicillin",
+    "benzylpenicillin",
+    "amoxicillin",
+    "ampicillin",
+    "cloxacillin",
+    "streptomycin",
+    "tetracycline",
+    "oxytetracycline",
+    "doxycycline",
+    "chlortetracycline",
+    "erythromycin",
+    "azithromycin",
+    "clarithromycin",
+    "gentamicin",
+    "tobramycin",
+    "amikacin",
+    "vancomycin",
+    "ciprofloxacin",
+    "nalidixic acid",
+    "sulfamethoxazole",
+    "trimethoprim",
+    "sulfadiazine",
+    "rifampicin",
+    "rifampin",
+    "isoniazid",
+    "ethambutol",
+    "pyrazinamide",
+    "clindamycin",
+    "lincomycin",
+    "metronidazole",
+    "nitrofurantoin",
+    "cephalexin",
+    "cephalothin",
+    "cefazolin",
+    "ceftriaxone",
+    "chloramphenicol",
+    "bacitracin",
+    "neomycin",
+    "polymyxin b"
   ],
-
-  "never_exclude_compounds": [
-    "albomycin", "streptothricin", "nourseothricin", "heliomycin", "resistomycin",
-    "eremomycin", "gramicidin", "negamycin", "siomycin", "actinorhodin",
-    "pleuromutilin", "thiostrepton", "pristinamycin", "novobiocin", "cycloserine",
-    "viomycin", "fusidic acid", "nitroxoline", "clioquinol", "colistin", "colimycin",
-    "ristomycin", "ristocetin", "olivomycin", "bruneomycin", "phleomycin", "mycomycin"
+  "compound_identity": {
+    "Colistin (polymyxin E)": [
+      "colistin",
+      "colimycin",
+      "colistimethate",
+      "polymyxin e"
+    ],
+    "Nitroxoline": [
+      "nitroxoline",
+      "5-nitro-8-hydroxyquinoline"
+    ],
+    "Clioquinol": [
+      "clioquinol",
+      "iodochlorhydroxyquin",
+      "chinoform"
+    ],
+    "Albomycin": [
+      "albomycin",
+      "albomycine"
+    ],
+    "Streptothricin / nourseothricin": [
+      "streptothricin",
+      "nourseothricin",
+      "racemomycin"
+    ],
+    "Heliomycin (resistomycin)": [
+      "heliomycin",
+      "resistomycin",
+      "geliomitsin"
+    ],
+    "Eremomycin": [
+      "eremomycin"
+    ],
+    "Gramicidin S": [
+      "gramicidin s",
+      "gramicidin soviet"
+    ],
+    "Negamycin": [
+      "negamycin"
+    ],
+    "Siomycin A": [
+      "siomycin",
+      "siomycin a"
+    ],
+    "gamma-Actinorhodin": [
+      "actinorhodin",
+      "gamma-actinorhodin"
+    ],
+    "Pleuromutilin": [
+      "pleuromutilin"
+    ],
+    "Thiostrepton": [
+      "thiostrepton",
+      "bryamycin",
+      "thiactin"
+    ],
+    "Pristinamycin": [
+      "pristinamycin",
+      "pyostacine"
+    ],
+    "Novobiocin": [
+      "novobiocin",
+      "cathomycin",
+      "streptonivicin"
+    ],
+    "Cycloserine": [
+      "cycloserine",
+      "oxamycin",
+      "seromycin"
+    ],
+    "Viomycin": [
+      "viomycin",
+      "tuberactinomycin",
+      "florimycin"
+    ],
+    "Fusidic acid": [
+      "fusidic acid",
+      "fusidin"
+    ]
+  },
+  "watchlist_compounds": [
+    "ristomycin",
+    "ristocetin",
+    "olivomycin",
+    "bruneomycin",
+    "phleomycin",
+    "mycomycin"
   ]
 }

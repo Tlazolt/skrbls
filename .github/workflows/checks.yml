@@ -18,11 +18,28 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Extraction table matches the vocabulary
+      - name: Extraction table is structurally valid and internally consistent
+        # Structural validity only. This never asserts that a citation resolves
+        # or that a quotation is real -- see docs/citation-audit.md.
         run: python3 scripts/validate.py
+
+      - name: Every tracked compound survives pass 1, checked behaviourally
+        # Runs the real screening function over probe records built to be
+        # excluded on every other ground. The check this replaced compared
+        # substrings of compound names against protected terms, never ran the
+        # screen, and reported a green build on the reviewed commit while the
+        # screen was in fact excluding the eremomycin and siomycin-A records as
+        # out of window.
+        run: python3 scripts/check_protection.py
 
       - name: Harvest parser
         run: python3 tests/test_parse.py
+
+      - name: Harvester integrity and resumability
+        run: python3 tests/test_harvest_integrity.py
+
+      - name: Harvester does not report an empty fetch as a complete harvest
+        run: python3 tests/test_harvest_legacy_repro.py
 
       - name: Pass-1 screening rules
         run: python3 tests/test_screen1.py
@@ -30,28 +47,20 @@ jobs:
       - name: Rules file is valid JSON
         run: python3 -c "import json; json.load(open('data/screen_rules.json'))"
 
-      - name: Every tracked compound is protected from pass-1 exclusion
-        # A compound in the extraction table that pass-1 would exclude is a
-        # silent data loss, so it fails the build rather than warning.
+      - name: Vocabularies parse to their exact expected shape
         run: |
           python3 - <<'PY'
-          import csv, json, re, sys
-          rules = json.load(open("data/screen_rules.json"))
-          protected = [t.lower() for t in rules["never_exclude_compounds"]]
-          missing = []
-          with open("data/candidates.csv", newline="", encoding="utf-8") as fh:
-              for row in csv.DictReader(fh):
-                  name = (row.get("compound") or "").strip()
-                  if not name:
-                      continue
-                  words = re.findall(r"[a-z]{4,}", name.lower())
-                  if not any(any(p in w or w in p for p in protected) for w in words):
-                      missing.append(name)
-          if missing:
-              print("In the extraction table but not protected in screen_rules.json:")
-              for m in missing:
-                  print("  -", m)
-              print("\nAdd each to never_exclude_compounds, or pass 1 may drop it.")
+          import csv, sys
+          bad = []
+          for path, cols in (("data/reason_codes.csv", 3),
+                             ("data/evidence_states.csv", 3)):
+              for i, row in enumerate(csv.reader(open(path, newline="", encoding="utf-8")), 1):
+                  if len(row) != cols:
+                      bad.append(f"{path} line {i}: {len(row)} fields, expected {cols}")
+          if bad:
+              print("Malformed vocabulary file(s) -- most likely an unquoted comma:")
+              for b in bad:
+                  print("  -", b)
               sys.exit(1)
-          print("every tracked compound is protected")
+          print("vocabularies parse correctly")
           PY

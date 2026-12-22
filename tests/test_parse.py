@@ -64,7 +64,7 @@ FIXTURE = """<?xml version="1.0"?>
 """
 
 def main():
-    recs = harvest.parse_batch(FIXTURE.encode("utf-8"))
+    recs, malformed = harvest.parse_batch(FIXTURE.encode("utf-8"))
     failures = []
 
     def check(cond, msg):
@@ -72,6 +72,7 @@ def main():
             failures.append(msg)
 
     check(len(recs) == 2, f"expected 2 records, got {len(recs)}")
+    check(malformed == 0, f"expected no malformed records, got {malformed}")
 
     old, new = recs[0], recs[1]
 
@@ -95,6 +96,29 @@ def main():
     # Markup inside a title must flatten, not truncate the title at the tag.
     check(new["title"] == "Albomycin is an effective antibiotic.",
           f"inline markup mishandled: {new['title']!r}")
+
+    # A record with no PMID cannot be indexed and must be counted, not dropped.
+    no_pmid = """<?xml version="1.0"?><PubmedArticleSet><PubmedArticle>
+     <MedlineCitation><Article><ArticleTitle>No identifier here.</ArticleTitle>
+     </Article></MedlineCitation></PubmedArticle></PubmedArticleSet>"""
+    got, bad = harvest.parse_batch(no_pmid.encode("utf-8"))
+    check(got == [] and bad == 1,
+          f"record with no PMID should be counted as malformed, got {got!r}/{bad}")
+
+    # An empty but well-formed set parses to nothing, and is not an error here --
+    # harvest() is what refuses to call that a completed batch.
+    empty = b'<?xml version="1.0"?><PubmedArticleSet></PubmedArticleSet>'
+    got, bad = harvest.parse_batch(empty)
+    check(got == [] and bad == 0, f"empty set should parse to nothing, got {got!r}/{bad}")
+
+    # An NCBI error carried inside valid XML must raise, not read as empty.
+    err = (b'<?xml version="1.0"?><PubmedArticleSet>'
+           b"<ERROR>Unable to obtain query #1</ERROR></PubmedArticleSet>")
+    try:
+        harvest.parse_batch(err)
+        check(False, "an embedded <ERROR> was treated as an empty result set")
+    except harvest.HarvestError:
+        pass
 
     if failures:
         print(f"{len(failures)} failure(s):")
