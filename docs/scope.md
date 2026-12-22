@@ -17,19 +17,29 @@ whole project.
 
 ## The finding that decides the plan
 
-**Pre-1966 PubMed records have no abstracts.** They come from OLDMEDLINE, which
-indexed titles only. Every one of the thirty Russian-language albomycin records
-returns "abstract not available".
+**Pre-1966 PubMed records generally carry no abstract.** They come from
+OLDMEDLINE, which indexed titles only. Every one of the thirty Russian-language
+albomycin records returns "abstract not available".
+
+"Generally" is doing real work in that sentence. The earlier draft asserted
+categorically that all pre-1966 records lack abstracts and all records from 1966
+onward have them, and used the year as the processing rule. Neither half is safe
+to assume: an indexed pre-1966 record may carry an abstract, and plenty of later
+records do not. **So the processing decision is made on the record's own
+`has_abstract` metadata, not on its year.** Publication year stays as a
+historical variable and is reported by decade. `scripts/index_stats.py` reports
+abstract availability by decade from the harvested index, so the actual
+distribution replaces the assumption as soon as the index exists.
 
 This matters more than the totals. An abstract-screening pipeline does not work
 on the oldest material, which is exactly the material this review is about. So
-screening runs in two modes:
+screening runs in two modes, chosen per record:
 
-- **1966 onward** — title plus abstract. Standard screening.
-- **Before 1966** — title only. A title like *"The inactivation of the
+- **Has an abstract** — title plus abstract. Standard screening.
+- **No abstract** — title only. A title like *"The inactivation of the
   antibiotic albomycin"* is the entire machine-readable record. Decisions are
-  coarser and the error rate is higher, so pre-1966 screening sorts into
-  *plausible* and *not*, never into a coded reason.
+  coarser and the error rate is higher, so these sort into *plausible* and
+  *not*, never into a coded reason.
 
 ## What each stage actually costs
 
@@ -50,7 +60,16 @@ the review is never finished.
 **Stage 2 — screen it. Weeks of part-time work.**
 
 Narrow by structured query first — compound-name patterns, journal, MeSH terms —
-before any model reads anything. That should cut 187,815 to somewhere in the
+before any model reads anything.
+
+> **The 20,000–40,000 figure below is an unvalidated estimate. The screen has
+> never been run.** It is a workload expectation used for planning, not a
+> measured result, and it must not be reported as one. Because the rules are
+> deliberately recall-first, the kept fraction may be far higher. If it is, the
+> response is to report the number and stage the reading — not to tighten the
+> rules until the number is comfortable. See `docs/screening-validation.md`.
+
+On that estimate the screen would cut 187,815 to somewhere in the
 20,000–40,000 range. Screening that volume of titles and abstracts is the part
 that consumes sessions, and it is the real constraint on a subscription being
 used for other projects too. Budget it in batches of a few thousand records,
@@ -76,7 +95,10 @@ nothing if your university does.
 - The 187,815 figure depends on one MeSH-based query. A different definition of
   "antibacterial" moves it substantially.
 - Screening accuracy on title-only records is unmeasured. It needs a
-  hand-checked sample before any count based on it is reported.
+  hand-checked sample before any count based on it is reported; the sampling
+  design is specified in `docs/screening-validation.md`.
+- The kept-fraction estimate above is an expectation, not a measurement, and is
+  labelled as one wherever it appears.
 
 ## Staging
 

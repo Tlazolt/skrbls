@@ -1,12 +1,26 @@
 # Screening protocol
 
-Written before extraction starts, so the rules are not shaped by what we find.
+**Status: pre-registration draft, revised after piloting.** This protocol was
+not written before extraction started. A pilot of eighteen compounds was
+extracted first, and several decisions here — two reason codes, then a third, the
+1909–1980 window, the two-mode screen — were shaped by what that pilot found.
+`docs/amendments.md` records which, and when. Nothing in this document should be
+read as prospectively specified unless that file says it was.
+
+What *has* not happened is systematic screening of the harvested corpus. The
+rules below are fixed before that begins, and `docs/screening-validation.md`
+sets out how they may and may not be changed once it has.
 
 ## Question
 
 For antibacterial compounds reported between 1909 and 1980 and not developed
 into sustained clinical use: what reason is recorded for stopping, and does that
 reason still hold under present-day conditions?
+
+These are two questions with different evidence standards, and the decision on
+whether to keep them joined is open — see `docs/decision-memo.md` Q1 and Q10. The
+historical question is answerable from the literature. The present-day question
+needs subject-matter expertise this project does not have.
 
 The window opens at 1909, with Ehrlich's salvarsan — the first deliberately
 screened antimicrobial, and the start of the practice this review is searching
@@ -20,6 +34,81 @@ thin at both ends — before penicillin there is little to find, and after the
 1960s little was being shelved — so findings are reported by decade, and the
 thin decades are themselves a result worth stating.
 
+## Unit of analysis
+
+**The unit is the compound–region–indication development programme**, and the
+row in `data/candidates.csv` is one compound. Where a compound has more than one
+development history, the row records the histories separately in `notes` and the
+coded fields describe the programme named in `development_status`.
+
+This needs saying because four units were previously mixed:
+
+| Unit | Where it appeared | Status now |
+| --- | --- | --- |
+| Chemical compound | one row per compound | The row key |
+| Development programme | implied by "development stopped" | What the coded reason describes |
+| Compound in a region | fusidic acid "never approved in the US" | Recorded in `development_status` as `region_specific_use`, with the region in `notes` |
+| Publication | the screening passes | A screening unit only; never an extraction unit |
+
+The same compound may have different histories in different countries. Fusidic
+acid was never approved in the United States and is in use elsewhere;
+nitroxoline is used for urinary infection in parts of Europe; cycloserine is in
+second-line tuberculosis use. A single global verdict on any of these would be
+false. **Whether the review concerns global discontinuation, regional
+discontinuation, or both, is the single most consequential open decision in the
+project** and is Q2 in the decision memo. Until it is answered, rows whose
+eligibility turns on it carry `record_class = pending_eligibility_decision` and
+are held out of every denominator.
+
+### What "sustained clinical use" means
+
+A compound is in sustained clinical use if it is currently used in routine
+clinical practice for a bacterial infection in at least one jurisdiction with a
+functioning regulator, continuously rather than as a recovered last resort.
+
+By that definition colistin is **not** in sustained use for this review's
+purposes: it was discontinued and brought back. That is why it is a
+`revived_comparator` and not an exclusion. Cycloserine, by contrast, appears to
+be in continuous second-line use and would be excluded — which is exactly why its
+eligibility is flagged rather than quietly decided.
+
+### What the date window applies to
+
+**The window applies to the first published report of antibacterial activity for
+the compound.** Not to the discovery, not to the historical decision, and not to
+the publication date of the evidence we read about either.
+
+This separation matters because evidence about an in-window event often sits
+outside the window. The 1981 paper making water-soluble siomycin-A derivatives
+is evidence about a compound first reported in 1961; a 2026 review of heliomycin
+is evidence about 1951. Both are admissible as evidence and neither is in the
+population.
+
+So:
+
+- `first_reported` is the year used for the window, and `first_reported_source`
+  records how that year is known. Nine rows currently carry a year that has not
+  been traced to a primary report, and the field says so.
+- A **source** may be of any date. An out-of-window source used as evidence
+  about an in-window compound is fine, and is recorded as such.
+- A **record** that names a tracked compound is always kept by pass 1, whatever
+  its year, but an out-of-window one is marked `control_out_of_window` and
+  enters no review denominator.
+
+## Denominators
+
+Reported counts state which of these they are over. Nothing is reported over
+"all rows in the table".
+
+| Denominator | What is in it |
+| --- | --- |
+| Review population | `record_class = review_population`. The only denominator for prevalence claims. |
+| Verified reasons | Rows at `reason_evidence_tier = primary_documented`. **Currently zero.** |
+| Secondary-reported reasons | Rows at `secondary_reported`. Descriptive only, reported separately and never added to the verified count. |
+| Revived comparators | `record_class = revived_comparator`. Proof cases. Reported separately. |
+| Out-of-window controls | `record_class = out_of_window_control`. Audit and calibration only. |
+| Pending eligibility | `record_class = pending_eligibility_decision`. In no denominator at all. |
+
 ## Sources
 
 - PubMed / MEDLINE, including pre-1966 OLDMEDLINE records
@@ -30,48 +119,118 @@ thin decades are themselves a result worth stating.
 
 Non-English sources are a deliberate target, not an afterthought. A compound
 described only in Russian or Japanese in 1962 has had sixty years of the field
-not reading it, and that is itself one of the blockers this review tests.
+not reading it, and whether that contributed to its abandonment is one of the
+questions this review asks — a hypothesis to be tested, not a premise.
 
 ## What counts as shelved
 
 A compound is shelved if it was published with evidence of antibacterial
-activity and development then stopped before sustained clinical use. That takes
-in three distinct cases, which are coded differently:
+activity and development then stopped before sustained clinical use. The
+development status is recorded in its own field and takes one of:
 
-- **Stopped for a stated reason** — a decision is on record. Code it.
-- **Never exploited** (`NEVER`) — no decision is recorded; the work was
-  published, showed activity, and nobody took it up. Gamma-actinorhodin is this
-  case, and it is probably the largest one.
-- **Withdrawn after use** — reached the clinic and was pulled. In scope, but
-  flagged, because the evidence base is different.
+- `never_exploited` — published, showed activity, no development programme on
+  record. Gamma-actinorhodin is this case, and it is probably the largest one.
+- `stopped_before_sustained_use` — development is documented as having begun and
+  stopped.
+- `withdrawn_after_clinical_use` — reached the clinic and was pulled. In scope,
+  but flagged, because the evidence base is different.
+- `revived_after_discontinuation` — discontinued and later returned. Retained as
+  a proof case, never a candidate.
+- `region_specific_use` — in use in some jurisdictions and not others.
+- `sustained_current_use` — excluded from the review population.
+- `undetermined` — the default, and the honest state for most rows.
 
-A compound shelved and later revived stays in the dataset and fails gate 2.
-Those rows are the proof cases, not the candidates.
+**`undetermined` is not a weaker version of `never_exploited`.** The first says
+we do not know what happened; the second asserts that nothing happened. Moving
+between them requires evidence, and the previous vocabulary could not express
+the difference.
+
+## Evidence states
+
+This is the part the review got most wrong, so it is specified in full. Six
+situations were previously collapsed into `NONE`, `NEVER`, a blank field, or
+"needs full text":
+
+| Situation | How it is now recorded |
+| --- | --- |
+| A documented decision to stop, for a stated reason | `reason_codes` set, `reason_evidence_tier = primary_documented` |
+| Documented cessation, no stated reason | `development_status = stopped_before_sustained_use`, `reason_codes = NONE`, tier `primary_documented` |
+| No continuation found in the searches we ran | `evidence_availability = not_located` — a fact about our search, not about the world |
+| Primary material inaccessible or unread | `primary_identified_not_examined` or `inaccessible` |
+| Conflicting historical accounts | `evidence_availability = conflicting`, both accounts in `notes` |
+| Not enough evidence that cessation happened at all | `development_status = undetermined` |
+
+Four fields carry this, and they are independent:
+
+1. **`extraction_status`** — how far *we* have got. A workflow state.
+2. **`development_status`** — what happened to the *compound*. A claim about history.
+3. **`evidence_availability`** — what *evidence* we have in hand.
+4. **`reason_evidence_tier`** — what the evidence we have can *support*.
+
+Plus `reason_confidence`, which records how firm the classification is even when
+the tier is met.
+
+The rules that follow from this are enforced by `scripts/validate.py`:
+
+- **An unsuccessful search never becomes affirmative evidence.**
+  `not_located` cannot be reported as `never_exploited`.
+- **A reason is verified only at `primary_documented`**, which requires a primary
+  source that someone has actually read. The validator rejects the tier if
+  `evidence_availability` is anything but `primary_examined`.
+- **An inferred reason is never coded.** Tier `inferred` may carry no code at
+  all; the inference goes in `notes`, named as an inference.
+- **Unresolved rows never enter the verified count.** They are reported as
+  unresolved, which is a finding.
+
+### Secondary evidence
+
+A reason stated only in a review or other secondary source is recorded at
+`secondary_reported`. It is kept — discarding it would throw away the best
+pointer to the primary record — but it is counted separately and never added to
+the verified total.
+
+Where sources disagree, record the earliest primary source's reason, set
+`evidence_availability = conflicting`, and note the disagreement.
+
+### Contributing reasons
+
+`reason_codes` takes a pipe-separated list, principal reason first. A single
+mutually exclusive code was erasing real history: the colistin source names
+toxicity *and* the availability of safer alternatives in one sentence, so the
+row carries `TOX|ALT`. Counts are reported both as principal-reason counts,
+which sum to the number of rows, and as any-mention counts, which do not.
 
 ## Inclusion
 
 - A natural-product, semi-synthetic, or wholly synthetic antibacterial compound
-- With at least one report of antibacterial activity
-- That did not reach clinical use, or reached it and was withdrawn for a reason
-  other than lack of efficacy
+- With at least one published report of antibacterial activity
+- First reported between 1909 and 1980
+- That did not reach sustained clinical use, or reached it and was withdrawn for
+  a reason other than lack of efficacy
 
 ## Exclusion
 
-- Compounds in sustained current clinical use (a compound shelved and later
-  revived stays in, recorded as failing gate 2 — those are the proof cases)
+- Compounds in sustained current clinical use, as defined above
 - Antifungals, antivirals, antiparasitics
 - Compounds whose only report is a structure with no activity data
 - Review mentions with no traceable primary source
 
+Revived compounds are retained as `revived_comparator`, not excluded.
+
 ## Extraction
 
-One row per compound in `data/candidates.csv`. The `why_shelved` field takes a
-code from `data/reason_codes.csv` and nothing else. `evidence_quote` holds a
-short verbatim line from the source supporting that code; if no such line
-exists, the code is `NONE`.
+One row per compound in `data/candidates.csv`. `reason_codes` takes codes from
+`data/reason_codes.csv` and nothing else; the state fields take values from
+`data/evidence_states.csv` and nothing else.
 
-Where sources disagree about why a compound was dropped, record the earliest
-primary source's reason and note the disagreement.
+`evidence_quote` holds a short verbatim line, 15 words at most, from the source
+named in `quote_source`. `quote_supports` states what that quotation does and
+does not establish — added because three of the four quotations in the pilot were
+genuine and verbatim but did not fully support the claim beside them, which a
+fabrication check does not catch.
+
+Where a relevant passage runs past 15 words, paraphrase it in `notes` and cite
+the location. Never trim a quotation if trimming changes its meaning.
 
 ## The three gates
 
@@ -81,17 +240,27 @@ primary source's reason and note the disagreement.
 | 2. Nobody on it | Citations since 2015, trial registries, patent filings | An active program exists |
 | 3. Evidence holds | Was the original work controlled, replicated, or single-shot? | Single small uncontrolled report only |
 
+A row may be screened `in` only if its reason is at `primary_documented`. A
+compound cannot clear gates built on a reason we have not established, and the
+validator enforces this.
+
 Gate 3 is the one most likely to be skipped, and the one that most protects the
-review from enthusiasm. A compound did not necessarily lose the race fairly;
-it may also never have been as good as it looked.
+review from enthusiasm. A compound did not necessarily lose the race fairly; it
+may also never have been as good as it looked.
+
+Gate 1 is a judgment about present-day pharmacology and is **outside this
+project's competence to make alone**. See decision memo Q8.
 
 ## Limits to state in the paper
 
 - Publication bias runs the wrong way: compounds dropped quietly leave no record
   at all, so the dataset undercounts the shelf.
 - "Reason not stated" will likely be the largest category, and that is a
-  finding, not a gap.
+  finding, not a gap. It must be reported separately from "we did not find one",
+  which is a different statement.
 - No activity is re-tested here. Everything downstream of the screen needs a lab.
+- The pilot is a purposive sample. Nothing about its composition — including its
+  language distribution — estimates anything about the wider literature.
 
 ## On toxicity
 
@@ -99,8 +268,8 @@ it may also never have been as good as it looked.
 beside whatever else was on the shelf at the time, and the shelf has changed.
 Colistin was dropped for nephrotoxicity and is now given deliberately because
 the alternative became worse; the toxicity never improved, the comparator did.
-Toxicity is also often routed around rather than removed — amphotericin B is
-the same molecule, far better tolerated once it was delivered in a lipid.
+Toxicity is also often routed around rather than removed — amphotericin B is the
+same molecule, far better tolerated once it was delivered in a lipid.
 
 So safety-shelved compounds are in scope on the same footing as the rest, and
 carry two extra fields:
@@ -113,68 +282,114 @@ Gate 1 for a safety row is stricter than elsewhere: the question is not whether
 the harm was real, but whether it is still disqualifying given the alternatives
 and the delivery options available now.
 
-## The language wall
+## The language question
 
-Roughly half the first eighteen candidates have their primary literature in
-Russian, Japanese, or French, and this turns out to be the sharpest finding of
-the first pass: for several compounds the English-language record states that
-the work stopped and does not state why.
+Roughly half the pilot's eighteen candidates have their primary literature in
+Russian, Japanese, or French. **This is a hypothesis, and the pilot cannot test
+it.** The eighteen were chosen purposively, partly *because* they looked like
+language cases, so their language distribution says nothing about prevalence in
+the wider literature. Any prevalence claim waits on the screened corpus.
 
-Albomycin is the clearest instance. Discovered by Gause's group in Moscow in
-1947, used clinically in the USSR, then dropped — and a 2007 mouse study found
-a single 1 mg/kg dose cleared *Streptococcus pneumoniae*. The reason it stopped
-is not in any English source found so far. It is in the Russian literature or it
-is nowhere.
+Publication in a non-English language is **not** evidence that language caused
+abandonment. These are different things and are now recorded separately:
 
-This changes where the effort goes. Reviews written from inside those
-literatures are the way in: the heliomycin review comes from the Gause Institute
-itself, so its reference list is a reading list for the Russian-language record.
+| Field | What it records |
+| --- | --- |
+| `language_primary_publication` | Language of the compound's primary literature |
+| `language_decision_evidence` | Language of the source that states the reason |
+| `language_source_consulted` | Language of what we actually read |
+| `full_text_access` | Whether the full text was obtainable |
+| `translation_method` | How it was translated, and whether that was verified |
+| `language_barrier_documented` | Whether a source *states* language was a barrier |
+
+Only the last licenses the `LANG` code, and the validator refuses `LANG` without
+it. Counting the first column is a descriptive result about the literature;
+counting the last would be a finding about causation, and currently no row
+supports it.
+
+Albomycin remains the clearest instance of the pattern. Discovered by Gause's
+group in Moscow in 1947, used clinically in the USSR, then dropped — and a 2007
+mouse study found a single 1 mg/kg dose cleared *Streptococcus pneumoniae*. No
+English-language source located so far states why it stopped. That is recorded
+as `evidence_availability = not_located`: a statement about our search. It is in
+the Russian literature, or it is nowhere, and we do not yet know which.
+
+Reviews written from inside those literatures are the way in: the heliomycin
+review comes from the Gause Institute itself, so its reference list is a reading
+list for the Russian-language record.
 
 Two practical rules follow:
 
-1. Record `language` for every row, as the primary source's language, not the
-   review's. Counting that column is a result in itself.
-2. Where only a review states the reason, mark the row `needs full text` rather
-   than coding from the review. A review's account of why something was dropped
-   is secondary evidence, and several of these reviews imply a reason — through
+1. Record each language field separately for every row. Counting
+   `language_primary_publication` is a result in itself.
+2. Where only a review states the reason, record `secondary_reported` rather
+   than coding it as verified. Several of these reviews imply a reason — through
    what their derivative programmes are trying to fix — without ever stating one.
    Inferring from that is how a scoping review turns into a story.
+
+### Translation
+
+Any translated passage records the method in `translation_method` and is
+verified by a second route before it supports a coded reason — a second
+translation tool, a bilingual reader, or a published English abstract of the
+same paper. A machine-translated passage that has not been verified may support
+`secondary_reported` at most. Where a translation is uncertain, the uncertainty
+is recorded in `notes` and reported.
 
 ## Screening
 
 Three passes, each narrower, each recording what it cut.
 
 **Pass 1 — structural.** A rules file applied mechanically: no model, no
-reading, no judgment. Window, discovery signals, and exclusions for
-clinical-only papers, pure methodology, and compounds still in everyday use.
-Deterministic, so anyone rerunning it with the same rules version lands on the
-same set. Recall-first: a record is excluded only on an explicit signal, and a
-record matching nothing is kept. Two ordering rules matter and are tested:
+reading, no judgment. Deterministic, so anyone rerunning it with the same rules
+version lands on the same set. Recall-first: a record is excluded only on an
+explicit signal, and a record matching nothing is kept. The ordering is tested:
 
-- A compound already in the extraction table is never excluded, whatever else
-  the record says. This is what stops a later rules edit from quietly dropping a
-  candidate. The 1958 Soviet paper *Clinical study of albomycin, colimycin and
-  terramycin* reads as a clinical report and would otherwise be cut.
+- A compound in the extraction table is never excluded, whatever else the record
+  says **including its year**. Protection is evaluated before the window.
+  The 1958 Soviet paper *Clinical study of albomycin, colimycin and terramycin*
+  reads as a clinical report and would otherwise be cut.
+- An out-of-window protected record is kept and marked `control_out_of_window`.
+  Kept and counted are different decisions.
 - A discovery signal outranks the in-use-compound exclusion, so a paper on
   isolating a new compound survives even when it names streptomycin as a
   comparator.
 
+Every run writes its own directory under `data/screen_runs/` with a manifest
+recording the input and its checksum, the rules version and its checksum, the
+code revision, the date, the counts, the exclusion reasons, whether it was a
+sample or a complete run, and the run it follows. Nothing is overwritten.
+
 **Pass 2 — reading.** Does the record name a specific compound, and is there any
-sign of development stopping or never starting. From 1966 there is an abstract
-to judge. Before 1966 there is a title and the MeSH terms, so the only possible
-output is *plausible* or *not*, flagged for a person — never a coded reason.
+sign of development stopping or never starting.
+
+The mode is chosen by **whether the record actually carries an abstract**, read
+from its metadata, not by its publication year. Pre-1966 PubMed records derive
+from OLDMEDLINE and generally carry no abstract — every one of the thirty
+Russian-language albomycin records returns "abstract not available" — but
+"generally" is not "always", and a categorical date rule would mishandle both a
+pre-1966 record that does have an abstract and a later one that does not.
+Publication year stays as a historical variable, reported by decade. The
+processing decision uses `has_abstract`.
+
+Where there is no abstract, the whole machine-readable record is the title, the
+journal and the MeSH terms, so the only possible output is *plausible* or *not*,
+flagged for a person — never a coded reason.
 
 **Pass 3 — full text.** A few hundred papers, read properly, coded against the
-vocabulary.
+vocabulary. Inaccessible full texts are recorded as `inaccessible` with the
+obstacle noted, and counted in the reporting; they are not silently dropped.
 
-Every pass writes its decisions to the repository as it goes: `pmid`, decision,
-reason, and the rules version. That record is the paper's flow diagram, and it
-is what makes the method rerunnable rather than a set of conclusions to take on
-trust.
+Every pass writes its decisions to the repository as it goes. That record is the
+paper's flow diagram, and it is what makes the method rerunnable rather than a
+set of conclusions to take on trust.
 
-### What is not yet known
+### Changing the rules
 
-The claim that pass 1 cuts 187,815 to roughly 20,000–40,000 is an estimate and
-has not been run. Because the rules are deliberately loose, the kept fraction
-may be far higher. If it is, the response is to tighten the rules and rerun —
-not to start reading — and to report both numbers.
+The previous protocol said that if too many records survive pass 1, the rules
+would be tightened and the process rerun. That invites choosing a method to hit
+a workload. `docs/screening-validation.md` specifies what evidence permits a
+rule revision, how performance is measured, and how both sets of counts are
+reported. The estimate that pass 1 cuts 187,815 to roughly 20,000–40,000 **has
+not been run and is not a measurement.** It is labelled as an estimate wherever
+it appears and stays labelled until the screen has been run.
