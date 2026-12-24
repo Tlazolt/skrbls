@@ -1,0 +1,240 @@
+{
+  "date": "2026-12-24T02:28:55Z",
+  "years": "1950-1999",
+  "seed": 20261223,
+  "sample_per_phrase": 20,
+  "keyed": true,
+  "search_calls": 76,
+  "full_texts_fetched": 60,
+  "full_texts_failed": 4,
+  "counts": [
+    {
+      "phrase": "work was discontinued",
+      "count": 258,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "project was discontinued",
+      "count": 160,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "research was discontinued",
+      "count": 38,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "investigation was discontinued",
+      "count": 71,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "experiments were discontinued",
+      "count": 154,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "work was not continued",
+      "count": 42,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "was not pursued further",
+      "count": 896,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "could not be pursued further",
+      "count": 34,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "no further work was done",
+      "count": 383,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "work was abandoned",
+      "count": 138,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "project was abandoned",
+      "count": 493,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "was abandoned owing to",
+      "count": 52,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "was abandoned due to lack of",
+      "count": 21,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "funding was withdrawn",
+      "count": 56,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "funding was terminated",
+      "count": 42,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "project was terminated",
+      "count": 468,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "program was terminated",
+      "count": 696,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "programme was cancelled",
+      "count": 12,
+      "sampled": 12,
+      "error": ""
+    },
+    {
+      "phrase": "program was cancelled",
+      "count": 140,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "contract was terminated",
+      "count": 255,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "for lack of funds",
+      "count": 682,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "owing to lack of funds",
+      "count": 87,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "due to lack of funding",
+      "count": 366,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "work was interrupted by the war",
+      "count": 18,
+      "sampled": 18,
+      "error": ""
+    },
+    {
+      "phrase": "interrupted by the outbreak of war",
+      "count": 41,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "untimely death of",
+      "count": 979,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "awaits the development of",
+      "count": 388,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "must await the development of",
+      "count": 373,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "beyond the capabilities of present",
+      "count": 59,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "not feasible with present",
+      "count": 27,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "limited by available computing",
+      "count": 5,
+      "sampled": 5,
+      "error": ""
+    },
+    {
+      "phrase": "prohibitively expensive at present",
+      "count": 6,
+      "sampled": 6,
+      "error": ""
+    },
+    {
+      "phrase": "not economically feasible at present",
+      "count": 14,
+      "sampled": 14,
+      "error": ""
+    },
+    {
+      "phrase": "never been followed up",
+      "count": 39,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "has not been followed up",
+      "count": 174,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "largely been forgotten",
+      "count": 75,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "has been neglected since",
+      "count": 270,
+      "sampled": 20,
+      "error": ""
+    },
+    {
+      "phrase": "fell into disuse",
+      "count": 943,
+      "sampled": 20,
+      "error": ""
+    }
+  ]
+}

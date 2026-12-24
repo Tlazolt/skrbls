@@ -1,0 +1,3 @@
+# Change the line below and push to research/rediscovery to start the phrase-mining workflow.
+# One run with 60 full texts costs about 0.70 US dollars of the OpenAlex key's 1 dollar daily allowance.
+last requested: 2026-12-23 (run 51490835611, first pilot)

@@ -10,7 +10,10 @@ param(
     [int]$SamplePerPhrase = 20,
     [int]$MaxFullTexts = 60,
     [int]$MaxPhrases = 0,
-    [int]$Seed = 20261223
+    [int]$Seed = 20261223,
+    # OpenAlex domains: 1 life, 2 social, 3 physical, 4 health sciences. Empty means all.
+    [string]$Domains = '1|3|4',
+    [string]$Types = 'article|report|dissertation'
 )
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
@@ -43,7 +46,10 @@ $searchCalls = 0
 
 foreach ($p in $phrases) {
     $term = [uri]::EscapeDataString('"' + $p + '"')
-    $filter = "has_fulltext:true,language:en,publication_year:$Years,fulltext.search.exact:$term"
+    $scope = "has_fulltext:true,language:en,publication_year:$Years"
+    if ($Domains) { $scope += ",primary_topic.domain.id:$Domains" }
+    if ($Types) { $scope += ",type:$Types" }
+    $filter = "$scope,fulltext.search.exact:$term"
     $url = "https://api.openalex.org/works?filter=$filter&sample=$SamplePerPhrase&seed=$Seed&per-page=$SamplePerPhrase&select=$select"
     try { $r = Invoke-Api $url } catch { Write-Output "FAILED  $p  ($_)"; $counts.Add([pscustomobject]@{phrase=$p;count='';sampled=0;error="$_"}); continue }
     $searchCalls++
@@ -114,7 +120,7 @@ while ($fetched -lt $MaxFullTexts -and $key) {
 $contexts | Export-Csv -LiteralPath (Join-Path $OutDir 'contexts.csv') -NoTypeInformation -Encoding UTF8
 [pscustomobject]@{
     date = (Get-Date).ToUniversalTime().ToString('s') + 'Z'
-    years = $Years; seed = $Seed; sample_per_phrase = $SamplePerPhrase
+    years = $Years; domains = $Domains; types = $Types; seed = $Seed; sample_per_phrase = $SamplePerPhrase
     keyed = [bool]$key; search_calls = $searchCalls; full_texts_fetched = $fetched; full_texts_failed = $failed
     counts = $counts
 } | ConvertTo-Json -Depth 5 | Set-Content -LiteralPath (Join-Path $OutDir 'run.json') -Encoding UTF8

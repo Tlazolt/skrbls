@@ -4,9 +4,7 @@ on:
   push:
     branches: [research/rediscovery]
     paths:
-      - mining/phrases.txt
-      - scripts/mine-phrases.ps1
-      - .github/workflows/phrase-mining.yml
+      - mining/run-request.txt
 permissions:
   contents: read
 concurrency:
