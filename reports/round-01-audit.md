@@ -1,30 +1,30 @@
 # Round 1 shallow pass · independent audit · 2026-12-23
 
-**Covers 90 of 100 leads.** Batch 07 (leads 061 to 070, marine propulsion and wind energy) had not finished when this was written.
+**Covers all 100 leads.** Batch 07 (leads 061 to 070) finished after the first version of this report and was added the same day.
 
-The auditor did not run the shallow pass or write its rubric. The audit read the nine finished batch files as the agents wrote them, before import into `data/`, and applied the checklist in [inclusion.md](../methodology/inclusion.md#auditing-a-shallow-pass).
+The auditor did not run the shallow pass or write its rubric. The audit read the ten batch files as the agents wrote them, before import into `data/`, and applied the checklist in [inclusion.md](../methodology/inclusion.md#auditing-a-shallow-pass).
 
 ## Verdict
 
 The agents' work is careful and can be trusted as a first screen. The round's catalog was the problem: it held almost no research that was dropped prematurely.
 
-- **No lead was marked Promising.** 82 of 90 are either in continuous use or already being revisited by others.
+- **No lead was marked Promising.** 91 of 100 are either in continuous use or already being revisited by others.
 - **Cited figures checked out.** Twelve quoted claims from six sources were opened and all twelve were found as stated.
-- **Search depth was short for 19 leads** because the shared search allowance ran out, not through agent error.
+- **Search depth was short for 21 leads** because the shared search allowance ran out, not through agent error.
 - **About eight statuses are debatable**, mostly at the line between Rediscovered, Refuted and Dormant. None of the changes would produce a Promising lead.
 
 ## Results
 
 | Status | Leads |
 |---|---:|
-| Rediscovered | 52 |
-| Refuted (all "never lapsed") | 30 |
+| Rediscovered | 59 |
+| Refuted (all "never lapsed") | 32 |
 | Screened | 3 |
-| Dormant | 3 |
+| Dormant | 4 |
 | Inconclusive | 2 |
 | Promising | 0 |
 
-The catalog link was rated weak for 30 leads and wrong for none.
+The catalog link was rated weak for 36 leads and wrong for none.
 
 Reviewers differed in where they drew the line between Rediscovered and Refuted. One batch marked 6 of 10 Refuted and two others 1 of 10. Part of that is the mix of leads, and part is that "stayed in use the whole time" and "came back" are hard to separate for devices that shrank to a niche. The two statuses lead to the same action, so this matters for the record and not for ranking.
 
@@ -45,13 +45,13 @@ Six sources behind five leads were downloaded and searched for the quoted figure
 
 One claim for 037 (wash water at 40 to 50 percent of ice mass) was not located by a text search of the page. That is not evidence it is absent.
 
-This is a sample of 5 leads in 90, chosen to cover the scored leads and three batches. It was not random.
+This is a sample of 5 leads in 100, chosen to cover the scored leads and three batches. It was not random.
 
 ### Evidence quality
 
-- **Leads with fewer than two searches (19):** 002 to 010, 015, 034, 035, 036, 057, 060, 086, 087, 088, 089. Nine of these are in batch 01, which got one search for the whole batch. Treat these verdicts as provisional.
+- **Leads with fewer than two searches (21):** 002 to 010, 015, 034, 035, 036, 057, 060, 065, 068, 086, 087, 088, 089. Nine of these are in batch 01, which got one search for the whole batch. Treat these verdicts as provisional.
 - **Leads where half or more of the evidence rows cite Wikipedia (15):** 016, 025, 030, 034, 038, 055, 056, 057, 058, 060, 076, 077, 078, 086, 092. For 057 every row does.
-- **Leads with no primary-source row (20):** 005, 011, 027, 029, 034, 035, 037, 047, 050, 055, 056, 057, 058, 059, 077, 078, 084, 091, 092, 100.
+- **Leads with no primary-source row (22):** 005, 011, 027, 029, 034, 035, 037, 047, 050, 055, 056, 057, 058, 059, 067, 068, 077, 078, 084, 091, 092, 100.
 - Agents labelled snippet-only and abstract-only rows as the rubric requires, and said so when a search did not run. Several reasons state "current work was not searched", which is the right thing to write.
 
 ### Statuses the audit questions
@@ -69,11 +69,11 @@ This is a sample of 5 leads in 90, chosen to cover the scored leads and three ba
 
 ### Scores
 
-Six leads carry scores and only one (100) is complete enough to rank, at 46.25 out of 100. Five have blanks for `change` or `gap`, which is correct under the rubric because those searches did not run. No score looked inconsistent with the rubric's anchor descriptions, though only three scored leads were read row by row. Lead 100 has gap 3 on the strength of a 2022 review calling for more study, which is a fair reading.
+Seven leads carry scores and only one (100) is complete enough to rank, at 46.25 out of 100. Six have blanks for `change` or `gap`, which is correct under the rubric because those searches did not run. No score looked inconsistent with the rubric's anchor descriptions, though only three scored leads were read row by row. Lead 100 has gap 3 on the strength of a 2022 review calling for more study, which is a fair reading.
 
 ## What round 1 found that is worth keeping
 
-No lead is Promising, but 29 Rediscovered leads and 2 Refuted leads carry a specific open question, and the current statuses do not rank them. On this auditor's reading of the agents' evidence, without further checking, these fit the project's target best:
+No lead is Promising, but 30 Rediscovered leads and 2 Refuted leads carry a specific open question, and the current statuses do not rank them. On this auditor's reading of the agents' evidence, without further checking, these fit the project's target best:
 
 | Lead | Why it fits | Open question as the agent wrote it |
 |---|---|---|
@@ -89,11 +89,11 @@ Four of the seven are questions about whether an old number or an old judgement 
 ## What this says about the method
 
 1. **Source of leads.** The catalog was built from prompts about well-known old technologies. Well-known ideas have mostly been revisited. Round 2 should draw from records of stopping: terminated programmes, abandonment wording in full text, theses without papers. See the channels in [inclusion.md](../methodology/inclusion.md#where-to-look).
-2. **Intake check.** A ten-minute continuity check before the shallow pass would have closed most of the 82 without spending the search allowance on them.
+2. **Intake check.** A ten-minute continuity check before the shallow pass would have closed most of the 91 without spending the search allowance on them.
 3. **Status set.** Rediscovered needs splitting, so that "others are active and a named gap remains" can be scored and ranked.
 4. **Search allowance.** A cap shared across ten agents ran out partway. Give each batch its own allowance, or run batches in turns that each get a fresh one.
 5. **Re-runs needed.** Batch 01 in full, and the leads listed under "fewer than two searches".
 
 ## Limits of this audit
 
-One auditor. Twelve claims in five leads were opened out of several hundred evidence rows. Status judgements above rest on the agents' evidence rows and not on new searches. Batch 07 is not covered.
+One auditor. Twelve claims in five leads were opened out of several hundred evidence rows. Status judgements above rest on the agents' evidence rows and not on new searches.

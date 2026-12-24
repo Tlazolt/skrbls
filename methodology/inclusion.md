@@ -13,7 +13,7 @@ That target has four parts, and a lead needs all four.
 3. **A stop.** The work ended, shrank to nothing or was never followed up, and the stop can be dated at least to a decade.
 4. **A reason worth reviewing.** The stop was not a settled refutation of the idea. It came from a limit of the time (tools, money, people, institutions, fashion) or from a negative result that may itself have been weak.
 
-Round 1 shows why the first part matters. In the first 90 leads to finish the shallow pass, none was marked Promising, and 82 were either in continuous use or already being revisited by others. The [audit](../reports/round-01-audit.md) has the final counts. Those leads were named from general knowledge of "lost technologies". Anything well enough known to be named that way has usually been revisited already. Leads should come from records of stopping, not from fame.
+Round 1 shows why the first part matters. Of the 100 leads in that round, the shallow pass marked none Promising, and 91 were either in continuous use or already being revisited by others. See the [audit](../reports/round-01-audit.md). Those leads were named from general knowledge of "lost technologies". Anything well enough known to be named that way has usually been revisited already. Leads should come from records of stopping, not from fame.
 
 ## The lead record
 
