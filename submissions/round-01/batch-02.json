@@ -1,0 +1,228 @@
+{
+ "batch": "02",
+ "leads": [
+  {
+   "id": "011",
+   "status": "Rediscovered",
+   "reason": "Traditional badgirs have largely been abandoned in Yazd since air conditioning arrived, but modern windcatchers are commercial products and an established research field, so the obvious reassessment is well under way.",
+   "summary": "A roof tower that catches wind or draws air out by buoyancy, used for centuries to ventilate and cool buildings in Iran and the Gulf. In Yazd the practice has largely lapsed, while a 2017 review reports over 7000 windcatchers installed in UK public buildings in 15 years. In hot climates the same review finds that extra cooling (evaporative, ground or heat-transfer) is needed.",
+   "open_question": "Over a full summer in an occupied hot-dry house, for how many hours does an unassisted traditional badgir keep indoor conditions within adaptive comfort limits, compared with a matched room without it?",
+   "revisit_trigger": "",
+   "catalog_link": "ok",
+   "searches": [
+    {"query": "badgir windcatcher abandoned decline why traditional wind catchers replaced by mechanical cooling Yazd", "coverage": "Press and interview accounts of the decline in Yazd.", "limitations": "No scholarly history of the lapse surfaced. No Persian-language sources."},
+    {"query": "windcatcher field measurement performance traditional badgir airflow temperature reduction study", "coverage": "Experiments, field tests and reviews of mostly modern or assisted windcatchers.", "limitations": "No direct field measurement of a traditional badgir surfaced in this one search; that does not show none exists."},
+    {"query": "commercial windcatcher natural ventilation product schools UK Monodraught installations 2024 2025", "coverage": "UK school installations of commercial windcatchers.", "limitations": "Case studies undated or old; current sales not established."}
+   ],
+   "evidence": [
+    {"claim_type": "history", "claim": "Windcatchers have been used for many centuries, especially in Persian Gulf countries, to cool and ventilate buildings.", "source_type": "retrospective", "url": "https://pure.strath.ac.uk/ws/portalfiles/portal/87549169/Jomehzadeh_etal_RSER_2016_A_review_on_windcatcher_for_passive_cooling_and_natural_ventilation_in_buildings.pdf", "locator": "section 2"},
+    {"claim_type": "interruption", "claim": "Yazd's architectural traditions, including windcatchers, have largely been abandoned where they arose.", "source_type": "retrospective", "url": "https://www.al-monitor.com/originals/2023/07/irans-ancient-wind-catchers-beat-heat-naturally", "locator": "full article"},
+    {"claim_type": "cause", "claim": "Interviewees say the heritage was forgotten especially since air conditioners appeared, and that economic constraints and modern construction relying on energy and fossil-fuel intensive materials have displaced bioclimatic design.", "source_type": "retrospective", "url": "https://www.al-monitor.com/originals/2023/07/irans-ancient-wind-catchers-beat-heat-naturally", "locator": "full article; interviews, not a study"},
+    {"claim_type": "current_activity", "claim": "Commercial windcatcher use is described as widespread, especially in schools and offices, with over 7000 installed in UK public buildings during the preceding 15 years.", "source_type": "retrospective", "url": "https://pure.strath.ac.uk/ws/portalfiles/portal/87549169/Jomehzadeh_etal_RSER_2016_A_review_on_windcatcher_for_passive_cooling_and_natural_ventilation_in_buildings.pdf", "locator": "section 4, citing another source"},
+    {"claim_type": "performance", "claim": "Indoor air quality studies of windcatchers, mostly UK CFD and experimental work, generally found satisfactory air quality.", "source_type": "retrospective", "url": "https://pure.strath.ac.uk/ws/portalfiles/portal/87549169/Jomehzadeh_etal_RSER_2016_A_review_on_windcatcher_for_passive_cooling_and_natural_ventilation_in_buildings.pdf", "locator": "abstract"},
+    {"claim_type": "contrary", "claim": "Night ventilation through windcatchers was effective in temperate and cold conditions, but hot climates required added evaporative cooling, earth-air heat exchangers or heat transfer devices.", "source_type": "retrospective", "url": "https://pure.strath.ac.uk/ws/portalfiles/portal/87549169/Jomehzadeh_etal_RSER_2016_A_review_on_windcatcher_for_passive_cooling_and_natural_ventilation_in_buildings.pdf", "locator": "abstract"}
+   ],
+   "scores": null
+  },
+  {
+   "id": "012",
+   "status": "Rediscovered",
+   "reason": "Iranian ice houses lapsed when mechanical refrigeration spread in the 1960s; their passive ice-making and storage physics has already been modelled with modern low-energy design in mind (Max Fordham with UCL, 2017), and the barrier of convenient refrigeration has not gone away.",
+   "summary": "Shallow basins shaded by walls made ice on winter nights, and insulated pits or domes kept it into summer. The practice ended as electric and kerosene refrigeration became available. A 2017 modelling study revisited it, but ice yield is only modelled or described, and the accounts do not agree.",
+   "open_question": "How much ice per night and per winter does a wall-shaded shallow basin build at a Yazd-like site? Accounts give 5-10 cm water layers (Iranica) or a few millimetres (Tehran Times) per night and 30-50 cm build-up, while a model implies about 12.5 cm per season.",
+   "revisit_trigger": "",
+   "catalog_link": "ok",
+   "searches": [
+    {"query": "yakhchal ice production night radiative freezing shallow pools measured ice thickness historical account abandoned refrigerators", "coverage": "Popular descriptions and a 2017 PLEA modelling paper.", "limitations": "No measured ice thickness surfaced."},
+    {"query": "yakhchal thermal analysis recent study radiative cooling ice-making pond wall simulation modern revival", "coverage": "Max Fordham / UCL 2017 work and teaching material.", "limitations": "No newer yakhchal study surfaced."},
+    {"query": "Iran yakhchal ice houses fell out of use mechanical refrigeration ice factories contamination 20th century", "coverage": "Encyclopaedia Iranica and newspaper accounts of the decline.", "limitations": "No Persian-language sources. The PLEA 2017 PDF could not be opened (site blocked curl and the scraper)."},
+    {"query": "radiative sky cooling ice making experiment night freezing water without electricity 2023 2024 yield kg per m2", "coverage": "Radiative sky cooling work, including ice formation experiments.", "limitations": "No yield per area found; snippets only, not used as evidence."}
+   ],
+   "evidence": [
+    {"claim_type": "interruption", "claim": "Until the 1960s, when mechanical refrigeration (electric or kerosene) became available in most of Iran, the yakhchal was a main feature of vernacular architecture.", "source_type": "retrospective", "url": "https://www.iranicaonline.org/articles/yakcal", "locator": "full article (H. Jorgensen)"},
+    {"claim_type": "cause", "claim": "With mechanical refrigerators and industrial, hygienic ice production the traditional practice fell completely out of use.", "source_type": "retrospective", "url": "https://www.tehrantimes.com/news/523505/Before-refrigerators-Iran-had-Yakhchals-Where-did-summer-ice", "locator": "full article"},
+    {"claim_type": "performance", "claim": "A water layer of about 5-10 cm was poured into open basins to freeze overnight, repeated until the ice was about 50 cm high, then cut and stored.", "source_type": "retrospective", "url": "https://www.iranicaonline.org/articles/yakcal", "locator": "full article"},
+    {"claim_type": "performance", "claim": "At the Kosar ice house water only a few millimetres deep was added repeatedly until the ice reached 30-40 cm.", "source_type": "retrospective", "url": "https://www.tehrantimes.com/news/523505/Before-refrigerators-Iran-had-Yakhchals-Where-did-summer-ice", "locator": "full article"},
+    {"claim_type": "performance", "claim": "Simulation of the roughly 400 m2 Meybod pond gave 50 m3 of ice in a winter season, only about 20% of the storage pit, which the authors call a little low. Assuming a full pit in January, 0.5 m adobe walls and 0.5 m thatch, about 20% was predicted to melt by September.", "source_type": "primary", "url": "https://www.maxfordham.com/practice-people/journal/the-physics-of-freezing-at-the-iranian-yakhchal", "locator": "full web article; modelled, not measured"},
+    {"claim_type": "contrary", "claim": "50 m3 over 400 m2 is about 12.5 cm of ice per season, well below the 30-50 cm build-up per harvest that descriptive accounts give. The model or the accounts need a physical test.", "source_type": "inference", "url": "https://www.maxfordham.com/practice-people/journal/the-physics-of-freezing-at-the-iranian-yakhchal", "locator": "reviewer arithmetic on this page, compared with Iranica and Tehran Times"},
+    {"claim_type": "current_activity", "claim": "Max Fordham, with Oliver Wilton of UCL, modelled ice making and storage and state that the analysis techniques have potential uses in contemporary low-energy design.", "source_type": "primary", "url": "https://www.maxfordham.com/practice-people/journal/the-physics-of-freezing-at-the-iranian-yakhchal", "locator": "full web article"}
+   ],
+   "scores": null
+  },
+  {
+   "id": "013",
+   "status": "Rediscovered",
+   "reason": "Hay's movable-insulation roofpond stayed marginal, reportedly because the sliding insulation never worked reliably and water is heavy; variants without sliding panels are being tested now.",
+   "summary": "Water bags on a metal roof under insulation panels moved daily heated or cooled the room below; the 1967 Phoenix test room stayed at 70-80 F about 91% of the year. Panel deflection, poor edge seals and roof weight hampered adoption. Research continues, and a 2015 review says life-cycle cost and real-world application still need study.",
+   "open_question": "What is the life-cycle cost per unit of cooling of a floating-insulation, night-spray roof pond on an occupied single-storey building, against an insulated reflective roof plus efficient air conditioning?",
+   "revisit_trigger": "",
+   "catalog_link": "ok",
+   "searches": [
+    {"query": "Harold Hay Skytherm Atascadero house measured thermal performance 1973 roof pond movable insulation", "coverage": "Secondary references to the Atascadero house and later modelling.", "limitations": "Original Atascadero measurements (Niles) not reached."},
+    {"query": "roof pond passive cooling why not adopted barriers leaks roof weight movable insulation cost systematic review", "coverage": "A design firm's history article and a 2015 systematic review.", "limitations": "No adoption study or cost data surfaced."},
+    {"query": "roof pond cooling 2024 2025 experimental study radiative cooling new floating insulation", "coverage": "2025 test-cell study and older floating-cover work.", "limitations": "No new floating insulation material surfaced."}
+   ],
+   "evidence": [
+    {"claim_type": "performance", "claim": "Per a 1984 US DOE contractor report, the Phoenix prototype held 70-80 F indoor air for about 91% of hours under normal Phoenix weather; a fan coil fed by pond water added cooling in the three summer months.", "source_type": "retrospective", "url": "https://browningday.com/news/the-invention-of-the-roofpond-system/", "locator": "full article, citing Marlatt 1984"},
+    {"claim_type": "history", "claim": "Hay and Yellott erected a 10 by 12 ft test room in 1967 with three insulation panels operated by hand with line, pulleys and a winch.", "source_type": "retrospective", "url": "https://browningday.com/news/the-invention-of-the-roofpond-system/", "locator": "full article"},
+    {"claim_type": "cause", "claim": "No one seemed to develop a workable movable insulation system: panel deflection caused malfunctions and poor edge seals caused large thermal leaks; water weight also required costlier structure.", "source_type": "retrospective", "url": "https://browningday.com/news/the-invention-of-the-roofpond-system/", "locator": "full article; a design firm's account"},
+    {"claim_type": "current_activity", "claim": "In 1.35 m test cubes, a 0.35 m pond under 3 cm floating polystyrene with night spraying kept the interior below 27 C while outdoor air exceeded 35 C; the code-compliant baseline cube peaked at about 29 C, so the gain over an insulated roof was about 2 C. The authors say roof pond research has increased significantly in recent years.", "source_type": "primary", "url": "https://mdpi.com/2075-5309/15/7/1098", "locator": "introduction, section 2.2 and results passages (Buildings, 2025)"},
+    {"claim_type": "changed_constraint", "claim": "Floating insulation with night spraying removes the sliding panels that failed, at the cost of pumping and water use. The paper credits the design to Givoni, so it is a known workaround rather than a new change, and it was tested for cooling only.", "source_type": "inference", "url": "https://mdpi.com/2075-5309/15/7/1098", "locator": "reviewer reasoning from section 2.2"},
+    {"claim_type": "contrary", "claim": "A systematic review found roof ponds in many cases about as effective as other passive strategies, and asked for life-cycle cost analysis and knowledge of real-world application.", "source_type": "retrospective", "url": "https://ideas.repec.org/a/eee/appene/v160y2015icp336-357.html", "locator": "abstract only (Sharifi and Yamagata, 2015)"}
+   ],
+   "scores": null
+  },
+  {
+   "id": "014",
+   "status": "Rediscovered",
+   "reason": "The Trombe wall did not reach large-scale use after its 1970s popularity (search snippet only for that history); its summer behaviour, including venting, is now studied, and the one monitoring study opened found shading more effective than cross-ventilation.",
+   "summary": "A glazed, sun-facing mass wall with vents, popularized from a 1967 house at Odeillo for winter heating and sometimes vented in summer. Summer overheating is a known weakness. Recent work tests shading, venting and new geometries.",
+   "open_question": "In an occupied building over a full cooling season, does opening a Trombe wall as a solar chimney lower measured cooling energy at all, compared with the same wall shaded and sealed?",
+   "revisit_trigger": "",
+   "catalog_link": "ok",
+   "searches": [
+    {"query": "Trombe wall summer overheating solar chimney ventilation review 2024 summer mode performance", "coverage": "Recent experiments and simulations of summer modes.", "limitations": "No single comprehensive summer-mode review surfaced."},
+    {"query": "Trombe wall history Odeillo 1967 decline 1980s why fell out of favor passive solar", "coverage": "Origin, a Delft paper and a record on the decline of environmental experiments.", "limitations": "The decline record (isidore) was closed for maintenance. A follow-up search was refused: shared web-search budget exhausted."}
+   ],
+   "evidence": [
+    {"claim_type": "history", "claim": "1970s magazines showed the Trombe wall giving winter heating and summer cooling. On a 2017 visit to the Odeillo house the north-side opening used for summer cross-ventilation was found closed, and electric heating had been installed about 20 years earlier.", "source_type": "retrospective", "url": "https://research.tudelft.nl/files/132558933/Medici_Villard.pdf", "locator": "first 10 of 15 pages (Medici and Zuccaro Marchi, 2020)"},
+    {"claim_type": "interruption", "claim": "Popular during the 1970s oil crisis, the Trombe wall was not applied at large scale and its appeal declined.", "source_type": "retrospective", "url": "https://isidore.science/document/10670/1.73s8t0", "locator": "search snippet only"},
+    {"claim_type": "cause", "claim": "Overheating raises summer cooling loads, and the measures against it add energy, cost and seasonal switching, which reduces market competitiveness.", "source_type": "retrospective", "url": "https://link.springer.com/article/10.1007/s44242-024-00039-5", "locator": "introduction (2024)"},
+    {"claim_type": "performance", "claim": "Monitoring two walls in a Mediterranean climate, roller shutters cut internal surface temperature 1.4 C and daily heat gain about 0.5 MJ/m2. Overhangs, shutters and cross-ventilation together cut modelled cooling need 72.9% (low insulation) and 63.0% (high insulation) against an unvented, unshaded wall.", "source_type": "primary", "url": "https://www.sciencedirect.com/science/article/pii/S0038092X1200237X", "locator": "abstract and introduction only (Stazi et al., 2012)"},
+    {"claim_type": "contrary", "claim": "Screening was more effective than cross-ventilation, and the authors report that a 1993 Tunis study found screening more efficient than using the wall as a solar chimney.", "source_type": "primary", "url": "https://www.sciencedirect.com/science/article/pii/S0038092X1200237X", "locator": "highlights and introduction only; the 1993 result is second-hand"},
+    {"claim_type": "contrary", "claim": "In a Wenzhou case study, summer ventilation from the Trombe wall was less than ideal: air moved mainly near the wall openings and did not reach the whole room.", "source_type": "primary", "url": "https://mdpi.com/2071-1050/16/8/3107", "locator": "results passages (CFD with field measurements, 2024)"},
+    {"claim_type": "current_activity", "claim": "A light-focusing Trombe wall tested on a scaled building in Harbin on one summer and one winter day cut cooling load by up to 47 W/m2 against a conventional wall.", "source_type": "primary", "url": "https://link.springer.com/article/10.1007/s44242-024-00039-5", "locator": "methods and conclusions (2024)"}
+   ],
+   "scores": null
+  },
+  {
+   "id": "015",
+   "status": "Refuted",
+   "reason": "never lapsed: earth-air tunnels and earth-air heat exchangers have been studied from at least the mid-1980s to 2025, with monitored installations in real buildings.",
+   "summary": "Ventilation air drawn through buried ducts or tunnels is pre-cooled or pre-heated by the ground. Reviews describe sustained research and monitored systems in offices and schools. Known limits are installation cost, condensation and sometimes small savings.",
+   "open_question": "",
+   "revisit_trigger": "",
+   "catalog_link": "ok",
+   "searches": [
+    {"query": "earth-air heat exchanger earth tubes cooling review 2024 commercial buildings in use condensation mold radon concern", "coverage": "2021 and 2025 reviews, a practitioner article and government guidance.", "limitations": "Only one search ran; a second on history and commercial products was refused because the shared web-search budget was exhausted. History was taken from sources already surfaced."}
+   ],
+   "evidence": [
+    {"claim_type": "performance", "claim": "Year-round measurements on a large existing earth-air tunnel found its cooling capacity considerably greater than its heating capacity.", "source_type": "primary", "url": "https://www.sciencedirect.com/science/article/pii/088677988690057X", "locator": "abstract only (Bansal and Sodha, 1986)"},
+    {"claim_type": "performance", "claim": "One year of measurement on German office-building systems gave annual specific cooling energy gains of 12.1-23.8 kWh/m2.", "source_type": "retrospective", "url": "https://www.arxiv.org/pdf/2107.05019", "locator": "section 3 passage (Mihalakakou et al. review)"},
+    {"claim_type": "current_activity", "claim": "A school building in Imola, Italy had its system monitored for 12 months and it was reported remarkably effective for cooling and pre-heating.", "source_type": "retrospective", "url": "https://www.arxiv.org/pdf/2107.05019", "locator": "section 3 passage"},
+    {"claim_type": "history", "claim": "Passive heating and cooling, earth-air heat exchangers included, gained significant ground over three decades with many research activities.", "source_type": "retrospective", "url": "https://www.arxiv.org/pdf/2107.05019", "locator": "abstract"},
+    {"claim_type": "contrary", "claim": "Earth tubes are expensive to install and rarely cost-effective for conditioning ventilation air; many are eventually capped off and abandoned because of poor design.", "source_type": "retrospective", "url": "https://greenbuildingadvisor.com/article/all-about-earth-tubes", "locator": "visible part of article; practitioner opinion"},
+    {"claim_type": "current_activity", "claim": "A 2025 review reports continuing analytical, numerical and exergoeconomic research. It notes relatively high installation cost (which it says is offset over time) and possible condensation in humid climates.", "source_type": "retrospective", "url": "https://arxiv.org/pdf/2502.08553", "locator": "abstract and introduction"}
+   ],
+   "scores": null
+  },
+  {
+   "id": "016",
+   "status": "Rediscovered",
+   "reason": "Patented in the US in 1930 and never put into commercial production, the cycle has since been analysed, rebuilt and adapted by several groups.",
+   "summary": "A single-pressure absorption refrigerator using butane, ammonia and water, driven only by heat. The Depression, Freon and low efficiency kept it off the market. Reported COP is 0.17 against a reversible 0.58, with the generator the largest loss.",
+   "open_question": "Can a built Einstein-cycle unit with redesigned generator heat exchange measure a COP materially above 0.17 (a 2006 model reached 0.27)?",
+   "revisit_trigger": "",
+   "catalog_link": "ok",
+   "searches": [
+    {"query": "Einstein Szilard refrigerator why never commercialized Depression Freon efficiency prototype patent 1930", "coverage": "Encyclopedia and magazine accounts of the non-commercialisation.", "limitations": "No company or archival records."},
+    {"query": "Einstein refrigeration cycle thermodynamic analysis COP modern study Delano thesis improvement 2020s", "coverage": "1999 second-law study, 2006 model, dissertation abstracts.", "limitations": "Nothing from the 2020s surfaced. Follow-up searches on the Oxford prototype and newer studies were refused: shared web-search budget exhausted."}
+   ],
+   "evidence": [
+    {"claim_type": "history", "claim": "Einstein and Szilard patented the design in the US on 11 November 1930 (US 1,781,541). Electrolux bought the most promising patents and a few demonstration units were built.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Einstein_refrigerator", "locator": "article text"},
+    {"claim_type": "cause", "claim": "It was less efficient than existing appliances, Freon made it less attractive, the Depression dried up funding and political violence in Germany hurt its prospects.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Einstein_refrigerator", "locator": "article text"},
+    {"claim_type": "performance", "claim": "Earlier studies put cycle COP at 0.17; second-law analysis gives a reversible COP of 0.58, finds the generator the largest irreversibility and sees large potential for improvement.", "source_type": "primary", "url": "https://www.osti.gov/scitech/biblio/20026738", "locator": "abstract only (Shelton, Delano and Schaefer, 1999)"},
+    {"claim_type": "current_activity", "claim": "A model with an added generator heat exchanger, a pre-cooler and isobutane reached a best simulated COP of 0.27.", "source_type": "primary", "url": "https://abcm.org.br/app/webroot/anais/encit/2006/arquivos/Refrigeration%20ventilation%20and%20air%20conditioning/CIT06-0415.pdf", "locator": "introduction and conclusion (ENCIT 2006, in Portuguese); simulation"},
+    {"claim_type": "current_activity", "claim": "A rebuilt version was presented in 2005, the idea was revived in 2008 for developing markets and a British inventor later adapted it for vaccine cooling; no commercial product came from the original filings.", "source_type": "retrospective", "url": "https://spectrum.ieee.org/albert-einsteinrefrigerator-technician", "locator": "full article (2017)"},
+    {"claim_type": "current_activity", "claim": "An Oxford group under Malcolm McCulloch revived the design in 2008, calling it nowhere near commercialised but suggesting efficiency might be quadrupled.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Einstein_refrigerator", "locator": "article text"}
+   ],
+   "scores": null
+  },
+  {
+   "id": "017",
+   "status": "Rediscovered",
+   "reason": "Crosley's hand-cycled ammonia-water unit faded by the mid-1930s, partly as electricity reached rural users; others have since taken up the intermittent cycle for off-grid ice and vaccine cooling.",
+   "summary": "Two joined steel balls: heating one for about 90 minutes stored liquid ammonia in the other, which then cooled an icebox for about a day. Demand fell as rural electrification spread and because the units did not wear out. Later off-grid versions are developer reports and prototypes; current production was not established.",
+   "open_question": "With a modern solar or biomass heat source, what daily cooling and ammonia leak rate does a sealed hand-cycled unit achieve, and is its cooling cheaper than that of a PV direct-drive refrigerator of equal capacity?",
+   "revisit_trigger": "",
+   "catalog_link": "weak",
+   "searches": [
+    {"query": "Crosley Icy Ball absorption refrigerator performance hours of cooling why discontinued rural electrification ammonia", "coverage": "Museum notes, encyclopedia entry, collector pages and an engineering magazine history.", "limitations": "Catalog museum page could not be opened (site unavailable); collector site showed a CAPTCHA and was left."},
+    {"query": "intermittent ammonia-water absorption solar refrigerator off-grid modern Icy Ball replica vaccine cooling study", "coverage": "1980s-1990s solar ammonia refrigerators and vaccine cold-chain pages.", "limitations": "No modern replica study surfaced; a follow-up search was refused: shared web-search budget exhausted."}
+   ],
+   "evidence": [
+    {"claim_type": "performance", "claim": "The cold ball could keep the chest and contents cool for at least a day with no power and made ice cubes.", "source_type": "retrospective", "url": "https://canadianconsultingengineer.com/features/the-icyball", "locator": "full article (M. A. Banks, co-author of a Crosley biography)"},
+    {"claim_type": "performance", "claim": "Charging took about 1.5 hours, a cup of kerosene gave about a day of operation, and pressure reached about 1.72 MPa (249 psi) while charging.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Icyball", "locator": "article text; flagged as lacking inline citations"},
+    {"claim_type": "cause", "claim": "Demand fell off by 1935, partly because electricity was penetrating rural areas, and because the unit rarely broke and was a one-time purchase.", "source_type": "retrospective", "url": "https://canadianconsultingengineer.com/features/the-icyball", "locator": "full article"},
+    {"claim_type": "current_activity", "claim": "A solar intermittent ammonia absorption refrigerator (ISAAC) with no moving or electrical parts was reported as providing ice where electricity is lacking.", "source_type": "primary", "url": "https://www.osti.gov/scitech/biblio/7170937", "locator": "abstract only (Erickson, 1990)"},
+    {"claim_type": "current_activity", "claim": "In 2016 William Broadway won the UK James Dyson Award for miniaturizing the Icyball technology as a vaccine cooler. IEEE Spectrum describes a British vaccine fridge as an Einstein-Szilard adaptation, so the lineage may be disputed.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Icyball", "locator": "article text"},
+    {"claim_type": "current_activity", "claim": "A related solid-sorption prototype (calcium chloride and ammonia, intermittent) reached -0.8 to 8.3 C in the cold chamber with COP 0.025-0.076.", "source_type": "primary", "url": "https://journals.udsm.ac.tz/index.php/tjet/article/view/4201", "locator": "abstract only (John et al., 2021)"}
+   ],
+   "scores": null
+  },
+  {
+   "id": "018",
+   "status": "Rediscovered",
+   "reason": "An old clay-pot method that Mohammed Bah Abba popularized again in Nigeria in 1995; NGOs and university groups now study and disseminate it, though uptake stays limited.",
+   "summary": "A clay pot inside a larger one, with wet sand between, cools food by evaporation. It has been studied in the laboratory and in MIT D-Lab field work, works in hot dry weather only, and cannot reach temperatures for meat, dairy or many medicines. What remains open is dissemination and sustained use.",
+   "open_question": "Which dissemination approach leaves households in a hot-dry vegetable-growing area still using the cooler 12 months later?",
+   "revisit_trigger": "",
+   "catalog_link": "ok",
+   "searches": [
+    {"query": "pot-in-pot zeer Mohammed Bah Abba adoption field evaluation evaporative cooler still used 2024 2025", "coverage": "D-Lab evaluations, encyclopedia entry, Abba's work.", "limitations": "No 2024-2025 field evaluation surfaced."},
+    {"query": "MIT D-Lab evaporative cooling chambers clay pot cooler performance study humidity limits adoption", "coverage": "D-Lab reports from Mali, Rwanda, Burkina Faso and Kenya projects.", "limitations": "Full reports not read."}
+   ],
+   "evidence": [
+    {"claim_type": "history", "claim": "Use of pot-in-pot coolers can be traced to 2500 BC in Egypt and 3000 BC in the Indus Valley, interest has recently been renewed, and they are described as still widely used with a large technical literature.", "source_type": "retrospective", "url": "https://perso.ens-lyon.fr/nicolas.plihon/Publis/Chemin_AJP_86.pdf", "locator": "introduction (Chemin et al., 2018)"},
+    {"claim_type": "interruption", "claim": "In North Africa the technology appears to have been forgotten since electric refrigerators arrived, while clay water pots stayed in daily use in the Indian subcontinent.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Pot-in-pot_refrigerator", "locator": "article text; the claim has no citation"},
+    {"claim_type": "performance", "claim": "A simplified heat-conduction model agreed well with measurements on model pot-in-pot coolers; wind strongly raises evaporation.", "source_type": "primary", "url": "https://perso.ens-lyon.fr/nicolas.plihon/Publis/Chemin_AJP_86.pdf", "locator": "abstract and section II"},
+    {"claim_type": "current_activity", "claim": "Abba popularized the design in 1995; groups including Practical Action and the World Vegetable Center have demonstrated evaporative cooling, but the devices are not widely used and lack proven routes to scale.", "source_type": "retrospective", "url": "https://d-lab.mit.edu/news-blog/blog/affordable-scalable-overlooked-evaporative-cooling-can-fight-food-loss-why-isnt", "locator": "full blog post"},
+    {"claim_type": "contrary", "claim": "The devices do not cool in humid weather and cannot reach temperatures for safe storage of meat, dairy or many medicines.", "source_type": "retrospective", "url": "https://d-lab.mit.edu/news-blog/blog/affordable-scalable-overlooked-evaporative-cooling-can-fight-food-loss-why-isnt", "locator": "full blog post"}
+   ],
+   "scores": null
+  },
+  {
+   "id": "019",
+   "status": "Refuted",
+   "reason": "never lapsed: solar adsorption ice makers and related sorption refrigerators have been field-tested and studied from at least the early 1990s to the 2020s; they remain little commercialised rather than forgotten.",
+   "summary": "A solar-heated porous adsorbent releases refrigerant by day and takes it back at night, making cold without electricity. Field tests in Morocco reported more than 4 kg of ice per m2 on most days studied. Low efficiency limits uptake, and photovoltaic refrigeration is a competing route.",
+   "open_question": "",
+   "revisit_trigger": "",
+   "catalog_link": "ok",
+   "searches": [
+    {"query": "solar adsorption ice maker commercialization barriers low COP compared photovoltaic direct-drive refrigerator review", "coverage": "Adsorption reviews and solar ice maker yields.", "limitations": "No like-for-like comparison with PV direct-drive surfaced."},
+    {"query": "activated carbon methanol solar ice maker field test daily ice production kg per m2 1980s Pons Guilleminot prototype", "coverage": "Agadir field tests and later prototypes.", "limitations": "Original 1980s papers not reached. Follow-up searches on 2024-2025 experiments and PV competition were refused: shared web-search budget exhausted. Catalog page not opened (403)."}
+   ],
+   "evidence": [
+    {"claim_type": "performance", "claim": "Activated carbon-methanol ice makers tested in Agadir produced more than 4 kg of ice per m2 on more than 60% of the days investigated.", "source_type": "primary", "url": "https://ideas.repec.org/a/eee/renene/v2y1992i1p7-13.html", "locator": "abstract only (Boubakri et al., 1992)"},
+    {"claim_type": "cause", "claim": "Adsorption chillers have not been widely commercialised because of low COP and low specific cooling power compared with conventional refrigeration.", "source_type": "retrospective", "url": "https://ideas.repec.org/a/eee/rensus/v99y2019icp138-158.html", "locator": "abstract only; concerns chillers, not ice makers"},
+    {"claim_type": "current_activity", "claim": "A laboratory calcium chloride-ammonia adsorption prototype reached below 0 C at desorption above 95 C held for 2 h or more.", "source_type": "primary", "url": "https://link.springer.com/chapter/10.1007/978-3-030-18488-9_78", "locator": "abstract (John et al., 2020); same group as the 2021 study"},
+    {"claim_type": "current_activity", "claim": "A 2025 review of solar refrigeration with phase-change materials still covers solid adsorption cycles.", "source_type": "retrospective", "url": "https://mdpi.com/1996-1073/18/6/1547", "locator": "introduction and classification passages"},
+    {"claim_type": "contrary", "claim": "PV-powered cooling is said to preserve vaccines more efficiently than kerosene or gas absorption units, though it needs batteries that add cost.", "source_type": "retrospective", "url": "https://link.springer.com/chapter/10.1007/978-3-030-18488-9_78", "locator": "abstract"}
+   ],
+   "scores": null
+  },
+  {
+   "id": "020",
+   "status": "Refuted",
+   "reason": "never lapsed: air-cycle air conditioning has been in passenger service on Deutsche Bahn trains since 2000 (first and second series ICE 3), with further units supplied after 2015.",
+   "summary": "Air is the refrigerant, expanded through a cooling turbine, so no synthetic fluid is needed. A government-funded field study run by the manufacturer and Deutsche Bahn found 28% less annual cooling energy than an R134a system on another ICE fleet. It remains a minority technology with higher investment cost, which the HFC phase-down helps offset.",
+   "open_question": "",
+   "revisit_trigger": "",
+   "catalog_link": "ok",
+   "searches": [
+    {"query": "ICE 3 train air cycle air conditioning Liebherr first CFC-free air refrigeration Deutsche Bahn replaced heat problems", "coverage": "Liebherr announcements and the German Environment Agency (UBA) report.", "limitations": "Mostly manufacturer material."},
+    {"query": "air cycle refrigeration rail vehicles 2024 2025 natural refrigerant train HVAC Liebherr air cycle tram trial F-gas regulation", "coverage": "UBA report, Liebherr low-GWP page, EU rail research pages.", "limitations": "Nothing dated 2024-2025 surfaced. Searches on the older cold-air machine history and on newer ICE fleets were refused: shared web-search budget exhausted. Catalog page not opened (403)."}
+   ],
+   "evidence": [
+    {"claim_type": "history", "claim": "Air-cycle systems have been in use at Deutsche Bahn since 2000, in first and second series ICE 3 trains.", "source_type": "retrospective", "url": "https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/2019-10-14_texte_120-2019_air-condition-trains_0.pdf", "locator": "section 1.4, PDF p.33 (UBA TEXTE 120/2019)"},
+    {"claim_type": "performance", "claim": "Average primary annual cooling energy was 28% lower for the ICE 3 air-cycle system than for the R134a system on the ICE-T; a simulated direct-loop design saved 16% against a calculated vapour cycle.", "source_type": "primary", "url": "https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/2019-10-14_texte_120-2019_air-condition-trains_0.pdf", "locator": "summary and conclusion, PDF pp.17 and 27"},
+    {"claim_type": "changed_constraint", "claim": "HFC supply has been phased down since 2016 under the EU F-gas Regulation, raising prices and limiting availability to rail operators.", "source_type": "retrospective", "url": "https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/2019-10-14_texte_120-2019_air-condition-trains_0.pdf", "locator": "summary, PDF p.17"},
+    {"claim_type": "current_activity", "claim": "Liebherr supplied eight more units for ICE 3.1 and states the same design had run for more than ten years on 13 ICE 3.2 trains.", "source_type": "primary", "url": "https://www.liebherr.com/en-ca/n/liebherr-supplies-additional-air-cycle-air-conditioning-systems-for-deutsche-bahn%E2%80%99s-ice-3-1-23955-3721326", "locator": "full announcement; vendor statement"},
+    {"claim_type": "current_activity", "claim": "Liebherr states that SNCF adopted air-cycle units on AGC trains in Occitania after tests from 2015 to 2019.", "source_type": "retrospective", "url": "https://www.liebherr.com/en-us/aerospace-and-transportation-systems/solutions-and-services/solutions-for-railway/low-gwp-hvac/low-gwp-hvac-7173900", "locator": "vendor web page; not independently checked"},
+    {"claim_type": "contrary", "claim": "Air-cycle systems carry significantly higher investment cost because of development cost and low unit numbers, and most other ICE trains use R134a. The study behind the savings figures was conducted by the manufacturer with Deutsche Bahn.", "source_type": "primary", "url": "https://www.umweltbundesamt.de/system/files/medien/1410/publikationen/2019-10-14_texte_120-2019_air-condition-trains_0.pdf", "locator": "summary, section 1.4 and PDF p.29"}
+   ],
+   "scores": null
+  }
+ ]
+}

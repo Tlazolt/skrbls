@@ -1,0 +1,39 @@
+# Working in this repository
+
+skrbls looks for research that was dropped early for a reason that may no longer hold. Read this page first, whichever agent or person you are.
+
+## Read in this order
+
+1. [methodology/inclusion.md](methodology/inclusion.md): what counts as a lead, where to look for one, and the gates it must pass to enter the catalog.
+2. [methodology/shallow-pass.md](methodology/shallow-pass.md): how an included lead is investigated, given a status and scored.
+3. [methodology/literature-mapping.md](methodology/literature-mapping.md): the design for finding leads across the whole published record.
+4. [reports/round-01.md](reports/round-01.md) and [reports/round-01-audit.md](reports/round-01-audit.md): what round 1 found and where it fell short.
+
+## Where things live
+
+| Path | Content |
+|---|---|
+| `data/leads.csv` | The catalog. IDs are text, three digits or more. |
+| `data/evidence.csv` | One claim per row with its source, and whether a second reader has checked it. |
+| `data/decisions.csv` | Status decisions, append-only. The latest row for a lead is its status. |
+| `data/scores.csv`, `data/searches.csv` | Scores and the search log. |
+| `submissions/round-NN/` | Raw batch files as agents wrote them. Never edited after import. |
+| `scripts/` | `import-batch.ps1`, `check.ps1`, `check-evidence.ps1`. PowerShell 5.1, no other runtime needed. |
+
+## Rules
+
+- Evidence is something you opened and read in this session. Memory can suggest a search. It is never evidence.
+- Quote figures exactly, with a locator that says how much you read.
+- A search that finds nothing does not show that nothing exists.
+- Say so when a lead is in routine use or already being revisited. Most well-known "lost technologies" are.
+- Stay out of fields that need special permissions to research, such as pathogens and antimicrobials, weapons and cryptanalysis. The earlier antibiotic screen sits on its own branch for that reason.
+- Student and thesis work belongs to named people. Cite it, respect licences and embargoes, and never describe it as failed.
+- A model's flag that a paper contains an error is a lead for a person to verify. Do not publish it as a finding.
+- Send no personal details to outside services. Do not sign up for an API key on someone's behalf.
+
+## Doing work
+
+- New leads: follow `inclusion.md`, then add rows to `data/leads.csv` in one commit per batch.
+- Shallow pass: write `submissions/round-NN/batch-XX.json`, then run the import and check scripts as `shallow-pass.md` describes.
+- Disagreeing with a decision: append a decision row under your own reviewer name and give the reason. Do not edit the earlier row.
+- Work on a branch and pull with rebase before pushing. Commit only the files you changed.

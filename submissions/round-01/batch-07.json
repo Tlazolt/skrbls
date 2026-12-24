@@ -1,0 +1,257 @@
+{"batch":"07","leads":[
+{
+"id":"061",
+"status":"Rediscovered",
+"reason":"The 1920s rotor ships lapsed because the system could not compete with diesel; rotor sails are now installed commercially and EU fuel rules reward wind assistance.",
+"summary":"Flettner's spinning-cylinder ships of the 1920s worked and could sail closer to the wind than the old rig, but cheap diesel made them uneconomic. Rotor sails are back in commercial use, with one maker reporting 45 units on 25 ships. This pass identified no narrow open question.",
+"open_question":"",
+"revisit_trigger":"",
+"catalog_link":"weak",
+"searches":[
+{"query":"Flettner rotor ship Buckau 1925 performance why abandoned fuel savings measured","coverage":"WebSearch, first result page, English web: original ships, trials and reasons for lapse","limitations":"US-only index; no patent, archive or German-language search; original trial reports not located"},
+{"query":"rotor sails installed on ships 2026 number of vessels Norsepower fleet wind-assisted propulsion","coverage":"Current installations","limitations":"Fleet figure used here comes from one manufacturer"},
+{"query":"FuelEU Maritime wind-assisted propulsion reward factor 2025 rotor sails kites EU ETS shipping carbon price incentive","coverage":"Regulatory change since the lapse; shared with 062 and 063","limitations":"EU rules only were read"}
+],
+"evidence":[
+{"claim_type":"history","claim":"The 455 gross ton former schooner Buckau was fitted with two rotors each about 15m high and 3m in diameter, driven by a 50hp electric motor.","source_type":"retrospective","url":"https://imarest.org/resource/rotor-sails-put-a-new-spin-on-flettner.html","locator":"full article (2021)"},
+{"claim_type":"performance","claim":"In trial runs the rotor ship could tack into the wind at 20-30°, while the vessel with its original sail rig could not tack closer than 45°.","source_type":"retrospective","url":"https://imarest.org/resource/rotor-sails-put-a-new-spin-on-flettner.html","locator":"full article (2021)"},
+{"claim_type":"performance","claim":"A 6,200 nautical mile voyage to New York in 1926 is reported to have used only 12 tons of fuel oil, compared with 45 tons for a motor ship of the same size without rotors.","source_type":"retrospective","url":"https://www.esru.strath.ac.uk//EandE/Web_sites/18-19/Flettner/strathflettner.wixsite.com/flettnerrotor/history-of-flettner-rotors.html","locator":"full page; a student web project citing Nuttall & John 2016, not a controlled measurement"},
+{"claim_type":"contrary","claim":"A 1926 press report headed 'A Definite Failure' said a North Sea trip did not display satisfactory practical performance.","source_type":"primary","url":"https://paperspast.natlib.govt.nz/newspapers/EP19260209.2.54","locator":"search snippet only; page blocked by a bot check"},
+{"claim_type":"cause","claim":"The rotor system could not compete economically with diesel engines, so Flettner turned to other projects and the rotors were dismantled.","source_type":"retrospective","url":"https://imarest.org/resource/rotor-sails-put-a-new-spin-on-flettner.html","locator":"full article"},
+{"claim_type":"cause","claim":"Flettner had orders for six more Barbara-class ships by 1928; after the 1929 crash, with cheap marine diesel available, the savings were too small to justify the long payback.","source_type":"retrospective","url":"https://www.esru.strath.ac.uk//EandE/Web_sites/18-19/Flettner/strathflettner.wixsite.com/flettnerrotor/history-of-flettner-rotors.html","locator":"full page"},
+{"claim_type":"changed_constraint","claim":"Regulation (EU) 2023/1805 (FuelEU Maritime), applying from 1 January 2025, names rotor sails as wind assistance and applies a GHG-intensity reward factor of 0,99, 0,97 or 0,95 for P Wind/P Prop of 0,05, 0,1 or ≥ 0,15.","source_type":"primary","url":"https://eur-lex.europa.eu/eli/reg/2023/1805/oj/eng","locator":"Art. 3, Art. 32, Annex I"},
+{"claim_type":"current_activity","claim":"Norsepower reports 45 rotor sail units installed on 25 ships as of Q1/2026, with 39 more units upcoming on 16 ships.","source_type":"primary","url":"https://www.norsepower.com/?p=6968","locator":"full page (manufacturer)"}
+],
+"scores":null
+},
+{
+"id":"062",
+"status":"Rediscovered",
+"reason":"SkySails' marine kite business stalled on owner-charterer incentives, low fuel prices and no carbon rules, and filed for insolvency in 2016; other companies are developing towing kites again under new EU rules.",
+"summary":"SkySails flew a 160 m² towing kite on a cargo ship from 2008; reported savings ran from 5% in an EU-funded evaluation (search snippet only) to 10-15% in a 2009 article. The shipping business filed for insolvency in 2016 and kite traction is now being developed by others. At-sea performance of the larger new kites is still to be shown.",
+"open_question":"",
+"revisit_trigger":"",
+"catalog_link":"weak",
+"searches":[
+{"query":"SkySails towing kite ship propulsion 2008 Beluga SkySails fuel savings why stopped","coverage":"WebSearch, first result page: original system, reported savings, why it stopped","limitations":"US-only index; EU LIFE project page was offline"},
+{"query":"Airseas Seawing kite ship propulsion 2024 2025 Oceanbird Beyond the Sea towing kite maritime status","coverage":"Current developers","limitations":"One result page"},
+{"query":"SkySails marine business insolvency 2015 2016 ship kite stopped shift to airborne wind energy SkySails Power reason","coverage":"Cause of lapse","limitations":"Cause found only in a secondary summary; the HBS post it cites returns 404"},
+{"query":"Airseas liquidation 2024 2025 Seawing K Line kite project halted","coverage":"Airseas corporate status","limitations":"French business press previews are short"},
+{"query":"Oceanicwing K Line Seawing kite 2025 2026 Nantes status trial capesize","coverage":"Latest Seawing status","limitations":"One result page"},
+{"query":"towing kite ship propulsion 2026 CargoKite Beyond the Sea sea trials new developments","coverage":"Other 2026 developers","limitations":"A planned follow-up on the EU LIFE06 SkySails results was not run because the shared search budget was used up"},
+{"query":"FuelEU Maritime wind-assisted propulsion reward factor 2025 rotor sails kites EU ETS shipping carbon price incentive","coverage":"Regulatory change since the lapse; shared with 061 and 063","limitations":"EU rules only were read"}
+],
+"evidence":[
+{"claim_type":"history","claim":"MS Beluga SkySails, with a 160 square metre computer-controlled kite, left Bremerhaven for Venezuela on its maiden voyage on 22 January 2008; its designers estimated average annual fuel cost reductions of 10% to 35% depending on wind.","source_type":"primary","url":"https://cordis.europa.eu/article/id/29044-kitepowered-cargo-ship-sets-sail","locator":"full article, 24 January 2008"},
+{"claim_type":"performance","claim":"A 2009 article reported that the 1,722 square foot kite produced an average fuel savings of 10-15%.","source_type":"primary","url":"https://www.vos.noaa.gov/MWL/apr_09/skysails.shtml","locator":"Mariners Weather Log 53(1), April 2009, full article"},
+{"claim_type":"contrary","claim":"An EU LIFE-funded evaluation is reported to have found 5% fuel savings (165 tonnes/year), with 10-12% on North Atlantic and Pacific routes.","source_type":"primary","url":"https://webgate.ec.europa.eu/life/publicWebsite/project/details/2650","locator":"search snippet only; page offline, so the attribution rests on the search tool's summary"},
+{"claim_type":"cause","claim":"SkySails' head of business development is quoted saying ship owners who must invest often do not pay for fuel; the article adds that no shipping carbon rules and low fuel prices compounded this and the systems were not widely adopted.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/SkySails","locator":"introduction and history sections"},
+{"claim_type":"interruption","claim":"SkySails GmbH was forced to file for insolvency on 7 March 2016 and was dissolved on 5 April 2016; the successor company developed an airborne wind energy division.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/SkySails","locator":"history section"},
+{"claim_type":"changed_constraint","claim":"FuelEU Maritime, applying from 1 January 2025, names kites as wind assistance and gives wind-assisted ships a GHG-intensity reward factor.","source_type":"primary","url":"https://eur-lex.europa.eu/eli/reg/2023/1805/oj/eng","locator":"Art. 3, Art. 32, Annex I"},
+{"claim_type":"history","claim":"Airseas, a Nantes kite-wing developer, was placed in redressement judiciaire in January 2024.","source_type":"primary","url":"https://www.lejournaldesentreprises.com/breve/la-start-up-airseas-placee-en-redressement-judiciaire-2079261","locator":"short news item (preview), 22 January 2024"},
+{"claim_type":"history","claim":"K Line bought Airseas, with 145 employees, in February 2024 and created the subsidiary Oceanicwing to take over its activities.","source_type":"primary","url":"https://www.lejournaldesentreprises.com/breve/larmateur-japonais-k-line-rachete-la-start-up-nantaise-airseas-2081393","locator":"short news item, 19 February 2024"},
+{"claim_type":"current_activity","claim":"Seawing phase one ended in June 2025 with a 300 m² kite giving a theoretical 25 tons towing force; offshore trials on a K Line bulk carrier are planned and testing is expected to be completed around 2027.","source_type":"primary","url":"https://marine-offshore.bureauveritas.com/newsroom/bv-reviews-performance-methodology-seawing-automated-wind-kite-system-developed-k-line","locator":"full news release, 16 March 2026"},
+{"claim_type":"current_activity","claim":"Beyond the Sea signed to develop, test and operate a SeaKite 2400 kite system on the tow of the GranMorgu FPSO from China to Suriname.","source_type":"primary","url":"https://maritime-executive.com/article/fpso-will-validate-wind-assisted-kite-traction-towing-on-trip-to-suriname","locator":"full article, 16 July 2026"}
+],
+"scores":null
+},
+{
+"id":"063",
+"status":"Rediscovered",
+"reason":"Japan's rigid-sail ships lapsed when oil prices fell and sail maintenance no longer paid; rigid wing and hard sails are back on commercial ships.",
+"summary":"Shin Aitoku Maru (1980) was a tanker with powered rigid sails, followed by further Japanese ships. After oil prices fell most removed their rigs, also because of maintenance cost. Hard and wing sails are now in commercial service with reported fuel savings, so no narrow open question was identified.",
+"open_question":"",
+"revisit_trigger":"",
+"catalog_link":"weak",
+"searches":[
+{"query":"Shin Aitoku Maru 1980 rigid sail tanker Japan fuel savings measured why abandoned","coverage":"WebSearch, first result page: original ships, results and reasons for lapse","limitations":"US-only index; no Japanese-language search"},
+{"query":"rigid wing sail cargo ship 2025 2026 WindWings Pyxis Ocean Wind Challenger measured fuel savings","coverage":"Current ships and reported savings","limitations":"Savings are operator or owner reports, not independent measurements"},
+{"query":"FuelEU Maritime wind-assisted propulsion reward factor 2025 rotor sails kites EU ETS shipping carbon price incentive","coverage":"Regulatory change since the lapse; shared with 061 and 062","limitations":"EU rules only were read"}
+],
+"evidence":[
+{"claim_type":"history","claim":"Shin-Aitoku-Maru (1980), a 1,600 DWT tanker with 200 m2 of JAMDA rigid sail, is described as the first modern sail-equipped ship, and 17 ships in Japan were equipped with that sail after it.","source_type":"retrospective","url":"https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/621/1/JFSF2000.PDF","locator":"Yoshimura, 2001 symposium paper, PDF pp.2-3"},
+{"claim_type":"performance","claim":"With the rigid sails in use on a new 699 gross ton sail-equipped cargo ship, fuel consumption is reduced by 10%.","source_type":"primary","url":"https://www.osti.gov/scitech/biblio/7097804","locator":"abstract only (Sea Technology 23:4, April 1982)"},
+{"claim_type":"performance","claim":"On one trial voyage of just over 330 hours, about 41 percent of it under sail, the first ship averaged 11.04 knots at 832 bhp and 129.4 liters of fuel per hour.","source_type":"primary","url":"https://magazines.marinelink.com/Magazines/MaritimeReporter/198111/content/windassisted-propelled-building-204803","locator":"Maritime Reporter, November 1981, article page"},
+{"claim_type":"contrary","claim":"Shin Aitoku Maru was designed for a hoped-for 50 percent fuel saving, but it was built with sails in place, so results could not be compared with reference data for that ship.","source_type":"primary","url":"https://magazines.marinelink.com/Magazines/MaritimeReporter/198111/content/windassisted-propelled-building-204803","locator":"Maritime Reporter, November 1981, article page"},
+{"claim_type":"interruption","claim":"After the oil crises these efforts folded as petroleum prices fell, and most sail-equipped ships removed their rigs.","source_type":"retrospective","url":"https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/621/1/JFSF2000.PDF","locator":"PDF p.2"},
+{"claim_type":"cause","claim":"The first reason was the smaller benefit after petroleum prices fell; the second was the maintenance cost of the sail.","source_type":"retrospective","url":"https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/621/1/JFSF2000.PDF","locator":"PDF p.2"},
+{"claim_type":"changed_constraint","claim":"FuelEU Maritime, applying from 1 January 2025, names hard or rigid sails as wind assistance and gives wind-assisted ships a GHG-intensity reward factor.","source_type":"primary","url":"https://eur-lex.europa.eu/eli/reg/2023/1805/oj/eng","locator":"Art. 3, Art. 32, Annex I"},
+{"claim_type":"current_activity","claim":"Cargill's six-month results for Pyxis Ocean with two WindWings were an average 3.3 tons of fuel saved per day and 14 percent less greenhouse gas emissions, within 10 percent of simulation predictions.","source_type":"primary","url":"https://www.popsci.com/technology/windwing-ship-sails/","locator":"full article, 14 March 2024"},
+{"claim_type":"current_activity","claim":"Neoline says Neoliner Origin cut fuel use 70 percent in 2026 against the GLEC reference, and 62 to 67 percent against a same-size ship without sails; rig faults cut the time the sails could be used.","source_type":"primary","url":"https://maritime-executive.com/article/wind-powered-ro-ro-neoliner-origin-proves-70-fuel-reduction-in-first-year","locator":"full article, 11 November 2026"}
+],
+"scores":null
+},
+{
+"id":"064",
+"status":"Rediscovered",
+"reason":"Wave-foil propulsion stayed marginal for crewed ships, and it is now being pursued as retractable bow foils and on uncrewed vehicles.",
+"summary":"Suntory Mermaid II, a 9.5 m catamaran driven by wave-flapped fins, went from Hawaii to Japan in 110 days in 2008 at an average 1.5 knots. The principle is now used on uncrewed vehicles and sold as retractable bow foils for ships. A 2023 review still lists foil number, placement and economics as research topics.",
+"open_question":"",
+"revisit_trigger":"",
+"catalog_link":"ok",
+"searches":[
+{"query":"Suntory Mermaid II wave powered boat 2008 Hawaii to Japan voyage speed result what happened afterwards","coverage":"WebSearch, first result page: the boat and its voyage","limitations":"US-only index; no Japanese-language search"},
+{"query":"wave devouring propulsion flapping foil ship Terao research 2025 wave-powered ship bow foils fuel savings","coverage":"Research history and current products","limitations":"No independent in-service fuel data located"}
+],
+"evidence":[
+{"claim_type":"history","claim":"The 9.5m catamaran was built by Tsuneishi Shipbuilding, co-designed with Hiroshi Terao of Tokai University to prove wave energy as motive power, and carried an outboard motor for harbour manoeuvring.","source_type":"primary","url":"https://www.mby.com/news/wave-powered-boat-debut-34389","locator":"full pre-voyage news item, March 2008"},
+{"claim_type":"performance","claim":"Kenichi Horie left Honolulu on 16 March 2008 and reached the Kii Channel on 4 July, covering 7,000 kilometres in 110 days at an average speed of 1.5 knots.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Suntory_Mermaid_II","locator":"full article"},
+{"claim_type":"history","claim":"The idea of wave-powered foil propulsion dates to 1895, when Linden proposed a British patent for a ship with a flexible bow foil.","source_type":"retrospective","url":"https://dspace.lib.cranfield.ac.uk/server/api/core/bitstreams/e4789929-9055-409b-a94a-81d09f9778fd/content","locator":"Xing & Yang, RSER 184 (2023) 113589, section 6.1"},
+{"claim_type":"current_activity","claim":"Commercial wave-foil products include the Wave Glider, AutoNaut uncrewed vehicles and Wavefoil retractable bow foils, used on vessels from 45 m passenger ships to 23 m ambulance vessels.","source_type":"retrospective","url":"https://dspace.lib.cranfield.ac.uk/server/api/core/bitstreams/e4789929-9055-409b-a94a-81d09f9778fd/content","locator":"sections 1 and 6.1"},
+{"claim_type":"performance","claim":"A model test and time-domain simulation of a tanker with two bow foils (Bøckmann et al.) found full-scale resistance lowered by 9%-17% in typical sea conditions.","source_type":"retrospective","url":"https://dspace.lib.cranfield.ac.uk/server/api/core/bitstreams/e4789929-9055-409b-a94a-81d09f9778fd/content","locator":"section 4.2"},
+{"claim_type":"current_activity","claim":"A life cycle cost study by Ventikos et al. found a proposed bow-foil thruster economically promising.","source_type":"retrospective","url":"https://dspace.lib.cranfield.ac.uk/server/api/core/bitstreams/e4789929-9055-409b-a94a-81d09f9778fd/content","locator":"section 5"},
+{"claim_type":"contrary","claim":"The review says the optimal number and placement of foils are not fully answered and lists economic aspects among future research directions.","source_type":"retrospective","url":"https://dspace.lib.cranfield.ac.uk/server/api/core/bitstreams/e4789929-9055-409b-a94a-81d09f9778fd/content","locator":"sections 4.2 and 7"}
+],
+"scores":null
+},
+{
+"id":"065",
+"status":"Refuted",
+"reason":"never lapsed: the propeller has been built and used since the late 1920s, is still ordered for tugs and is being developed in an electric version.",
+"summary":"The Voith Schneider Propeller, tested in 1926, uses vertical blades to give thrust and steering in one unit. It remains in mainstream use in tugs, ferries and offshore vessels. It is not a lost technology.",
+"open_question":"",
+"revisit_trigger":"",
+"catalog_link":"ok",
+"searches":[
+{"query":"Voith Schneider propeller 2026 vessels in service new orders tugs ferries","coverage":"WebSearch, first result page: current use and orders","limitations":"Single search; manufacturer sources only, no independent market data"}
+],
+"evidence":[
+{"claim_type":"history","claim":"The design was first tested in model trials at Vienna in 1926, and in 1928 Torqueo became the first ship equipped with it.","source_type":"retrospective","url":"https://www.voith.com/corp-en/news-room/press-releases/2026-07-06_vt-100-years-of-the-vsp.html","locator":"full press release, 6 July 2026"},
+{"claim_type":"history","claim":"4500 VSPs have been built to date and the propeller has proven itself in practice since 1927.","source_type":"retrospective","url":"https://www.voith.com/corp-en/ernst-schneider.html","locator":"full page (manufacturer)"},
+{"claim_type":"current_activity","claim":"Voith describes the propeller as indispensable in tug and ferry operations, offshore applications and specialised vessels, and is developing an electric version (eVSP).","source_type":"primary","url":"https://www.voith.com/corp-en/news-room/press-releases/2026-07-06_vt-100-years-of-the-vsp.html","locator":"full press release"},
+{"claim_type":"current_activity","claim":"Damen ordered eight Voith Schneider Propellers for four new hybrid tugs for Boluda Towage, with deliveries starting in 2025.","source_type":"primary","url":"https://voith.com/corp-en/news-room/press-releases/2024-09-05_vt_damen-shipyards-group-and-boluda-towage.html","locator":"full press release, 2024"}
+],
+"scores":null
+},
+{
+"id":"066",
+"status":"Rediscovered",
+"reason":"Large commercial Darrieus work stopped in the mid-1990s over blade fatigue, blade cost and lack of finance; floating offshore vertical-axis turbines are now reassessing the concept.",
+"summary":"Darrieus patented the eggbeater turbine in the 1920s; FloWind later installed over 500 of them in California. Blade fatigue, blade cost and lack of finance ended large-scale work in the mid-1990s. Floating vertical-axis turbines are being demonstrated again; a 2012 Sandia report called the best offshore configuration an open question.",
+"open_question":"",
+"revisit_trigger":"",
+"catalog_link":"ok",
+"searches":[
+{"query":"Darrieus vertical axis turbine history why commercial abandoned FloWind fatigue failure Sandia Éole 4 MW","coverage":"WebSearch, first result page: origin, commercial fleet and cause of lapse","limitations":"US-only index; Éole 4 MW was not followed up"},
+{"query":"floating offshore vertical axis Darrieus turbine 2025 2026 prototype SeaTwirl X-Rotor research","coverage":"Current research and demonstrators","limitations":"One 2026 paper PDF returned 404"}
+],
+"evidence":[
+{"claim_type":"history","claim":"Darrieus filed the patent in France in 1925 and in the US in 1926; there is no evidence he built one, and he judged his model's performance too poor to justify further work.","source_type":"retrospective","url":"https://wind-works.org/darrieus-and-his-vertical-axis-wind-turbines-vawts/","locator":"full article (Gipe, citing Rogier)"},
+{"claim_type":"performance","claim":"The Sandia 34-m Test Bed Darrieus reached a measured rotor power coefficient of approximately 41 percent (28 rpm at 7.75 m/s).","source_type":"primary","url":"https://www.osti.gov/servlets/purl/1035336","locator":"SAND2012-0304, p.27"},
+{"claim_type":"history","claim":"FloWind built and placed over 500 turbines in commercial operation, primarily in the Altamont Pass.","source_type":"retrospective","url":"https://www.osti.gov/servlets/purl/1035336","locator":"p.9"},
+{"claim_type":"cause","claim":"Economic concern about blade capital cost was a primary limit on ground-based wind farm use, since a full-Darrieus blade is about twice as long as that of an equivalent horizontal-axis turbine.","source_type":"retrospective","url":"https://www.osti.gov/servlets/purl/1035336","locator":"p.10"},
+{"claim_type":"cause","claim":"Extruded 6063 T5 aluminium blades had poor fatigue properties, and premature failures, especially at joints, led to the view that vertical-axis turbines were inherently prone to fatigue.","source_type":"retrospective","url":"https://www.osti.gov/servlets/purl/1035336","locator":"p.14"},
+{"claim_type":"cause","claim":"A FloWind engineer says strut-blade connections failed in fatigue and that replacing blades and connections across the fleet was not economic.","source_type":"retrospective","url":"https://wind-works.org/explanation-for-flowind-blade-failures-by-an-eyewitness/","locator":"full letter (David Malcolm)"},
+{"claim_type":"interruption","claim":"Financing for a production fleet of FloWind's new design could not be obtained, FloWind closed, and almost all US DOE-sponsored vertical-axis research was terminated.","source_type":"retrospective","url":"https://www.osti.gov/servlets/purl/1035336","locator":"p.9"},
+{"claim_type":"changed_constraint","claim":"With current understanding of fatigue loads, vertical-axis blades that reliably withstand them can be and have been designed.","source_type":"retrospective","url":"https://www.osti.gov/servlets/purl/1035336","locator":"p.14"},
+{"claim_type":"contrary","claim":"The same report says the best offshore configuration is open, and that longer blades and the lack of a proven aerodynamic brake remain the main disadvantages despite the advantage of a sea-level drive train.","source_type":"retrospective","url":"https://www.osti.gov/servlets/purl/1035336","locator":"p.57"},
+{"claim_type":"current_activity","claim":"The EU VERTI-GO project (1 October 2025 to 30 September 2029) aims to follow a 30 kW demonstrator with a 2 MW floating vertical-axis turbine tested over 15 months.","source_type":"primary","url":"https://cordis.europa.eu/project/id/101235735","locator":"project fact sheet"}
+],
+"scores":null
+},
+{
+"id":"067",
+"status":"Refuted",
+"reason":"never lapsed: Savonius rotors have stayed in niche use (ventilators) and are still widely studied; they are a less efficient type that did not become the mainstream power turbine.",
+"summary":"Savonius developed the S-shaped rotor in the 1920s for water pumps, ship propulsion and ventilators. It never displaced horizontal-axis turbines for power but is still manufactured in ventilators and studied for small turbines. No lost result was identified.",
+"open_question":"",
+"revisit_trigger":"",
+"catalog_link":"weak",
+"searches":[
+{"query":"Savonius rotor history 1920s Finnish inventor original efficiency measured applications Flettner ventilator water pumping","coverage":"WebSearch, first result page: origin, original uses and efficiency","limitations":"US-only index; no 1920s original publication read; catalog page returned 403"},
+{"query":"Savonius rotor review 2025 power coefficient improvement low-cost water pumping developing countries field trial","coverage":"Current research","limitations":"No field water-pumping trial established"}
+],
+"evidence":[
+{"claim_type":"history","claim":"The S-rotor shape came from some 30 or more wind tunnel and field tests; Savonius patented it in 1929 and applied it to water pumps, ship propulsion and building ventilators, all with some success.","source_type":"retrospective","url":"https://ntrs.nasa.gov/api/citations/19740008661/downloads/19740008661.pdf","locator":"W. Vance, NASA workshop paper, text and figures"},
+{"claim_type":"performance","claim":"The paper's figure gives an efficiency of about 31% for the Savonius rotor.","source_type":"retrospective","url":"https://ntrs.nasa.gov/api/citations/19740008661/downloads/19740008661.pdf","locator":"slide-style figure"},
+{"claim_type":"contrary","claim":"Although applications were developed for the vertical-axis rotor, the concept never became popular, while horizontal-axis machines were improved and received substantial attention.","source_type":"retrospective","url":"https://ntrs.nasa.gov/api/citations/19740008661/downloads/19740008661.pdf","locator":"introduction"},
+{"claim_type":"current_activity","claim":"Flettner ventilators, which use a Savonius rotor to drive an extractor fan, are still manufactured in the UK by Flettner Ventilator Limited.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Savonius_wind_turbine","locator":"Use section"},
+{"claim_type":"current_activity","claim":"A 2025 systematic review analysed 46 peer-reviewed Savonius turbine studies from 2017 to June 2023 and gives typical power coefficients of 0.15-0.25.","source_type":"retrospective","url":"https://jjmie.hu.edu.jo/vol19/vol19-2/2-JJMIE-204-25.pdf","locator":"JJMIE 19(2), pp.263-266"}
+],
+"scores":null
+},
+{
+"id":"068",
+"status":"Rediscovered",
+"reason":"The project ended after the 1945 blade failure because it did not pay; multi-megawatt wind turbines have since been developed and are economically viable.",
+"summary":"The 1.25 MW Smith-Putnam turbine in Vermont first fed the grid in 1941, stood idle for two years after a bearing failure, and lost a blade in March 1945. Its backers judged further work uneconomic. Large wind turbines have since been developed successfully, so the reassessment has happened.",
+"open_question":"",
+"revisit_trigger":"",
+"catalog_link":"ok",
+"searches":[
+{"query":"Smith-Putnam wind turbine 1941 Grandpa's Knob blade failure 1945 why not rebuilt cost per kilowatt","coverage":"WebSearch, first result page: the machine, failure and economics","limitations":"Single search; Putnam's 1948 book not read"}
+],
+"evidence":[
+{"claim_type":"history","claim":"The unit was phased into Central Vermont's lines on October 19, 1941, the first synchronous generation of power from the wind.","source_type":"retrospective","url":"https://ntrs.nasa.gov/api/citations/19740008645/downloads/19740008645.pdf","locator":"Beauchamp E. Smith, participant's workshop paper, full"},
+{"claim_type":"history","claim":"The turbine was rated 1.25 MW with two blades of 175 feet diameter on the downwind side of its tower.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Smith%E2%80%93Putnam_wind_turbine","locator":"design section"},
+{"claim_type":"performance","claim":"In its first sixteen months it produced 298,240 kWh in 695 hours of on-line production.","source_type":"retrospective","url":"https://www.usbr.gov/history/ProjectHistories/Wind%20Electric%20Power%20Project.pdf","locator":"p.5"},
+{"claim_type":"interruption","claim":"A main bearing failed on 23 February 1943 and wartime restrictions delayed a replacement until February 1945; after one more month of operation a blade snapped off in 20-mph winds.","source_type":"retrospective","url":"https://www.usbr.gov/history/ProjectHistories/Wind%20Electric%20Power%20Project.pdf","locator":"p.5"},
+{"claim_type":"interruption","claim":"After the blade failed at a known weak spot, S. Morgan Smith Company, with limited financial resources, stopped financing the project and dedicated the patents to the public domain.","source_type":"retrospective","url":"https://ntrs.nasa.gov/api/citations/19740008645/downloads/19740008645.pdf","locator":"participant's paper"},
+{"claim_type":"cause","claim":"The project was scrapped mostly because of economic infeasibility; repair parts were hard to obtain and, once available, prohibitively costly.","source_type":"retrospective","url":"https://www.usbr.gov/history/ProjectHistories/Wind%20Electric%20Power%20Project.pdf","locator":"p.5"},
+{"claim_type":"cause","claim":"War timing forced early design decisions that, the participant says, contributed to structural problems and the final blade failure.","source_type":"retrospective","url":"https://ntrs.nasa.gov/api/citations/19740008645/downloads/19740008645.pdf","locator":"participant's paper"},
+{"claim_type":"cause","claim":"A 1945 study suggested a six-turbine 9 MW block for around US$190 per kilowatt against a value to the utility of $125 per kilowatt, not viable by a factor of 1.5.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Smith%E2%80%93Putnam_wind_turbine","locator":"aftermath section"},
+{"claim_type":"history","claim":"From the 1970s the US MOD programme built and tested large turbines, from a 100 kW MOD-0 to the 2.5 MW MOD-2.","source_type":"retrospective","url":"https://www.usbr.gov/history/ProjectHistories/Wind%20Electric%20Power%20Project.pdf","locator":"pp.11-12"},
+{"claim_type":"changed_constraint","claim":"Large multimegawatt land-based turbines have been built and tested and are economically viable in today's market.","source_type":"retrospective","url":"https://www.osti.gov/servlets/purl/1035336","locator":"SAND2012-0304, p.57"}
+],
+"scores":null
+},
+{
+"id":"069",
+"status":"Rediscovered",
+"reason":"Ducted turbines stayed marginal and are still being researched and field tested, although the commercial obstacle (extra material and cost for less augmentation than hoped) has not been shown to be solved.",
+"summary":"Model tests in the 1970s nearly doubled turbine power with a diffuser, but the company behind New Zealand's Vortec 7 wound up in 2001, calling the technology uneconomic. Research and small field tests continue; a 2018 review reported no commercially viable ducted turbine. Whether a duct can beat simply using a larger rotor on cost per kWh is open.",
+"open_question":"Can any duct design give a lower levelised cost per kWh than simply enlarging the open rotor?",
+"revisit_trigger":"",
+"catalog_link":"ok",
+"searches":[
+{"query":"diffuser augmented wind turbine history Vortec 7 New Zealand why abandoned cost diffuser","coverage":"WebSearch, first result page: early studies, Vortec and reasons for closure","limitations":"US-only index; catalog article returned 403, a report by the same group was read at OSTI"},
+{"query":"diffuser augmented wind turbine 2025 2026 review commercial Wind Lens Kyushu field test economics","coverage":"Current research and commercial status","limitations":"Found no 2025-2026 cost study or Wind Lens field economics; this does not show none exists"}
+],
+"evidence":[
+{"claim_type":"performance","claim":"Diffuser model tests indicated almost a doubling of wind power extraction compared with conventional turbines.","source_type":"primary","url":"https://www.osti.gov/servlets/purl/7315654","locator":"abstract (Foreman, Gilbert, Oman)"},
+{"claim_type":"performance","claim":"Using 1975 cost projections, specific power costs for a realistic diffuser turbine were lower than conventional for rotors above 50 meters and below about 20 meters, with intermediate sizes uncertain.","source_type":"primary","url":"https://www.osti.gov/servlets/purl/7315654","locator":"abstract"},
+{"claim_type":"history","claim":"In April 1998 it was reported that after retrofits the Vortec 7 prototype's measured site augmentation was around 3 times at high wind speed and around 4 times at low wind speeds.","source_type":"primary","url":"https://wind-works.org/status-of-vortec-7-project/","locator":"full note, 27 April 1998"},
+{"claim_type":"contrary","claim":"A competitor stated that Vortec's prototype was designed for an augmentation of about 9, that published test data showed only 2.4, and that the large heavy diffuser made the economics questionable.","source_type":"primary","url":"https://wind-works.org/vortec-closure-no-surprise/","locator":"full media release (Henderson, Windflow Technology)"},
+{"claim_type":"interruption","claim":"Vortec Energy, which raised NZ$23 million, said the technology was not economically viable and had shareholder approval to wind up.","source_type":"primary","url":"https://www.renewableenergyworld.com/wind-power/turbines-equipment/wind-turbine-company-blown-away-5316/","locator":"full article, 13 August 2001"},
+{"claim_type":"cause","claim":"No commercial design has realised the augmentation factors and no commercially viable ducted turbine has been successful, with Vortec 7 and Ogin as examples.","source_type":"retrospective","url":"https://wes.copernicus.org/articles/3/919/2018/wes-3-919-2018.pdf","locator":"Kanya & Visser, p.920"},
+{"claim_type":"cause","claim":"The foremost issue is the trade-off of more energy against more material, which usually results in a higher unit cost.","source_type":"retrospective","url":"https://wes.copernicus.org/articles/3/919/2018/wes-3-919-2018.pdf","locator":"p.919"},
+{"claim_type":"current_activity","claim":"A full-scale 2.5 m ducted rotor tested at the University of Waterloo doubled power output at a given velocity.","source_type":"primary","url":"https://wes.copernicus.org/articles/3/919/2018/wes-3-919-2018.pdf","locator":"abstract"},
+{"claim_type":"contrary","claim":"The authors agree that enlarging the open rotor from 2.5 m to 4.1 m would give the same increase in energy, likely with less material than the duct needs.","source_type":"primary","url":"https://wes.copernicus.org/articles/3/919/2018/wes-3-919-2018.pdf","locator":"p.926"},
+{"claim_type":"contrary","claim":"Whether a viable levelised-cost solution exists for ducted turbines is still to be answered.","source_type":"primary","url":"https://wes.copernicus.org/articles/3/919/2018/wes-3-919-2018.pdf","locator":"p.927"},
+{"claim_type":"current_activity","claim":"A June 2026 field test of a small flanged-diffuser turbine in the Philippines reported a cut-in wind speed of about 1.62-1.70 m/s against 2.5-3.0 m/s for the conventional turbine.","source_type":"primary","url":"https://ijste.psu.edu.ph/index.php/about/article/download/80/11/246","locator":"abstract and methods; four days of testing, not a cost study"}
+],
+"scores":null
+},
+{
+"id":"070",
+"status":"Dormant",
+"reason":"The documented obstacles (low efficiency and upkeep of village-built sail windpumps, and poor reliability and competition for windpumps generally) have no sourced sign of removal. Performance records specific to a Madras sail mill were not found.",
+"summary":"Sail windmills for irrigation were tried in South India in the 1970s, including a 1973 machine near Madurai, alongside other prototypes including one from AMM Chettiar in Madras. A steel multiblade pump is reported to have outlasted these variants, and windpumps generally were held back by poor reliability, free farm power, cheaper diesel pumps and in places solar PV. The performance and fate of the Madras machine were not established.",
+"open_question":"At a windy dry-season smallholder site in Tamil Nadu with a shallow open well, can a village-built sail windpump deliver water at a lower lifecycle cost per m³ than an unsubsidised small solar PV pump?",
+"revisit_trigger":"A sourced cost comparison where a locally built sail windpump beats unsubsidised solar PV per cubic metre; withdrawal of free farm power or pump subsidies in a windy district; or recovery of field records showing durable service of the AMM Chettiar (Madras) machine.",
+"catalog_link":"weak",
+"searches":[
+{"query":"Madras windmills sail windmills irrigation India Tamil Nadu 1970s Sholinghur history Windmill-irrigation in India","coverage":"WebSearch, first result page: Indian and Madras sail windmill history","limitations":"US-only index; no Tamil-language or archive search"},
+{"query":"Chatterton Madras experiments windmill irrigation 1900s wind power water lifting India colonial report why not adopted","coverage":"Colonial-period Madras experiments","limitations":"The original Chatterton volume could not be opened (404)"},
+{"query":"sail wing windmill water pumping India Madurai 1975 Sherman sail windmill irrigation evaluation abandoned adoption farmers","coverage":"1970s sail-wing trials and adoption","limitations":"No follow-up evaluation of the Madurai or Madras machines found"}
+],
+"evidence":[
+{"claim_type":"history","claim":"A 25-foot diameter sailwing windmill was built in 1973 in a small village near Madurai, Tamil Nadu.","source_type":"primary","url":"https://ntrs.nasa.gov/api/citations/19740008658/downloads/19740008658.pdf","locator":"Sherman, pp.75-78"},
+{"claim_type":"performance","claim":"An 8-meter prototype sail wing windmill lifted 300 pounds to 20 feet in 1 minute in a 10 mph wind, lifting spoil from a well being dug; the pump was still to be fitted.","source_type":"primary","url":"https://ntrs.nasa.gov/api/citations/19740008658/downloads/19740008658.pdf","locator":"Sherman, pp.75-78"},
+{"claim_type":"performance","claim":"A 10 m, six-sail windmill from the National Aeronautical Laboratory, Bangalore, showed preliminary pumping of 6000-11000 litres/hr over a 6.85 m head in winds of 10-16 km/hr.","source_type":"primary","url":"https://link.springer.com/content/pdf/10.1007%2FBF02899758.pdf","locator":"abstract only (Tewari et al., March 1979)"},
+{"claim_type":"history","claim":"The material and parts for that sail windmill cost Rs. 7,000 excluding machining and fabrication.","source_type":"primary","url":"https://link.springer.com/content/pdf/10.1007%2FBF02899758.pdf","locator":"abstract only"},
+{"claim_type":"history","claim":"Late-1970s Indian shallow-water windpump prototypes included Sherman's Madurai machine (adapted from a Cretan design) and one by AMM Chettiar, Madras.","source_type":"retrospective","url":"https://es.ircwash.org/sites/default/files/232.3-7416.pdf","locator":"section 1 (H.C. Srivastava, IERT); first 10 of 16 pages read"},
+{"claim_type":"cause","claim":"The author says the steel 12 PU 500 multiblade, developed at the author's own institute, survived the test of time on performance, cost effectiveness and local producibility.","source_type":"retrospective","url":"https://es.ircwash.org/sites/default/files/232.3-7416.pdf","locator":"section 1"},
+{"claim_type":"cause","claim":"Village-built sail and wooden windpumps were cheaper than commercial mills but had relatively low efficiency and needed more time for operation and maintenance.","source_type":"retrospective","url":"https://wgbis.ces.iisc.ac.in/energy/paper/alternative/waterpumping.html","locator":"full page (IISc)"},
+{"claim_type":"cause","claim":"A survey of about 20% of installed 12 PU 500 multiblade windpumps found most failures were due to factors such as improper siting, bad fabrication, design defects and inadequate maintenance.","source_type":"primary","url":"https://es.ircwash.org/sites/default/files/232.3-7416.pdf","locator":"section 5.1"},
+{"claim_type":"cause","claim":"In 2000 the major barrier to windpumping in India was a bad reputation for reliability, with no maintenance network and free farm electricity as further barriers.","source_type":"primary","url":"https://assets.publishing.service.gov.uk/media/57a08d7fe5274a27b200189b/R7107.pdf","locator":"section 3.4.2, pp.28-29; concerns geared commercial windpumps"},
+{"claim_type":"cause","claim":"Geared windpumps typically cost Rs 75,000, against about Rs 15,000 capital for a diesel pump.","source_type":"primary","url":"https://assets.publishing.service.gov.uk/media/57a08d7fe5274a27b200189b/R7107.pdf","locator":"section 3.4.2"},
+{"claim_type":"history","claim":"The national programme had installed a cumulative 650 windpumps by August 2000.","source_type":"primary","url":"https://assets.publishing.service.gov.uk/media/57a08d7fe5274a27b200189b/R7107.pdf","locator":"section 3.4.2"},
+{"claim_type":"history","claim":"NAL's first wind power programme was abandoned after 1966 amid hopes of cheap hydroelectricity; about 3,000 wind pumps had been installed in India by 1997.","source_type":"retrospective","url":"https://www.downtoearth.org.in/environment/on-windy-shores-20009","locator":"magazine article, full"},
+{"claim_type":"contrary","claim":"A 1991 cost study of two shallow-well windpump designs, using wind data including Madras, reports identifying regions of India where windmill irrigation may be economically preferable; the abstract does not name them.","source_type":"primary","url":"https://ideas.repec.org/a/eee/energy/v16y1991i5p867-874.html","locator":"abstract only (Sinha & Kandpal)"},
+{"claim_type":"history","claim":"Chatterton's 'Lift Irrigation' includes experiments with wind-mills in Madras.","source_type":"primary","url":"https://www.tamildigitallibrary.in/admin/assets/book/TVA_BOK_0042977/TVA_BOK_0042977_Lift_Irrigation.pdf","locator":"search snippet only; link now returns 404"},
+{"claim_type":"changed_constraint","claim":"No source found shows the barrier removed; solar PV pumping, already taking market share from windpumps in Auroville in 2000, has probably strengthened the competition since.","source_type":"inference","url":"https://assets.publishing.service.gov.uk/media/57a08d7fe5274a27b200189b/R7107.pdf","locator":"reviewer inference from section 3.4.2"}
+],
+"scores":{"impact":2,"change":0,"gap":null,"evidence":3,"feasibility":3,"affordability":3,"access":2,"transfer":2,"confidence":"low","justification":"Low: the Madras machine's performance and fate were not found, and 'barrier still holds' rests on a 2000 report about geared commercial windpumps plus inference."}
+}
+]}

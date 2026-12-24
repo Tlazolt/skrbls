@@ -1,0 +1,73 @@
+# Shallow pass rubric v0.3 · 2026-12-23
+
+The shallow pass decides which leads deserve a closer look. It does not validate any discovery. It adds to [screening.md](screening.md) and replaces two of its rules for this round: leads are worked in parallel batches instead of rotating field order, and a search budget replaces the 20-minute box.
+
+## Questions for each lead
+
+1. What was built or demonstrated, where and when, and what performance was measured?
+2. Did it lapse? When, and what does a source say about why?
+3. Has that constraint changed?
+4. Who works on it now? Research, products, restoration programmes, patents if they surface.
+5. What is the narrowest open question that could be tested?
+
+## Budget
+
+Two to four web searches per lead: original work and performance, why it stopped, current work. Give each batch its own allowance before it starts. A session allows 200 web searches per turn, shared by every agent in it, so one turn covers at most 50 leads at four searches each. Round 1 ran 100 leads in one turn and ran out: see the [round report](../reports/round-01.md). A lead with fewer than two searches is provisional, and its decision says so. Open at least one source for the claim that decides the status. A claim that rests on a search snippet is labelled as such.
+
+## Evidence
+
+- One claim per row, saying no more than its source supports.
+- `claim_type`: `performance`, `history`, `interruption`, `cause`, `changed_constraint`, `current_activity`, `contrary`.
+- `source_type`: `primary` (a record from the time, or a study reporting its own measurements), `retrospective` (a later account or review), `inference` (the reviewer's reasoning).
+- `locator` says how much was read: a page or section, `abstract only`, or `search snippet only`.
+- Memory can suggest what to search for. It is never evidence.
+- A search that finds nothing does not show that nothing exists.
+
+## Status
+
+Each lead gets exactly one.
+
+| Status | Use when |
+|---|---|
+| Promising | All three hold: a source documents why it lapsed or stalled, a source indicates that constraint has changed, and a specific testable question is not covered by the modern work found. |
+| Screened | The history holds up and there may be an open question, but a Promising condition is missing. The reason names which. |
+| Rediscovered | It lapsed or stayed marginal, and others are now pursuing the obvious reassessment. |
+| Refuted | The premise fails. The reason starts with `never lapsed:` (continuous mainstream use or research) or `claim contradicted:`. |
+| Dormant | The obstacle is documented and still holds. Record what would trigger a second look. |
+| Inconclusive | Accessible sources did not establish the history or the cause. |
+
+## Scores
+
+Score Promising, Screened and Dormant leads, and from round 2 also Rediscovered leads that name an open question (others are active but a stated gap remains). Use whole numbers from 0 to 4 and leave unknowns blank.
+
+| Criterion (weight) | 4 | 2 | 0 |
+|---|---|---|---|
+| impact (20) | Could materially help very many people | Meaningful for a niche or region | Negligible |
+| change (20) | Documented barrier, documented as removed | Removal plausible or partial | Barrier still holds |
+| gap (15) | A source says the reassessment has not been done | Modern work leaves a specific stated gap | Actively pursued |
+| evidence (15) | Measured original performance is accessible | Later accounts with some figures | Original claim contradicted |
+| feasibility (10) | Desk study with public data | Bench test or small field trial | Needs large infrastructure |
+| affordability (10) | Cheap local materials | Moderate cost | Very expensive |
+| access (5) | Original records are public and digitised | Partly available | None found |
+| transfer (5) | Applies across many sites or fields | Some reuse | One-off |
+
+A search miss alone earns no gap rating. A gap of 3 or 4 needs a source that says the work is missing.
+
+Confidence is `low`, `medium` or `high`, with a one-sentence justification.
+
+## Known limits
+
+One reviewer per lead and no independent review. No systematic patent search, no non-English archives, no paywalled full text.
+
+## Submitting a batch
+
+1. A lead must pass the gates in [inclusion.md](inclusion.md) before it gets a shallow pass. Round 1 leads predate that rubric.
+2. Write one JSON file per batch to `submissions/round-NN/batch-XX.json`, in the shape that the existing files use. Do not edit `data/*.csv` by hand and do not assign evidence IDs.
+3. Run `scripts/import-batch.ps1 -Path <file> -CheckOnly` to validate it, then without `-CheckOnly` to append it to the tables.
+4. Run `scripts/check.ps1`, then `scripts/check-evidence.ps1` for the mechanical figure check.
+5. A second reviewer appends a row to `data/decisions.csv` only where they disagree. The latest row for a lead is its status.
+
+## Changes
+
+- v0.3: per-batch search allowance and the provisional rule, scoring for Rediscovered leads with an open question, the submission steps. Changed after round 1 and applied from round 2.
+- v0.2: first version, used for round 1.

@@ -1,0 +1,232 @@
+{"batch":"10","leads":[
+{
+ "id":"091",
+ "status":"Rediscovered",
+ "reason":"The water-powered compressor lapsed, and Millar's group has already rebuilt it as a closed-loop pumped unit with a demonstrator in Sudbury and a company promoting it.",
+ "summary":"Taylor's hydraulic air compressor at Ragged Chutes, Ontario (1910) supplied compressed air to Cobalt silver mines and was out of commission in the 1980s, after its plant and pipes needed a costly overhaul and mines had turned to their own electric compressors. Closed-loop versions are being developed for deep mines; this pass did not establish whether any has been installed commercially.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"weak",
+ "searches":[
+  {"query":"Ragged Chutes hydraulic air compressor trompe Cobalt Ontario 1910 efficiency horsepower shut down 1981","coverage":"Plant history, capacity and ownership pages.","limitations":"No measured efficiency for Ragged Chutes and no decommissioning record."},
+  {"query":"hydraulic air compressor HAC revival research 2024 2025 Millar trompe mine ventilation cooling compression efficiency demonstrator","coverage":"Sudbury demonstrator and Electrale Innovation.","limitations":"No 2024-2025 peer-reviewed results surfaced."},
+  {"query":"Millar 2014 review of the case for modern-day adoption of hydraulic air compressors Ragged Chutes efficiency measured percent Taylor","coverage":"Bibliographic confirmation of Millar 2014.","limitations":"Paper not read. A search summary mentioned a later downward revision of HAC efficiency estimates that could not be verified at source. A fourth query on post-2019 installations was refused because the shared search budget was exhausted."}
+ ],
+ "evidence":[
+  {"claim_type":"performance","claim":"Ragged Chutes, placed in service in 1910, had a capacity of 40,000 cfm at 120 psi through two downcomers 341 feet deep and supplied about 30 mines through 40 km of pipe.","source_type":"retrospective","url":"https://www.airbestpractices.com/technology/air-compressors/hydraulic-air-compressor-old-idea-made-new","locator":"article by R. Marshall dated 07/01/2019, Ragged Chutes section"},
+  {"claim_type":"performance","claim":"Taylor's first commercial unit, for Dominion Textile at Magog, was a 155 hp assembly putting out 52 psi at 60% efficiency and ran until 1953.","source_type":"retrospective","url":"https://www.airbestpractices.com/technology/air-compressors/hydraulic-air-compressor-old-idea-made-new","locator":"history section"},
+  {"claim_type":"history","claim":"Ontario Hydro bought the Ragged Chute plant in 1945; it had been closed for major repairs only twice in its 70-year history.","source_type":"retrospective","url":"https://pic.hallikainen.org/techref/other/pump/raggedchute.htm","locator":"full page, undated"},
+  {"claim_type":"cause","claim":"Late in its life the plant and air pipes needed a major overhaul whose cost would be prohibitive, and most mines were buying electricity to run their own compressors.","source_type":"retrospective","url":"https://pic.hallikainen.org/techref/other/pump/raggedchute.htm","locator":"full page, undated; written while the plant still ran, so not a stated closure reason"},
+  {"claim_type":"interruption","claim":"The plant was taken out of commission in the 1980s; the video records the last test run in 1988 before decommissioning.","source_type":"retrospective","url":"https://www.youtube.com/watch?v=UtYLVLkWyGc","locator":"video description only"},
+  {"claim_type":"cause","claim":"Because compressed air cannot travel more than a few kilometres efficiently, older natural-flow units needed the water resource and the demand in the same place, which was not always feasible.","source_type":"retrospective","url":"https://magazine.cim.org/en/news/2017/hydraulic-air-compressor-demonstrator-public-debut","locator":"full article"},
+  {"claim_type":"changed_constraint","claim":"The new design circulates water in a closed loop with pumps, so it can be set up without a natural water resource; developers also target cooling of ultra-deep mines.","source_type":"retrospective","url":"https://magazine.cim.org/en/news/2017/hydraulic-air-compressor-demonstrator-public-debut","locator":"full article"},
+  {"claim_type":"current_activity","claim":"The demonstrator completed in summer 2017 produced compressed air at around 71% efficiency (10.9 kW per 100 cfm at 31 psi, 244 scfm), and Electrale Innovation was promoting commercial units.","source_type":"retrospective","url":"https://www.airbestpractices.com/technology/air-compressors/hydraulic-air-compressor-old-idea-made-new","locator":"demonstrator section"}
+ ],
+ "scores":null
+},
+{
+ "id":"092",
+ "status":"Rediscovered",
+ "reason":"The 19th-century hot-air engine did lose its market to electric motors and small internal combustion engines, but Philips reopened it from 1937 and others still build and develop Stirling machines.",
+ "summary":"Robert Stirling patented a regenerative hot-air engine in 1816; larger and later small versions drove machinery, pumps and organ blowers before being displaced. Stirling machines are now used in submarine propulsion and cryocoolers and offered in new heat-and-power prototypes.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"weak",
+ "searches":[
+  {"query":"hot air engine decline history replaced by electric motor internal combustion 19th century Stirling engine lapsed reason","coverage":"Accounts of early heater failures and later displacement.","limitations":"Sources differ on the date of decline."},
+  {"query":"Stirling engine 2025 2026 commercial products kinematic free-piston in production Microgen Swedish Stirling Kockums submarine NASA","coverage":"Current products and a 2026 demonstrator.","limitations":"Little on Microgen, Kockums or NASA; market reports conflict."},
+  {"query":"Philips Stirling engine revival 1937 hot-air engine radio generator history decline revived research","coverage":"Philips programme history.","limitations":"Little on present-day revival."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"James Stirling's larger engine for a Dundee foundry was eventually replaced by a steam engine after repeated failures of hot components; from about the 1860s small hot-air engines pumped water and supplied air to church organs.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Stirling_engine","locator":"history section"},
+  {"claim_type":"cause","claim":"By the start of the 20th century electric motors and small internal combustion engines increasingly replaced hot-air engines; by the late 1930s they survived mainly in specialised small uses.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Stirling_engine","locator":"history section"},
+  {"claim_type":"history","claim":"Philips began researching hot-air motors in 1937 as generators for radio transmitters in places without electricity; transistors later removed that market and the research ended in 1979.","source_type":"retrospective","url":"https://www.inventingeurope.eu/story/motor-research-derailed","locator":"full story page"},
+  {"claim_type":"performance","claim":"Philips' MP1002CA generator set, developed by 1951, produced about 180 to 200 W; about 150 units were made.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Stirling_engine","locator":"revival section"},
+  {"claim_type":"current_activity","claim":"Sweden's Gotland-class submarines were delivered in 1995-1996 with Stirling air-independent propulsion installed, and Stirling cryocoolers became a commercially important application.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Stirling_engine","locator":"revival and submarine sections"},
+  {"claim_type":"current_activity","claim":"Frauscher Motors reports 1,201 W electrical from about 4,256 W thermal (28.2%) measured in January 2025, and a wood-pellet boiler demonstration running since the end of March 2026.","source_type":"retrospective","url":"https://www.pv-magazine.com/2026/11/18/austrian-company-develops-1-2-kw-stirling-based-heat-and-power-system-to-complement-solar-pv-in-winter/","locator":"full article; company figures"}
+ ],
+ "scores":null
+},
+{
+ "id":"093",
+ "status":"Rediscovered",
+ "reason":"The caloric engine lapsed (low power as a ship drive, later beaten by gas engines as a pump), and related reciprocating Joule-cycle (Ericsson-type) engines are already being re-tried for micro combined heat and power.",
+ "summary":"Ericsson's hot-air engine fell far short of its design power in the 1850s ship trial but succeeded as a small engine, popular until about 1900. Modern groups study reciprocating Joule-cycle engines; an open-cycle biomass prototype reported in 2017 produced no net power.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"Ericsson caloric engine 1853 caloric ship efficiency failure why abandoned measured performance","coverage":"Caloric ship accounts.","limitations":"No measured fuel consumption."},
+  {"query":"Ericsson cycle engine modern research 2025 hot air engine regenerative waste heat prototype \"Ericsson engine\"","coverage":"Liege, Pau and UK prototype or modelling work.","limitations":"No 2025 valved prototype found."},
+  {"query":"Rider-Ericsson hot air pumping engine production ended history why replaced gasoline electric pumps company sold until 1920s","coverage":"Company lineage and a collector's account.","limitations":"End of production not established."},
+  {"query":"reciprocating Joule cycle \"Ericsson engine\" experimental prototype 2023 2024 2025 micro-CHP solar biomass hot air engine valves","coverage":"Free-piston Joule engine work and older Ericsson prototypes.","limitations":"Recent work is mostly free-piston, a different layout."}
+ ],
+ "evidence":[
+  {"claim_type":"performance","claim":"Ericsson envisaged 600 HP from the ship engine at 12 psi, but the consensus is that only 8 psi was reached, and Ferguson calculated about 250 HP.","source_type":"retrospective","url":"https://www.gracesguide.co.uk/Caloric_Ship_%27Ericsson%27","locator":"page text citing E. S. Ferguson"},
+  {"claim_type":"cause","claim":"Despite its fuel economy the ship engine took up too much space and machinery to compete with steam, and the owners replaced it with a steam engine.","source_type":"retrospective","url":"https://www.gracesguide.co.uk/Caloric_Ship_%27Ericsson%27","locator":"page text"},
+  {"claim_type":"history","claim":"Ericsson later designed much smaller hot-air engines, which were a commercial success.","source_type":"retrospective","url":"https://www.gracesguide.co.uk/Caloric_Ship_%27Ericsson%27","locator":"page text"},
+  {"claim_type":"performance","claim":"An open-cycle Ericsson engine of about 1 h.p., made about 1869, remained in use for 30 years.","source_type":"retrospective","url":"https://collection.sciencemuseumgroup.org.uk/objects/co61991/ericsson-caloric-engine-c-1869-hot-air-engines","locator":"object record"},
+  {"claim_type":"performance","claim":"A Rider-Ericsson pumping engine of about 1895 with a 6-inch bore gives about one-eighth to one-quarter horsepower at 100 rpm and weighs about 625 pounds.","source_type":"retrospective","url":"https://www.farmcollector.com/gas-engines/engines-a-z/the-stirling-cycle/","locator":"collector's account"},
+  {"claim_type":"cause","claim":"The same collector says these engines were fairly popular from about 1880 to 1900, after which gas engines gained because they had much more horsepower.","source_type":"retrospective","url":"https://www.farmcollector.com/gas-engines/engines-a-z/the-stirling-cycle/","locator":"collector's account"},
+  {"claim_type":"current_activity","claim":"A Liege prototype Ericsson engine converted from an internal combustion engine for biomass heat and power produced no positive net power (heater malfunction, large internal leakage); simulation of an improved design projected 6.5% electrical and 70.5% thermal efficiency.","source_type":"primary","url":"https://orbi.uliege.be/bitstream/2268/212708/1/ECOS_2017_paper_228.pdf","locator":"abstract and conclusions"},
+  {"claim_type":"current_activity","claim":"An EU project (2022-2025) on a free-piston Joule-cycle micro combined heat and power system lists 2025 publications on a closed-cycle helium Joule engine generator and a free-piston engine generator prototype.","source_type":"primary","url":"https://cordis.europa.eu/project/id/101026323/results","locator":"results page, publication list"}
+ ],
+ "scores":null
+},
+{
+ "id":"094",
+ "status":"Rediscovered",
+ "reason":"It stayed at experimental and demonstration scale, and academic work already pursues the obvious low-grade-heat pumping use; no source shows the low efficiency, power density and reliability barrier removed.",
+ "summary":"West's liquid-piston Stirling pump, invented in 1969, was developed partly for irrigation, including a Metal Box India programme aimed at coal-fired pumps. A 2024 review says such engines are still not commercialised, though research continues.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"weak",
+ "searches":[
+  {"query":"Fluidyne liquid piston Stirling engine water pumping history Harwell West 1970s irrigation pump efficiency","coverage":"Origin, irrigation use and West's 1987 report.","limitations":"No Harwell-era efficiency series."},
+  {"query":"liquid piston Stirling engine solar water pump 2024 2025 study fluidyne prototype flow rate head","coverage":"Student and journal prototypes.","limitations":"Few results dated 2024-2025."},
+  {"query":"liquid piston Stirling engine review 2023 2024 2025 fluidyne not commercialised low efficiency low power challenges thermofluidic heat converter","coverage":"2024 review of liquid-piston Stirling engines.","limitations":"Abstract only."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"By 1987 only experimental and demonstration fluidyne machines had been built; the largest had a throughput of more than 15 m3/h and a lift of almost 4 m.","source_type":"primary","url":"https://info.ornl.gov/sites/publications/Files/Pub57231.pdf","locator":"ORNL/TM-10475, August 1987, section 3"},
+  {"claim_type":"performance","claim":"R. Pandey's machine at the Metal Box Company of India, part of a programme aimed at coal-fired irrigation pumps, had a throughput of 4,400 US gal/h through about 12 ft, about a quarter horsepower.","source_type":"primary","url":"https://info.ornl.gov/sites/publications/Files/Pub57231.pdf","locator":"appendix, reprint of a 1984 paper; OCR text"},
+  {"claim_type":"cause","claim":"In the simplest, atmospheric-pressure type the pumping head is limited to no more than perhaps 15 ft (staging can raise it), and an earlier study suggested brake efficiency of the simple evaporative cycle without regeneration may be limited to around 1 or 2%, though better control might allow more.","source_type":"primary","url":"https://info.ornl.gov/sites/publications/Files/Pub57231.pdf","locator":"appendix; OCR text with garbled percent signs"},
+  {"claim_type":"cause","claim":"Liquid-piston Stirling engines are yet to be commercialised owing to low energy efficiency, power density and reliability.","source_type":"retrospective","url":"https://ideas.repec.org/a/bla/wireae/v13y2024i2ne509.html","locator":"abstract only"},
+  {"claim_type":"current_activity","claim":"The same 2024 review concludes they are relevant for pumping with low-grade heat, especially irrigation in remote areas with limited grid access.","source_type":"retrospective","url":"https://ideas.repec.org/a/bla/wireae/v13y2024i2ne509.html","locator":"abstract only"},
+  {"claim_type":"current_activity","claim":"A Universitas Gadjah Mada thesis tested a fluidyne water pump and reached about 17.8 mL/s maximum flow at 0.5 m head.","source_type":"primary","url":"https://etd.repository.ugm.ac.id/home/detail_pencarian_downloadfiles/1813139","locator":"search snippet only"}
+ ],
+ "scores":null
+},
+{
+ "id":"095",
+ "status":"Rediscovered",
+ "reason":"It never reached wide commercial use (early discs warped and efficiency was low), and it is now actively studied as a small expander for organic Rankine cycles and energy recovery.",
+ "summary":"Tesla patented a bladeless disc turbine in 1913 and claimed very high efficiency that reported tests do not support. A 2025 bench test reached about 62% isentropic efficiency at a few tens of watts; losses still keep it below conventional turbines.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"Tesla bladeless turbine history 1913 tests efficiency why it failed Allis-Chalmers Rice 1965 measured","coverage":"Encyclopedia and student accounts of early work.","limitations":"Primary 1910s test records and Rice 1965 not read."},
+  {"query":"Tesla turbine 2025 2026 research review boundary layer turbine efficiency experimental ORC micro expander","coverage":"2026 review and 2025 ORC experiment.","limitations":"Li et al. read at abstract level only."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"Tesla claimed a steam version would achieve around 95% efficiency, but in testing the turbine's expansion efficiencies were far below those of contemporary steam turbines and reciprocating engines.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Tesla_turbine","locator":"efficiency section"},
+  {"claim_type":"cause","claim":"Tesla did not get a large production contract, and as of 2016 the turbine had not seen widespread commercial use; the main problem given is that the metallurgy of the day could not stop the discs moving and warping in operation.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Tesla_turbine","locator":"applications section"},
+  {"claim_type":"changed_constraint","claim":"Disc warping has been reduced by newer materials such as carbon fiber.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Tesla_turbine","locator":"applications section"},
+  {"claim_type":"performance","claim":"Tabulated efficiencies of earlier rigs include Leaman about 8% and Hoya and Guha about 25%; the review's tables disagree on others (Armstrong about 24% and Beans about 4% in Table 1 but 4.26% and 24% in Table 4; Rice about 36-41% against 23.2%).","source_type":"retrospective","url":"https://www.mdpi.com/2673-4117/7/1/30","locator":"Tables 1 and 4"},
+  {"claim_type":"current_activity","claim":"In an R245fa mini organic Rankine cycle bench the turbine reached about 62.28% peak isentropic efficiency and about 29.5 W maximum power; the authors call the efficiency the highest reported experimentally.","source_type":"primary","url":"https://ideas.repec.org/a/eee/energy/v324y2025ics0360544225017098.html","locator":"abstract only"},
+  {"claim_type":"current_activity","claim":"IMP PAN reports CFD results for Tesla turbines in an organic Rankine cycle for a small biomass cogeneration plant of 20 kW heat capacity: 30% isentropic efficiency and 1200 W with 100 mm discs.","source_type":"primary","url":"https://imp.gda.pl/en/organisational-units/centre-of-heat-and-power-engineering/turbine-department/research/tesla-type-bladeless-turbines","locator":"full research page; simulation, not measurement"},
+  {"claim_type":"contrary","claim":"Viscous, disc-edge bypass and nozzle losses still limit performance and the turbine has not reached the efficiency of traditional turbines; micro-turbines for low-enthalpy cycles and energy recovery look most promising.","source_type":"retrospective","url":"https://www.mdpi.com/2673-4117/7/1/30","locator":"section 8, conclusions"}
+ ],
+ "scores":null
+},
+{
+ "id":"096",
+ "status":"Refuted",
+ "reason":"never lapsed: Schleswig-Holstein's coastal agency keeps 480 km of brushwood groynes in repair and buys about 260,000 brushwood bundles a year to build them (2019 figures).",
+ "summary":"Brushwood groynes form sedimentation fields that trap mud and support salt marsh in front of Wadden Sea dikes. They are still built, maintained and studied; maintenance has stopped at some individual sites.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"brushwood groynes salt marsh land reclamation Wadden Sea history Schleswig-Holstein sedimentation fields maintenance","coverage":"History and current research.","limitations":"No maintenance quantities."},
+  {"query":"brushwood dams mangrove restoration sediment trapping 2025 effectiveness failure Demak permeable structures Wadden Sea technique","coverage":"Transfer of the technique to tropical mud coasts.","limitations":"Nothing on the Wadden Sea itself."},
+  {"query":"Schleswig-Holstein Küstenschutz Lahnungen Vorland Unterhaltung 2024 salt marsh foreland maintenance brushwood groynes LKN today kilometres","coverage":"Agency asset figures.","limitations":"Figures used here come from a 2019 brochure; the agency web page timed out."}
+ ],
+ "evidence":[
+  {"claim_type":"current_activity","claim":"The state coastal agency LKN.SH keeps 480 km of brushwood groynes (Lahnungen) in repair and each year procures 180,000 posts and 260,000 brushwood bundles for building them.","source_type":"primary","url":"https://www.nationalpark-wattenmeer.de/wp-content/uploads/2022/03/LKN.SH-Broschuere-2019.pdf","locator":"PDF page 23; 2019 brochure"},
+  {"claim_type":"current_activity","claim":"Brushwood groynes are used in Wadden Sea dike forelands to reduce wave and current energy and enhance deposition; despite centuries of use their biogeomorphological effects are not fully understood.","source_type":"primary","url":"https://www.nck-web.org/boa-2026/sediment-dynamics-in-brushwood-groyne-salt-marshes-a-wadden-sea-island-study","locator":"conference abstract, 2026, introduction"},
+  {"claim_type":"history","claim":"Since the 1930s mainland Wadden Sea salt marshes have been shaped by a layout of sedimentation fields surrounded by brushwood groynes.","source_type":"retrospective","url":"https://edepot.wur.nl/169852","locator":"search snippet only"},
+  {"claim_type":"contrary","claim":"At one Terschelling marsh, maintenance of the reclamation works, including wooden groynes, stopped in the 1950s and the marsh area has since steadily diminished.","source_type":"primary","url":"https://edepot.wur.nl/308452","locator":"van Loon-Steensma et al. 2014, PDF page 3 and results"}
+ ],
+ "scores":null
+},
+{
+ "id":"097",
+ "status":"Refuted",
+ "reason":"never lapsed: sand-trapping fences are in frequent current use for building dunes and are still being researched.",
+ "summary":"Porous fences that trap blown sand to build dunes are a long-standing and current coastal practice. Height and porosity have been set largely by experience, which recent experiments are addressing.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"sand fencing dune building research 2024 2025 field experiment porosity design accumulation rate history","coverage":"Recent field and wind-tunnel studies.","limitations":"No history of the practice."},
+  {"query":"sand fences dune restoration widely used coastal management guidance history beach grass fencing 19th century Cape Cod Outer Banks 1930s","coverage":"US history and current guidance.","limitations":"19th-century fencing not confirmed; two pages refused automated access."}
+ ],
+ "evidence":[
+  {"claim_type":"current_activity","claim":"Sand-trapping fences are a frequently used nature-based solution for starting and helping coastal dune toe growth; their design has so far rested on empirical knowledge.","source_type":"primary","url":"https://www.frontiersin.org/articles/10.3389/fbuil.2022.878197","locator":"abstract; Eichmanns and Schüttrumpf 2022"},
+  {"claim_type":"history","claim":"In 1714 Cape Cod colonists began planting beach grass and placing pine branches to stabilise dunes whose blowing sand threatened Provincetown.","source_type":"retrospective","url":"https://seagrant.whoi.edu/wp-content/uploads/2015/02/Bulletin-DunesRestoration.pdf","locator":"December 2008 bulletin, history section"},
+  {"claim_type":"history","claim":"In the 1930s relief and Civilian Conservation Corps workers built hundreds of miles of sand fences to restore dunes on the North Carolina coast.","source_type":"retrospective","url":"https://www.ncpedia.org/sand-dunes","locator":"search snippet only"},
+  {"claim_type":"current_activity","claim":"A Sea Grant bulletin gives installation guidance for sand fencing with beachgrass and notes that fences trap more sand than grass alone at first.","source_type":"retrospective","url":"https://seagrant.whoi.edu/wp-content/uploads/2015/02/Bulletin-DunesRestoration.pdf","locator":"fencing comparison and installation sections"}
+ ],
+ "scores":null
+},
+{
+ "id":"098",
+ "status":"Rediscovered",
+ "reason":"The Bombardon was a wartime design destroyed by a gale far beyond its design sea; its underlying ideas (entrained water mass for a long natural period, compliant walls) are now pursued in floating-breakwater research.",
+ "summary":"Moored cruciform steel units sheltered the 1944 Mulberry harbours and halved wave height in moderate seas before a June gale broke them. Floating breakwaters remain an active field; this pass found no modern re-test of the earlier flexible-sided, concrete-keeled prototype.",
+ "open_question":"Does a flexible-sided, heavy-keeled long-period breakwater like Lochner's first prototype, built with modern coated fabric, attenuate waves as well in a flume as a rigid design of similar material cost?",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"Bombardon floating breakwater Mulberry harbour 1944 storm failure design wave height Lochner performance","coverage":"Storm accounts and a 2009 review.","limitations":"Design sea found only in the Lochner paper itself."},
+  {"query":"Bombardon cruciform floating breakwater modern study 2023 2024 2025 wave transmission flume test","coverage":"Other floating-breakwater flume studies.","limitations":"No modern Bombardon-type test found."},
+  {"query":"flexible membrane floating breakwater air-filled water-filled long natural period modern research 2024 2025 pneumatic breakwater experiments","coverage":"Membrane and flexible-curtain studies.","limitations":"No search aimed at the flexible-sided hull alone; a further Bombardon reassessment query was refused because the shared search budget was exhausted. No patent search."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"Final designs assumed waves 10 feet high and 150 feet long, and the staff requirement was to withstand winds up to force 6.","source_type":"primary","url":"https://www.mulberryharbours.com/wp-content/uploads/2014/05/The-Bombardon-Floating-Breakwater-by-R-Lochner-O-Faber-and-W-G-Penney.pdf","locator":"Lochner, Faber and Penney, pp. 265-266"},
+  {"claim_type":"performance","claim":"In April 1944 trials during a force 7-8 gale, a sea up to 170 feet long and 8 feet high was reduced to about 2 feet in the lee.","source_type":"primary","url":"https://www.mulberryharbours.com/wp-content/uploads/2014/05/The-Bombardon-Floating-Breakwater-by-R-Lochner-O-Faber-and-W-G-Penney.pdf","locator":"p. 268"},
+  {"claim_type":"performance","claim":"Measurements on 16 June 1944 (wind force 5-6, moorings in 11-13 fathoms) showed a 50% reduction in wave height; a 200-foot full-scale unit held about 250 tons of steel.","source_type":"primary","url":"https://www.mulberryharbours.com/wp-content/uploads/2014/05/The-Bombardon-Floating-Breakwater-by-R-Lochner-O-Faber-and-W-G-Penney.pdf","locator":"pp. 266 and 271"},
+  {"claim_type":"cause","claim":"The 19-23 June gale drove seas over 15 feet high and 300 feet long, with stresses more than eight times the design case; the breakwaters worked for over 30 hours before a unit failed.","source_type":"primary","url":"https://www.mulberryharbours.com/wp-content/uploads/2014/05/The-Bombardon-Floating-Breakwater-by-R-Lochner-O-Faber-and-W-G-Penney.pdf","locator":"pp. 269-270"},
+  {"claim_type":"cause","claim":"The flexible-sided prototypes, rubberised canvas envelopes on a 700-ton concrete keel, were not adopted for Operation Overlord because of the vulnerability of the fabric sides.","source_type":"primary","url":"https://www.mulberryharbours.com/wp-content/uploads/2014/05/The-Bombardon-Floating-Breakwater-by-R-Lochner-O-Faber-and-W-G-Penney.pdf","locator":"p. 264"},
+  {"claim_type":"contrary","claim":"A later review concludes some Bombardon units were positioned where unusually high waves could be expected, which may have contributed to their failure.","source_type":"retrospective","url":"https://ora.ox.ac.uk/objects/uuid:e8fa6804-5d9b-4b0d-8114-0e1dcf021de0","locator":"abstract only; 2009"},
+  {"claim_type":"current_activity","claim":"Flume tests of flexible curtains under a box breakwater found longer curtains add water mass and improve long-wave attenuation; attenuating long-period waves remains a challenge for floating breakwaters.","source_type":"primary","url":"https://strathprints.strath.ac.uk/92443/7/He-etal-AOR-2024-An-experimental-study-of-a-rectangular-floating-breakwater.pdf","locator":"He et al. 2024, introduction and results"},
+  {"claim_type":"current_activity","claim":"An experimental and numerical study of a floating fluid-filled membrane breakwater was published in 2024.","source_type":"primary","url":"https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/abs/hydrodynamic-performance-of-a-floating-fluidfilled-membrane-breakwater-experimental-and-numerical-study/30C12A901F9C211D35982D77EA5CE5E6","locator":"search snippet only"}
+ ],
+ "scores":null
+},
+{
+ "id":"099",
+ "status":"Refuted",
+ "reason":"never lapsed: pile breakwaters have been studied since the 1960s and pile-rock versions are in current wide use on the Mekong Delta coast.",
+ "summary":"Rows of closely spaced or rock-filled piles reduce waves while letting water and sediment through. They are being built and tested now, with design details still being refined.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"weak",
+ "searches":[
+  {"query":"permeable pile breakwater history wave transmission field performance timber pile groyne Vietnam Mekong 2025","coverage":"Mekong Delta pile-rock studies.","limitations":"Nothing on timber pile groynes."},
+  {"query":"pile breakwater permeable history widely used wave transmission review closely spaced piles breakwater applications existing structures","coverage":"1960s-1980s conference papers.","limitations":"The catalog TRID record could not be opened (timeouts and one failed Firecrawl call), so its rating rests on the title. A further Mekong query was refused because the shared search budget was exhausted."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"Hayashi, Hattori and Shirai developed theory and experiments for a closely spaced pile breakwater, a row of steel or concrete piles, as protection against beach erosion.","source_type":"primary","url":"https://icce-ojs-tamu.tdl.org/icce/article/download/2542/2207/11022","locator":"abstract and introduction"},
+  {"claim_type":"history","claim":"Wave transmission through breakwaters drew considerable research interest in the late 1960s and early 1970s, but as of 1986 no field data on transmission through pile breakwaters were available.","source_type":"retrospective","url":"https://icce-ojs-tamu.tdl.org/icce/article/download/4170/3851/17566","locator":"Truitt and Herbich, introduction"},
+  {"claim_type":"current_activity","claim":"Pile-rock breakwaters are among the most widely adopted erosion-control structures in the Mekong Delta and have been built along a 70 km stretch of coast.","source_type":"primary","url":"https://www.mdpi.com/2077-1312/10/11/1762","locator":"abstract and introduction; 2022"},
+  {"claim_type":"contrary","claim":"Scientific evidence on specific structural design aspects of these breakwaters is still insufficient, which can leave deployed structures compromised.","source_type":"primary","url":"https://www.mdpi.com/2077-1312/10/11/1762","locator":"abstract"}
+ ],
+ "scores":null
+},
+{
+ "id":"100",
+ "status":"Dormant",
+ "reason":"Reviews document why it stalled (unconvincing and inconsistent field results, maintenance failures, no shared design guidance), and nothing found shows that this has changed.",
+ "summary":"Buried drains, often pumped, lower the beach water table so that swash leaves more sand; field systems date from the early 1980s. Some sites gained sand and others showed nothing, and interest faded; whether any kind of beach responds reliably is open.",
+ "open_question":"Across published field installations that have control reaches, is net sand-volume gain associated with grain size, tidal range or wave energy?",
+ "revisit_trigger":"An independently monitored multi-year field trial with control reaches showing net sand gain through storms, or a validated design rule that predicts which beaches respond.",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"beach dewatering system coastal erosion history Hirtshals 1981 Vesterby field performance failures review 2025 \"beach drainage\"","coverage":"2022 review and the 1997 history.","limitations":"No 2025 review found."},
+  {"query":"beach drainage system installations failed abandoned decommissioned pumps storm damage Denmark USA Florida Nantucket Sailfish Point dewatering results","coverage":"Mostly unrelated storm-drain news.","limitations":"A third query on passive drainage trials after 2022 was refused because the shared search budget was exhausted. Danish and French reports not searched."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"Within the 15 years before 1997 several test sites had been installed and seven commercial dewatering systems had operated.","source_type":"retrospective","url":"https://agris.fao.org/search/ar/records/69427573f2f3b97244067bbb","locator":"Turner and Leatherman 1997, abstract only"},
+  {"claim_type":"performance","claim":"At Thorsminde, Denmark (1985-1991), the drained beach gained 30 m3 per metre over 7 years while neighbouring beaches lost 25 m3 per metre.","source_type":"retrospective","url":"https://www.mdpi.com/2077-1312/10/2/145","locator":"section 4, field campaigns"},
+  {"claim_type":"cause","claim":"Effectiveness of dewatering in maintaining beach stability and controlling retreat had yet to be convincingly demonstrated at prototype scale.","source_type":"retrospective","url":"https://agris.fao.org/search/ar/records/69427573f2f3b97244067bbb","locator":"abstract only"},
+  {"claim_type":"interruption","claim":"The Nantucket system had maintenance problems, with sand building up in pipes and little success even after larger pumps, and the local government removed it.","source_type":"retrospective","url":"https://www.mdpi.com/2077-1312/10/2/145","locator":"section 4"},
+  {"claim_type":"cause","claim":"Ineffective and controversial results discouraged tests and application, and clear shared design guidelines are still lacking.","source_type":"retrospective","url":"https://www.mdpi.com/2077-1312/10/2/145","locator":"concluding remarks; 2022"},
+  {"claim_type":"contrary","claim":"A 4-year Dutch experiment with passive vertical drains found no measurable effect, while a 5-year survey of a pumped system in France suggested faster upper-beach recovery after storms.","source_type":"retrospective","url":"https://www.mdpi.com/2077-1312/10/2/145","locator":"section 4"},
+  {"claim_type":"contrary","claim":"Some other reports were favourable: Spanish experience confirmed less shoreline retreat and quicker storm recovery, and a 2005-2008 Danish trial of passive pressure-equalising modules at Skodbjerge showed accumulation over 50% above reference areas, though the review says that report lacks deep analysis.","source_type":"retrospective","url":"https://www.mdpi.com/2077-1312/10/2/145","locator":"section 4"},
+  {"claim_type":"current_activity","claim":"As of 2022 the reviewers judged the site-dependent positive results a reason to keep studying what produced good or misleading outcomes.","source_type":"retrospective","url":"https://www.mdpi.com/2077-1312/10/2/145","locator":"concluding remarks"}
+ ],
+ "scores":{"impact":2,"change":0,"gap":3,"evidence":2,"feasibility":3,"affordability":2,"access":2,"transfer":2,"confidence":"medium","justification":"Two reviews agree on the mixed record, but the original Danish reports and the full 1997 review were not read and trials after 2022 were not adequately searched."}
+}
+]}

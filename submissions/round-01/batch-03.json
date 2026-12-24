@@ -1,0 +1,245 @@
+{"batch":"03","leads":[
+{
+"id":"021",
+"status":"Rediscovered",
+"reason":"The flywheel-only buses were withdrawn in 1959-60, with high energy use, unreliability and weight among the reported causes. Charging buses at stops was taken up again later (Geneva, 2017), and flywheel energy storage has since entered continuous operation in a bus charger in Germany.",
+"summary":"Oerlikon's Gyrobus ran on a spinning flywheel recharged at stops and served Yverdon, Léopoldville and Ghent in the 1950s. All three services had ended by late 1960. Stop-charged buses are back; no narrow untested question came out of this pass.",
+"open_question":"",
+"revisit_trigger":"",
+"catalog_link":"ok",
+"searches":[
+{"query":"Oerlikon Gyrobus Yverdon Léopoldville Ghent flywheel bus withdrawn reasons range weight maintenance history","coverage":"Service history, end dates and reported reasons for withdrawal in all three places.","limitations":"Standard web search, US results only; mostly popular and tertiary pages; figures differ between accounts; no operator records or non-English archives."},
+{"query":"gyrobus concept revived flash charging electric bus TOSA Geneva flywheel bus modern 2025","coverage":"Mostly flywheel hybrid programmes and flywheel-buffered charging.","limitations":"No result on the Geneva flash-charging bus itself. A follow-up query ('TOSA Geneva flash charging electric bus at stops opportunity charging in service line 23 ABB HESS') was refused: shared search budget used up."}
+],
+"evidence":[
+{"claim_type":"performance","claim":"The Gyrobus flywheel ran at 3000 rpm in a hydrogen-filled chamber; fully charged, the bus could travel at \"30 to 40 mph (50 to 60 km/h) over a distance of about 4 miles (6 km)\".","source_type":"retrospective","url":"https://assets.ctfassets.net/pc40tpn1u6ef/file-24126/ae39d89105f393a4a797805396f0fcbd/21193-Flywheels_Book.pdf","locator":"PDF p.27 (printed p.22)"},
+{"claim_type":"performance","claim":"A full recharge could reputedly take up to 3 minutes, and the charging voltage was increased from 380 to 500V to speed it up.","source_type":"retrospective","url":"https://assets.ctfassets.net/pc40tpn1u6ef/file-24126/ae39d89105f393a4a797805396f0fcbd/21193-Flywheels_Book.pdf","locator":"PDF p.27 (printed p.22)"},
+{"claim_type":"interruption","claim":"Service ran at Yverdon from October 1953 to late October 1960, at Léopoldville until summer 1959, and at Ghent from late summer 1956 to late autumn 1959.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Gyrobus","locator":"section 'Early commercial service'"},
+{"claim_type":"cause","claim":"Léopoldville: the operator deemed 3.4 kWh/km per gyrobus unaffordable.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Gyrobus","locator":"section 'Early commercial service'"},
+{"claim_type":"cause","claim":"Ghent: the operator considered the buses unreliable and their weight damaged road surfaces; they consumed 2.9 kWh/km against 2.0 to 2.4 kWh/km for trams.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Gyrobus","locator":"section 'Early commercial service'"},
+{"claim_type":"cause","claim":"Kinshasa (Léopoldville): the flywheel rusted in the humidity, power was too low for the hills, loading at stops was long, purchase cost was double that of a fuel bus and energy use was three times that of a normal bus.","source_type":"retrospective","url":"https://www.technologystories.org/wp-content/uploads/2020/09/Heinze.pdf","locator":"PDF p.5"},
+{"claim_type":"changed_constraint","claim":"Author's opinion: with present-day bearing design and flywheel construction the vehicles \"would have stood a great chance of commercial success\".","source_type":"retrospective","url":"https://assets.ctfassets.net/pc40tpn1u6ef/file-24126/ae39d89105f393a4a797805396f0fcbd/21193-Flywheels_Book.pdf","locator":"PDF p.27; opinion, not tested"},
+{"claim_type":"current_activity","claim":"In 2017 \"the principle behind the Gyrobus was revived in Geneva and new electric buses charging during stops were presented\".","source_type":"retrospective","url":"https://www.technologystories.org/wp-content/uploads/2020/09/Heinze.pdf","locator":"PDF p.2"},
+{"claim_type":"current_activity","claim":"Germany's first bus charger with flywheel energy storage moved from pilot to continuous operation.","source_type":"primary","url":"https://www.iaa-transportation.com/en/newsroom/weekly-49-2024","locator":"news post of 4 December 2024, lead paragraph"},
+{"claim_type":"current_activity","claim":"Alexander Dennis committed in 2014 to buy 250 GKN Gyrodrive electric flywheel systems for buses; delivery was not checked.","source_type":"primary","url":"https://www.autocarpro.in/news-international/gkn-partners-alexander-dennis-accelerate-introduction-low-carbon-bus-fleets-uk-6901?amp=1","locator":"announcement article dated 24 Nov 2014"}
+],
+"scores":null
+},
+{
+"id":"022",
+"status":"Rediscovered",
+"reason":"The Paris compressed-air utility ran until 1994, having lost ground to electricity, falling local industry and on-site compression. Compressed air is now being built as grid storage (CAES), although nothing seen improves the case for piping it to users as a utility.",
+"summary":"Victor Popp's Paris network began in 1879 to drive public clocks, then supplied compressed air to industry over more than 900 km of mains. The city ended the concession in 1994. Compressed air has returned as large-scale electricity storage; no narrow question about piped air came out of this pass.",
+"open_question":"",
+"revisit_trigger":"",
+"catalog_link":"ok",
+"searches":[
+{"query":"Paris compressed air distribution network Popp history closed 1994 why electricity replaced","coverage":"Timeline from 1879 to closure in 1994, scale and pressure.","limitations":"Standard web search, US results only; thin on why it closed; popular and tertiary accounts; no French-language archive search."},
+{"query":"compressed air energy storage 2025 commercial plant commissioned China 300 MW round-trip efficiency","coverage":"Recent grid-scale CAES commissioning.","limitations":"Developer and trade-press figures; efficiency not independently confirmed."}
+],
+"evidence":[
+{"claim_type":"history","claim":"The industrial network dates from 1879; Victor Popp's system was first intended solely to power public pneumatic clocks and served industrial users from the late 1880s.","source_type":"retrospective","url":"https://www.shell.nl/over-ons/nieuws/shell-venster-in-english/compressed-air-between-steam-and-electricity.html","locator":"article body"},
+{"claim_type":"history","claim":"The network extended for 900 kilometres with more than 9,000 customers (1969) and was not finally shut down until 1994.","source_type":"retrospective","url":"https://www.shell.nl/over-ons/nieuws/shell-venster-in-english/compressed-air-between-steam-and-electricity.html","locator":"article body"},
+{"claim_type":"performance","claim":"Nearly 10,000 clients by 1960, supplied at 5-6 bar over more than 900 km of mains.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Paris_compressed_air_network","locator":"section 'Expansion and Peak'"},
+{"claim_type":"cause","claim":"Demand fell as local industry declined; in the 1970s the operator shifted toward producing compressed air on clients' sites, and the city terminated the concession in 1994.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Paris_compressed_air_network","locator":"section 'Decline and Transformation'"},
+{"claim_type":"cause","claim":"\"During the 20th century, compressed air was largely displaced by electricity.\"","source_type":"retrospective","url":"https://www.shell.nl/over-ons/nieuws/shell-venster-in-english/compressed-air-between-steam-and-electricity.html","locator":"section 'Overtaken by electricity'"},
+{"claim_type":"history","claim":"Because electric power was then distributed at low voltages, compressed air and pressurised water transmitted power more efficiently over longer distances.","source_type":"retrospective","url":"https://www.resilience.org/stories/2018-05-16/history-and-future-of-the-compressed-air-economy/","locator":"passage introducing the Paris system"},
+{"claim_type":"contrary","claim":"That transmission advantage does not carry over to today's high-voltage grids, which weakens the case for reviving piped air as a utility.","source_type":"inference","url":"https://www.resilience.org/stories/2018-05-16/history-and-future-of-the-compressed-air-economy/","locator":"reviewer inference from the low-voltage comparison"},
+{"claim_type":"changed_constraint","claim":"As of 2018, advanced adiabatic CAES was expected to reach roughly 70% efficiency, against 40-50% quoted for conventional CAES, but was still unproven.","source_type":"retrospective","url":"https://www.resilience.org/stories/2018-05-16/history-and-future-of-the-compressed-air-economy/","locator":"CAES sections"},
+{"claim_type":"current_activity","claim":"A 300 MW/1,800 MWh artificial-cavern CAES plant at Yumen, China, made its first grid connection on November 16, 2026; the developer reports 72% round-trip efficiency, not yet independently confirmed.","source_type":"primary","url":"https://www.pv-magazine.com/2026/11/20/china-grid-connects-worlds-first-artificial-cavern-caes-plant/","locator":"article of 20 Nov 2026"},
+{"claim_type":"current_activity","claim":"At least six CAES projects rated at 100 MW or above have been reported as grid-connected in China.","source_type":"primary","url":"https://www.pv-magazine.com/2026/11/20/china-grid-connects-worlds-first-artificial-cavern-caes-plant/","locator":"article of 20 Nov 2026"}
+],
+"scores":null
+},
+{
+"id":"023",
+"status":"Refuted",
+"reason":"never lapsed: steam accumulators remain a conventional industrial boiler buffer, with current vendor design guidance and competing products positioned against them, and are cited in use at the PS10 solar plant.",
+"summary":"Ruths' accumulator is a pressurised hot-water vessel that stores surplus steam and releases it at peaks; Berlin power stations installed them in the 1920s. It is still in use, and a competing vendor calls it proven but costly and space-intensive. There is no lapse to reverse.",
+"open_question":"",
+"revisit_trigger":"",
+"catalog_link":"weak",
+"searches":[
+{"query":"Ruths steam accumulator history invention 1920s Charlottenburg power station storage capacity decline","coverage":"Patent, Berlin installations and Charlottenburg plant size.","limitations":"Standard web search, US results only; nothing found on any decline; Charlottenburg figures rest on a search snippet."},
+{"query":"steam accumulator in operation today solar thermal plant PS10 industrial boiler buffer 2025 review Ruths storage","coverage":"Vendor pages and general accounts of current use.","limitations":"No recent review found; vendor pages are interested sources. A follow-up query ('steam accumulator storage commercial concentrating solar power plants PS10 PS20 Khi Solar One review steam vs molten salt Ruths') was refused: shared search budget used up."}
+],
+"evidence":[
+{"claim_type":"history","claim":"Ruths' patent (filed 1919, issued 15 July 1924) describes an accumulator that receives surplus steam and delivers it when needed, to make generation independent of consumption.","source_type":"primary","url":"https://patents.google.com/patent/US1501623A/en","locator":"description, opening"},
+{"claim_type":"performance","claim":"The Charlottenburg installation had 16 cylinders, 65 ft high and 14 ft in diameter, storing 600 tons of steam at 190 psi.","source_type":"primary","url":"https://www.sciencenews.org/article/october-25-1930-issue","locator":"search snippet only (page returned HTTP 403)"},
+{"claim_type":"history","claim":"In the mid-1920s the Berlin Unterspree power station installed two Ruths accumulators to cover peaks; the usual arrangement, as at Charlottenburg, stored off-peak surplus steam as hot water for peak turbine supply.","source_type":"retrospective","url":"https://www.vde.com/de/geschichte/karte/berlin/kraftwerk-unterspree","locator":"section on the Ruths accumulators (German)"},
+{"claim_type":"current_activity","claim":"A current steam-equipment vendor module says accumulators are sometimes thought of as relics of the steam age, argues they are \"even more necessary now, than in the past\", and gives sizing guidance.","source_type":"primary","url":"https://spiraxsarco.com/learn-about-steam/the-boiler-house/steam-accumulators","locator":"introduction and sizing examples"},
+{"claim_type":"current_activity","claim":"A competing storage vendor calls Ruths accumulators conventional and \"proven but costly and space-intensive, especially under high pressure\".","source_type":"primary","url":"https://energy-nest.com/comparison-steam-accumulator-thermal-battery/","locator":"opening paragraph"},
+{"claim_type":"current_activity","claim":"The PS10 solar power plant near Seville is given as an example of steam accumulators in solar thermal energy.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Steam_accumulator","locator":"solar thermal paragraph"}
+],
+"scores":null
+},
+{
+"id":"024",
+"status":"Rediscovered",
+"reason":"Home solar-air rock beds declined, the stated reason being a large investment for a relatively small gain. Packed-rock storage is now pursued commercially and in pilots, at high temperature for industry and the grid.",
+"summary":"Beds of loose rock stored solar-heated air for farm and home use in the 1970s and 1980s, and an Australian evaluation of 31 systems found only seven residential ones in proper working condition. Rock storage has returned at far higher temperatures. Whether home solar-air beds would now pay off was not shown either way; a 2018 thesis calls the research on them insufficient.",
+"open_question":"",
+"revisit_trigger":"",
+"catalog_link":"weak",
+"searches":[
+{"query":"rock bed thermal storage solar air heating history 1970s houses problems abandoned review packed bed gravel","coverage":"History of solar-air rock beds, a 2018 thesis reviewing them, known drawbacks.","limitations":"Standard web search, US results only; catalog page (ScienceDirect) returned 403; evidence on the decline rests mainly on one thesis and the survey it cites."},
+{"query":"packed rock bed thermal energy storage commercial plant 2025 Brenmiller Siemens Gamesa ETES Ait-Baha Airlight gravel storage","coverage":"Current high-temperature rock storage products and pilots.","limitations":"Company and trade sources; nothing found on the Ait-Baha plant."}
+],
+"evidence":[
+{"claim_type":"history","claim":"Rock beds were constructed for agricultural and solar home applications in the 1970s and 1980s.","source_type":"retrospective","url":"https://repository.nwu.ac.za/bitstreams/57dcf9dc-5e1c-4ef8-8d33-dc41aa77bed3/download","locator":"PDF p.18 (printed p.2)"},
+{"claim_type":"interruption","claim":"\"Research into rock-beds for residential use has declined over the past three decades\", judged by the number of publications.","source_type":"retrospective","url":"https://repository.nwu.ac.za/bitstreams/57dcf9dc-5e1c-4ef8-8d33-dc41aa77bed3/download","locator":"PDF p.18 (printed p.2), citing Fuller 2003"},
+{"claim_type":"performance","claim":"In an Australian evaluation covering 1980-2000, \"31 systems were inspected and only seven in the residential application were found to be in proper working condition.\"","source_type":"retrospective","url":"https://repository.nwu.ac.za/bitstreams/57dcf9dc-5e1c-4ef8-8d33-dc41aa77bed3/download","locator":"PDF p.40 (printed p.24), citing Fuller 2003"},
+{"claim_type":"cause","claim":"Enthusiasm for residential rock-bed storage \"has diminished, because of the large investment required, for a relatively small gain.\"","source_type":"retrospective","url":"https://repository.nwu.ac.za/bitstreams/57dcf9dc-5e1c-4ef8-8d33-dc41aa77bed3/download","locator":"PDF p.41 (printed p.25)"},
+{"claim_type":"performance","claim":"Rocks are cheap and transfer heat well to air, but need a large volume per unit of heat and have difficulties with condensation and microbial activity.","source_type":"primary","url":"https://extension.purdue.edu/extmedia/AE/AE-89.html","locator":"section 'Rocks'; undated bulletin"},
+{"claim_type":"current_activity","claim":"As of 2018 there was \"insufficient up-to-date research\" on horizontal unidirectional rock beds for domestic space heating.","source_type":"retrospective","url":"https://repository.nwu.ac.za/bitstreams/57dcf9dc-5e1c-4ef8-8d33-dc41aa77bed3/download","locator":"PDF p.19 (printed p.3)"},
+{"claim_type":"current_activity","claim":"A Hamburg pilot opened in 2019 heats about 1,000 tonnes of volcanic rock to 750°C and can store 130 MWh of thermal energy for up to a week.","source_type":"primary","url":"https://www.siemensgamesa.com/global/en/home/press-releases/190612-siemens-gamesa-inauguration-energy-system-thermal.html","locator":"press release"},
+{"claim_type":"current_activity","claim":"Brenmiller, using crushed rock at up to 750 °C, has commissioned four projects since 2022, the largest a 24 MWh system with Enel.","source_type":"retrospective","url":"https://solarthermalworld.org/news/heat-storage-market-is-getting-hotter/","locator":"article of 6 March 2024, text and table"},
+{"claim_type":"contrary","claim":"These modern units are high-temperature industry and grid stores, not solar-air home heating; nothing seen shows the residential cost-benefit has improved.","source_type":"inference","url":"https://solarthermalworld.org/news/heat-storage-market-is-getting-hotter/","locator":"reviewer inference from the applications listed"}
+],
+"scores":null
+},
+{
+"id":"025",
+"status":"Rediscovered",
+"reason":"Weight-loaded accumulators served hydraulic power systems that lost business to electricity, and a weighted piston scaled up for grid storage is now proposed and modelled. The accumulator as a device never lapsed: gas-charged types are the common kind today.",
+"summary":"Armstrong's accumulator pressed water under a raised weight to give cranes and public mains steady high pressure. London's public network lost business to electricity from about 1904 and closed in 1977. A rock-piston gravity store is a proposed descendant; no operating pilot was confirmed.",
+"open_question":"",
+"revisit_trigger":"",
+"catalog_link":"weak",
+"searches":[
+{"query":"Armstrong weight-loaded hydraulic accumulator history London Hydraulic Power Company closed 1977 electricity decline","coverage":"Device history, network dates and decline.","limitations":"Standard web search, US results only; encyclopedia-level sources; no engineering records."},
+{"query":"gravity energy storage heavy piston weight-loaded hydraulic accumulator concept Heindl hydraulic rock storage pilot 2025","coverage":"A company concept abstract and a recent simulation study.","limitations":"No built pilot confirmed; simulation paper read as abstract only."}
+],
+"evidence":[
+{"claim_type":"history","claim":"A raised-weight accumulator is a vertical fluid cylinder closed by a piston loaded with weights, connected to the hydraulic line.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Hydraulic_accumulator","locator":"section 'Raised weight'"},
+{"claim_type":"history","claim":"The hydraulic accumulator, introduced in 1850, allowed much higher pressures than Armstrong's earlier low-pressure water systems.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Hydraulic_power_network","locator":"history section"},
+{"claim_type":"performance","claim":"The Bristol Harbour system has its original 1887 accumulator in place, worked at 750 psi and, with a second accumulator added in 1954, was used until 2010.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Hydraulic_accumulator","locator":"section 'Raised weight'"},
+{"claim_type":"performance","claim":"At its peak the London network had 180 miles of pipes and total power output of about 7,000 horsepower.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/London_Hydraulic_Power_Company","locator":"section 'Decline'"},
+{"claim_type":"cause","claim":"\"From about 1904, business began to decline as electric power became more popular.\"","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/London_Hydraulic_Power_Company","locator":"section 'Decline'"},
+{"claim_type":"interruption","claim":"The London system finally closed in June 1977.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/London_Hydraulic_Power_Company","locator":"section 'Decline'"},
+{"claim_type":"contrary","claim":"Compressed-gas (hydro-pneumatic) accumulators are by far the most common type.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Hydraulic_accumulator","locator":"introduction"},
+{"claim_type":"changed_constraint","claim":"The stated driver is the need to store wind and solar energy at an affordable cost beyond pumped hydro.","source_type":"primary","url":"https://meetingorganizer.copernicus.org/EGU2017/EGU2017-6567.pdf","locator":"abstract"},
+{"claim_type":"current_activity","claim":"Company concept: a rock piston of 100 m diameter or more lifted by water, with a claimed round-trip efficiency of over 80 %; no built plant is shown.","source_type":"primary","url":"https://meetingorganizer.copernicus.org/EGU2017/EGU2017-6567.pdf","locator":"abstract"},
+{"claim_type":"current_activity","claim":"A 2025 study analyses and optimises a 20 MWh piston hydraulic gravity storage system by simulation, with models checked against experimental results.","source_type":"primary","url":"https://ideas.repec.org/a/eee/energy/v323y2025ics0360544225014100.html","locator":"abstract only"}
+],
+"scores":null
+},
+{
+"id":"026",
+"status":"Rediscovered",
+"reason":"Shuman's Maadi plant was dismantled after the First World War broke out, and falling fuel prices removed the momentum. Trough collectors were revived in the 1970s and solar irrigation is now researched extensively, mainly with photovoltaics.",
+"summary":"Frank Shuman used long curved troughs at Maadi, Egypt, in 1912-13 to raise steam and pump irrigation water. War ended the plant and cheap fuel discouraged a return. Small-scale solar-thermal pumping remains little developed, but the one cost comparison seen puts PV well ahead.",
+"open_question":"",
+"revisit_trigger":"",
+"catalog_link":"ok",
+"searches":[
+{"query":"Frank Shuman Maadi Egypt solar irrigation plant 1913 horsepower gallons per minute abandoned war oil parabolic trough","coverage":"Test-plant and Maadi performance figures and the end of the project.","limitations":"Standard web search, US results only; later accounts only; horsepower and flow figures not traced to records of the time."},
+{"query":"solar thermal water pumping irrigation parabolic trough small-scale research 2024 compared with PV pumping cost","coverage":"A cost comparison and a review of solar irrigation.","limitations":"No 2024 study found. A follow-up query for a period report ('Ackermann \"utilisation of solar energy\" Smithsonian report 1915 Shuman Meadi sun power plant measured horsepower results Mouchot') was refused: shared search budget used up."}
+],
+"evidence":[
+{"claim_type":"performance","claim":"A 1910 test plant with more than 10,000 square feet of collector produced around 600 pounds of steam per hour and 25 horsepower, enough to pump 3000 gallons of water per minute to 33 feet.","source_type":"retrospective","url":"https://www.hbs.edu/ris/Publication%20Files/12-105.pdf","locator":"PDF p.9 (printed p.7)"},
+{"claim_type":"performance","claim":"The 1912-1913 Maadi plant used semicircular troughs to power a 60-70 horsepower engine that pumped 6,000 gallons of water per minute.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Frank_Shuman","locator":"section 'Career'"},
+{"claim_type":"interruption","claim":"With the outbreak of the First World War the engineers left, and within several months the plant was dismantled for parts and scrap metal.","source_type":"retrospective","url":"https://www.hbs.edu/ris/Publication%20Files/12-105.pdf","locator":"PDF p.11 (printed p.9)"},
+{"claim_type":"cause","claim":"After the war momentum was lost as fossil fuel prices fell sharply in the postwar recession and again after 1929.","source_type":"retrospective","url":"https://www.hbs.edu/ris/Publication%20Files/12-105.pdf","locator":"PDF p.11 (printed p.9)"},
+{"claim_type":"changed_constraint","claim":"Shuman's basic design was resurrected in the 1970s with a new wave of interest in solar thermal energy.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Frank_Shuman","locator":"section 'Career'"},
+{"claim_type":"current_activity","claim":"Solar PV systems have been researched extensively for irrigation, helped by oil price rises and the commercial scale-up of PV.","source_type":"retrospective","url":"https://strathprints.strath.ac.uk/67902/1/Wazed_etal_RSER_2017_A_review_of_sustainable_solar_irrigation_systems.pdf","locator":"abstract"},
+{"claim_type":"current_activity","claim":"\"Solar thermal technology for water pumping is lacking especially in small scale operations\".","source_type":"retrospective","url":"https://strathprints.strath.ac.uk/67902/1/Wazed_etal_RSER_2017_A_review_of_sustainable_solar_irrigation_systems.pdf","locator":"abstract"},
+{"claim_type":"contrary","claim":"In a Sudan assessment, levelized energy costs were 0.033 $/kWh for PV, 0.062 $/kWh for dish and 0.075 $/kWh for trough pumping, with initial costs of 1351, 4072 and 4884 $/kW.","source_type":"primary","url":"https://ideas.repec.org/a/eee/rensus/v81y2018ip1p413-420.html","locator":"abstract only"}
+],
+"scores":null
+},
+{
+"id":"027",
+"status":"Rediscovered",
+"reason":"A French government report judged solar energy uneconomical as coal got cheaper, and Mouchot's funding ended. The concentrating-solar principle is in use today.",
+"summary":"Augustin Mouchot's mirror boilers raised steam from sunlight, ran small engines, made ice at the 1878 Paris Exhibition and distilled water. An evaluation from 1881 trials judged them uneconomic in France, while leaving sunnier countries as an open question. Concentrating solar heat is used today.",
+"open_question":"",
+"revisit_trigger":"",
+"catalog_link":"ok",
+"searches":[
+{"query":"Augustin Mouchot solar engine 1878 Paris exhibition ice performance French government ended funding coal cheaper 1881 Pifre","coverage":"Biography, 1878 demonstration, end of funding, device description.","limitations":"Standard web search, US results only; popular accounts; the 1881 report itself not read."},
+{"query":"Mouchot experiments Commission solaire Algeria 1880-1881 evaluation Crova report solar receiver not economic","coverage":"A French article quoting the 1881-82 Montpellier evaluation.","limitations":"Original commission report not opened; units reproduced as the article prints them."}
+],
+"evidence":[
+{"claim_type":"performance","claim":"The device at Tours had a mirror with an opening diameter of 2.6 m and a normal insolation surface of 4 m2.","source_type":"retrospective","url":"http://hotairengines.org/solar-engine/mouchot-1865","locator":"section 'Engine Arrangement' (web reproduction of a period description; original not identified)"},
+{"claim_type":"performance","claim":"On July 22, around 1 p.m., in exceptional heat, the device vaporized 5 liters of water per hour.","source_type":"retrospective","url":"http://hotairengines.org/solar-engine/mouchot-1865","locator":"section 'Operation'"},
+{"claim_type":"performance","claim":"Measured heat collection was \"from 8 to 10 calories per minute and per square meter\".","source_type":"retrospective","url":"http://hotairengines.org/solar-engine/mouchot-1865","locator":"section 'Operation'"},
+{"claim_type":"history","claim":"At the 1878 Paris Universal Exhibition Mouchot and Abel Pifre displayed Mouchot's engine, and a gold medal was won, notably for making ice with concentrated solar heat.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Augustin_Mouchot","locator":"section 'Universal Exhibition, Paris 1878'"},
+{"claim_type":"cause","claim":"Coal became increasingly cheaper in France, and a government report judged solar energy uneconomical, ending Mouchot's funding.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Augustin_Mouchot","locator":"section 'Universal Exhibition, Paris 1878'"},
+{"claim_type":"performance","claim":"1881 Montpellier tests of a 3 m reflector built by Pifre's company gave a 'rendement économique' of 0,491 calorie par mètre carré (maximum 0,854), with 189 operating days and 14 litres distilled per operating day.","source_type":"retrospective","url":"https://www.connaissancedesenergies.org/tribune-actualite-energies/le-developpement-de-lenergie-solaire-t-il-ete-torpille-en-1882","locator":"French article, passages on the 1881 trials"},
+{"claim_type":"cause","claim":"Crova concluded that in France and temperate climates the radiation is too weak to use economically and regularly for industry, and left open the answer for sunnier countries.","source_type":"retrospective","url":"https://www.connaissancedesenergies.org/tribune-actualite-energies/le-developpement-de-lenergie-solaire-t-il-ete-torpille-en-1882","locator":"French article quoting the report"},
+{"claim_type":"current_activity","claim":"\"This method of creating solar energy is still used today\".","source_type":"retrospective","url":"https://www.hbs.edu/ris/Publication%20Files/12-105.pdf","locator":"PDF p.5 (source spells the name 'Mouchet')"}
+],
+"scores":null
+},
+{
+"id":"028",
+"status":"Refuted",
+"reason":"never lapsed: Scheffler reflectors have been built since 1986, exceeded 2,000 large cookers by 2008, and a large plant descended from them was reported cooking in 2025.",
+"summary":"Wolfgang Scheffler's reflector concentrates sunlight on a fixed focal point, which suits cooking, and has spread mainly in India as community steam cooking. It is still in use. No follow-up survey of how many installations keep working was found.",
+"open_question":"",
+"revisit_trigger":"",
+"catalog_link":"ok",
+"searches":[
+{"query":"Scheffler reflector community solar kitchens India in use 2024 2025 installations steam cooking","coverage":"Installation history and current large plants.","limitations":"Standard web search, US results only; promotional and news figures, not audited."},
+{"query":"Scheffler solar cooker field evaluation not in use abandoned problems tracking maintenance community kitchens study","coverage":"Looked for failure or disuse reports.","limitations":"No follow-up field survey found; that does not show all installations are working."}
+],
+"evidence":[
+{"claim_type":"history","claim":"Scheffler and colleagues had installed more than 200 community solar cookers since 1986, mostly in India.","source_type":"retrospective","url":"https://pic.hallikainen.org/techref/other/solar/Scheffler.htm","locator":"note dated June 2000, revised February 2003"},
+{"claim_type":"performance","claim":"The primary reflector is usually about 7 square meters, delivering approximately 2 kW to the cooking pot.","source_type":"retrospective","url":"https://pic.hallikainen.org/techref/other/solar/Scheffler.htm","locator":"description of the configuration"},
+{"claim_type":"contrary","claim":"Fabrication, installation and maintenance require substantial expertise.","source_type":"retrospective","url":"https://pic.hallikainen.org/techref/other/solar/Scheffler.htm","locator":"page text"},
+{"claim_type":"history","claim":"By early 2008 over 2000 large cookers of Scheffler's design had been built.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Wolfgang_Scheffler_(inventor)","locator":"biography text"},
+{"claim_type":"current_activity","claim":"A Scheffler reflector system installed at Mount Abu in 1999 has capacity to cook for 35,000 persons daily.","source_type":"retrospective","url":"https://cwejournal.org/article/institution-based-solar-steam-cooking-systems-in-india","locator":"section on Scheffler dish design; Vol. 15 issue 2, page shows no date"},
+{"claim_type":"current_activity","claim":"In 2025 a Mount Abu solar thermal plant, whose lineage is traced to Scheffler's 1990 introduction of the technology, was reported to power meals for up to 50,000 people.","source_type":"primary","url":"https://energy.economictimes.indiatimes.com/news/renewable/indo-german-tech-makes-possible-massive-solar-plant-in-mount-abu/122814916","locator":"news article dated 21 Jul 2025"}
+],
+"scores":null
+},
+{
+"id":"029",
+"status":"Rediscovered",
+"reason":"The Manzanares prototype fell in 1989 and no commercial plant followed. Design variants and hybrids are actively studied, although the reported capital-cost disadvantage against PV and wind still holds.",
+"summary":"A 194.6 m chimney over a collector of 122 m radius at Manzanares, Spain, produced about 50 kW at peak. Its steel guy cables rusted and it toppled in a windstorm in 1989. Variants are still studied, but capital cost remains a stated obstacle.",
+"open_question":"",
+"revisit_trigger":"",
+"catalog_link":"weak",
+"searches":[
+{"query":"Manzanares solar chimney prototype 1982-1989 50 kW 195 m chimney measured results why dismantled collapse Schlaich Bergerman","coverage":"Dimensions, output and end of the pilot.","limitations":"Standard web search, US results only; the catalog paper was blocked (publisher HTTP 403), so original measurements were read through a later review."},
+{"query":"solar updraft tower review 2024 2025 why no commercial plant low efficiency high capital cost compared PV","coverage":"Recent reviews on cost and design variants.","limitations":"Cost figures are extrapolations from one pilot. A follow-up query ('Schlaich Bergermann Schiel Weinrebe design of commercial solar updraft tower systems Manzanares measured results pdf') was refused: shared search budget used up."}
+],
+"evidence":[
+{"claim_type":"performance","claim":"The pilot had a 194.6 m tower and a collector of 122 m radius and operated with a peak power of about 50 kW for seven years from 1983 to 1989.","source_type":"retrospective","url":"https://wgbis.ces.iisc.ac.in/biodiversity/sahyadri_enews/newsletter/issue45/bibliography/Solar%20updraft%20tower%20power%20generation.pdf","locator":"PDF p.1"},
+{"claim_type":"history","claim":"It was designed as a temporary structure to last three years but kept running until 1989.","source_type":"retrospective","url":"https://www.nationalgeographic.com/history/article/140416-solar-updraft-towers-convert-hot-air-to-energy","locator":"passage on the pilot plant"},
+{"claim_type":"interruption","claim":"Its steel guy cables had rusted and it toppled in a strong windstorm.","source_type":"retrospective","url":"https://www.nationalgeographic.com/history/article/140416-solar-updraft-towers-convert-hot-air-to-energy","locator":"passage on the pilot plant"},
+{"claim_type":"cause","claim":"A commercial plant needs a huge investment because of its large collector and high tower.","source_type":"retrospective","url":"https://wgbis.ces.iisc.ac.in/biodiversity/sahyadri_enews/newsletter/issue45/bibliography/Solar%20updraft%20tower%20power%20generation.pdf","locator":"PDF p.4"},
+{"claim_type":"cause","claim":"Efficiency is low because of the several energy conversions and the small temperature difference.","source_type":"retrospective","url":"https://wgbis.ces.iisc.ac.in/biodiversity/sahyadri_enews/newsletter/issue45/bibliography/Solar%20updraft%20tower%20power%20generation.pdf","locator":"PDF p.4"},
+{"claim_type":"cause","claim":"Solar chimney power plants generally have higher capital costs and longer payback than PV or wind under similar conditions.","source_type":"retrospective","url":"https://mdpi.com/1996-1073/18/17/4634","locator":"introduction"},
+{"claim_type":"contrary","claim":"Manzanares is the only industrial-scale plant to date, so most cost projections are extrapolated from it.","source_type":"retrospective","url":"https://mdpi.com/1996-1073/18/17/4634","locator":"introduction"},
+{"claim_type":"current_activity","claim":"A 2025 review examines experimental setups and newer configurations, including integration with photovoltaics and desalination.","source_type":"retrospective","url":"https://mdpi.com/1996-1073/18/17/4634","locator":"introduction and outline"},
+{"claim_type":"current_activity","claim":"A later pilot at Wuhai, China (2010), with a 53 m tower gives only about 3 kW in weak ambient wind.","source_type":"retrospective","url":"https://wgbis.ces.iisc.ac.in/biodiversity/sahyadri_enews/newsletter/issue45/bibliography/Solar%20updraft%20tower%20power%20generation.pdf","locator":"PDF p.18"},
+{"claim_type":"contrary","claim":"Another account says a tower at Jinshawan, Inner Mongolia, started in December 2010 producing 200 kilowatts, which does not match the 3 kW figure if it is the same pilot.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Solar_updraft_tower","locator":"passage on the Chinese tower"}
+],
+"scores":null
+},
+{
+"id":"030",
+"status":"Rediscovered",
+"reason":"Israel's 5 MW solar pond ran until 1988; such ponds typically convert less than 2% of the solar energy, but no source seen says why this one stopped. Salt-gradient ponds are still studied, mainly for low-temperature heat.",
+"summary":"A layered salt-water pond traps solar heat at the bottom, and Israel drew 5 MW of electricity from a 210,000 m2 pond by the Dead Sea until 1988. The cause of closure was not established here. Current work looks at industrial heat and desalination.",
+"open_question":"",
+"revisit_trigger":"",
+"catalog_link":"weak",
+"searches":[
+{"query":"Israel solar pond Ein Boqek 150 kW Beit HaArava 5 MW Ormat Dead Sea closed why uneconomic","coverage":"Size, output and end date of the Israeli power pond.","limitations":"Standard web search, US results only; no source gave a reason for closure; accounts disagree on the site name; no Hebrew-language or utility records."},
+{"query":"salinity gradient solar pond 2025 review process heat desalination lithium brine industrial pond in operation","coverage":"A 2024 review of pond advances and uses, and a small experimental pond.","limitations":"No large operating industrial pond confirmed."}
+],
+"evidence":[
+{"claim_type":"performance","claim":"The Beit HaArava pond had an area of 210,000 m2, gave an electrical output of 5 MW and operated until 1988.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Solar_pond","locator":"section 'Examples'"},
+{"claim_type":"history","claim":"Ormat built and operated a solar pond power station at Ein Bokek in the 1970s and 1980s; this account attaches the 210,000 m2, 5 MW, 1988 figures to that site.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Solar_power_in_Israel","locator":"section 'Dead Sea solar pond'"},
+{"claim_type":"performance","claim":"Because of low-temperature operation, solar energy conversion in solar ponds is typically less than 2%.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Solar_pond","locator":"section 'Advantages and disadvantages'"},
+{"claim_type":"cause","claim":"No source seen states why the power pond stopped; low conversion efficiency is a plausible contributor, not a documented cause.","source_type":"inference","url":"https://en.wikipedia.org/wiki/Solar_pond","locator":"reviewer inference"},
+{"claim_type":"current_activity","claim":"A 2018 theoretical calculation cited in a 2024 review found a 500 m2 industrial pond at Solvay Minerales, Granada, would meet a process temperature and cut annual fuel use by more than 50%.","source_type":"retrospective","url":"https://link.springer.com/doi/10.1186/s40807-024-00111-5","locator":"section on industrial applications"},
+{"claim_type":"current_activity","claim":"A 5 m3 experimental salt-gradient pond on the Jordanian Dead Sea reached a maximum temperature of 85 °C after 100 hours of operation.","source_type":"primary","url":"https://lup.lub.lu.se/search/files/80382570/2018_Pub._paper_SRMJ._Establishing_Small_Scale_Salt_Gradient_Solar_Pond.pdf","locator":"journal pp.5-7"}
+],
+"scores":null
+}
+]}
