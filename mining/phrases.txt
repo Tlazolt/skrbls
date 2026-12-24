@@ -1,0 +1,41 @@
+# Abandonment wording, channel A of methodology/inclusion.md.
+# One exact phrase per line. Lines starting with # are ignored.
+# Changing this file on research/rediscovery starts the phrase-mining workflow.
+work was discontinued
+project was discontinued
+research was discontinued
+investigation was discontinued
+experiments were discontinued
+work was not continued
+was not pursued further
+could not be pursued further
+no further work was done
+work was abandoned
+project was abandoned
+was abandoned owing to
+was abandoned due to lack of
+funding was withdrawn
+funding was terminated
+project was terminated
+program was terminated
+programme was cancelled
+program was cancelled
+contract was terminated
+for lack of funds
+owing to lack of funds
+due to lack of funding
+work was interrupted by the war
+interrupted by the outbreak of war
+untimely death of
+awaits the development of
+must await the development of
+beyond the capabilities of present
+not feasible with present
+limited by available computing
+prohibitively expensive at present
+not economically feasible at present
+never been followed up
+has not been followed up
+largely been forgotten
+has been neglected since
+fell into disuse
