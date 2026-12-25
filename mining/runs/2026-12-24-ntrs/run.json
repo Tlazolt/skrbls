@@ -1,0 +1,136 @@
+﻿{
+    "date":  "2026-12-24T08:20:32Z",
+    "source":  "NASA NTRS public citations API (https://ntrs.nasa.gov/api/citations/search)",
+    "max_per_query":  120,
+    "api_calls":  22,
+    "unique_works":  337,
+    "with_fulltext":  242,
+    "counts":  [
+                   {
+                       "query":  "\"was terminated\"",
+                       "total":  109,
+                       "fetched":  109,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"was cancelled\"",
+                       "total":  60,
+                       "fetched":  60,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"was canceled\"",
+                       "total":  22,
+                       "fetched":  22,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"was discontinued\"",
+                       "total":  35,
+                       "fetched":  35,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"was abandoned\"",
+                       "total":  15,
+                       "fetched":  15,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"were terminated\"",
+                       "total":  25,
+                       "fetched":  25,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"were cancelled\"",
+                       "total":  9,
+                       "fetched":  9,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"were discontinued\"",
+                       "total":  4,
+                       "fetched":  4,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"termination report\"",
+                       "total":  4,
+                       "fetched":  4,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"program termination\"",
+                       "total":  4,
+                       "fetched":  4,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"program cancellation\"",
+                       "total":  2,
+                       "fetched":  2,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"prematurely terminated\"",
+                       "total":  3,
+                       "fetched":  3,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"terminated early\"",
+                       "total":  9,
+                       "fetched":  9,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"terminated prior to\"",
+                       "total":  3,
+                       "fetched":  3,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"terminated before\"",
+                       "total":  6,
+                       "fetched":  6,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"budget cuts\"",
+                       "total":  18,
+                       "fetched":  18,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"funding cuts\"",
+                       "total":  3,
+                       "fetched":  3,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"budget reduction\"",
+                       "total":  3,
+                       "fetched":  3,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"lack of funds\"",
+                       "total":  7,
+                       "fetched":  7,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"lack of funding\"",
+                       "total":  8,
+                       "fetched":  8,
+                       "error":  ""
+                   },
+                   {
+                       "query":  "\"not pursued\"",
+                       "total":  10,
+                       "fetched":  10,
+                       "error":  ""
+                   }
+               ]
+}

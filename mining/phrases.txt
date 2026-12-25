@@ -1,0 +1,50 @@
+# Abandonment wording, channel A of methodology/inclusion.md.
+# One exact phrase per line. Lines starting with # are ignored.
+# Editing this file does not start a run. Change mining/run-request.txt to start one.
+#
+# Kept from run 2026-12-23: these returned statements about research stopping.
+work was discontinued
+project was discontinued
+research was discontinued
+experiments were discontinued
+work was not continued
+was not pursued further
+no further work was done
+work was abandoned
+project was abandoned
+funding was terminated
+project was terminated
+program was terminated
+has not been followed up
+never been followed up
+must await the development of
+awaits the development of
+beyond the capabilities of present
+not feasible with present
+prohibitively expensive at present
+# New for the next run.
+funding was discontinued
+support was withdrawn
+support was discontinued
+research was terminated
+work was terminated
+study was terminated
+had to be abandoned
+was reluctantly abandoned
+development was discontinued
+development was halted
+development was abandoned
+was not developed further
+no further development was
+has not been pursued
+was never completed
+has received little attention since
+has not been investigated further
+work was suspended
+# Dropped after run 2026-12-23, mostly unrelated to research in the passages read:
+# for lack of funds, owing to lack of funds, due to lack of funding, untimely death of,
+# fell into disuse, largely been forgotten, has been neglected since, contract was terminated,
+# programme was cancelled, program was cancelled, funding was withdrawn,
+# interrupted by the outbreak of war, work was interrupted by the war,
+# investigation was discontinued, could not be pursued further, was abandoned owing to,
+# was abandoned due to lack of, limited by available computing, not economically feasible at present

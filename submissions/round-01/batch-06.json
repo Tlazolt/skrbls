@@ -1,0 +1,222 @@
+{
+ "batch": "06",
+ "leads": [
+  {
+   "id": "051",
+   "status": "Rediscovered",
+   "reason": "Commercial Guastavino vaulting ended in the 1960s, and research groups are now reassessing tile and earthen vaulted floors for cost and embodied carbon.",
+   "summary": "The Guastavino Company built thousands of thin tile vaults and ran its last contract in 1962; a 2024 paper gives rising labour costs and concrete slabs as the causes. MIT researchers and the Block Research Group are among those studying low-carbon vaulted floors, and seismic behaviour of the earthen versions is stated as open.",
+   "open_question": "Do the proposed unreinforced earthen vaulted floors stay safe under physical seismic testing?",
+   "revisit_trigger": "",
+   "catalog_link": "ok",
+   "searches": [
+    {"query": "Guastavino tile vault company history why the company closed 1962 reinforced concrete labor cost decline", "coverage": "Closure date and general accounts of the decline", "limitations": "Snippets did not address labour cost; cause taken from a paper opened afterwards"},
+    {"query": "Guastavino tile vaulting load test 1887 results strength fireproof tile arch", "coverage": "Load tests of 1889 and later accounts", "limitations": "No original test report read"},
+    {"query": "thin-tile vaulting revival research 2024 2025 Block Research Group Ochsendorf low-carbon floor vaults built projects", "coverage": "Recent MIT and ETH-related work", "limitations": "No survey of commercial tile-vault builders"}
+   ],
+   "evidence": [
+    {"claim_type": "performance", "claim": "At McKim's demand Guastavino load-tested a trial vault for the Boston Public Library with piles of lead up to 550 pounds per square foot, and it proved safe.", "source_type": "retrospective", "url": "https://www.neh.gov/humanities/2012/novemberdecember/feature/vaulting-ambition", "locator": "article passage on the load test"},
+    {"claim_type": "history", "claim": "Guastavino executed their last contract in 1962.", "source_type": "retrospective", "url": "https://www.neh.gov/humanities/2012/novemberdecember/feature/vaulting-ambition", "locator": "article passage on the company records"},
+    {"claim_type": "cause", "claim": "The Guastavino Company built thousands of vaults until the mid-20th century and closed because of rising labour costs and the growing popularity of concrete slabs.", "source_type": "retrospective", "url": "https://iass2024.org/web/wp-content/uploads/2024/09/IASS_2024_Paper_105.pdf", "locator": "Haile and Ochsendorf 2024, section 1.2"},
+    {"claim_type": "changed_constraint", "claim": "In less economically developed countries construction cost is driven mainly by materials, notably imported cement and steel, rather than by labour as in richer countries.", "source_type": "retrospective", "url": "https://iass2024.org/web/wp-content/uploads/2024/09/IASS_2024_Paper_105.pdf", "locator": "section 1.1"},
+    {"claim_type": "performance", "claim": "A 3 m span, 5 cm thick compressed-earth-block vault prototype carried 2 kN/m2 (fifty 20-litre water buckets), symmetric and asymmetric, plus two people at the centre.", "source_type": "primary", "url": "https://iass2024.org/web/wp-content/uploads/2024/09/IASS_2024_Paper_105.pdf", "locator": "section 5.3"},
+    {"claim_type": "current_activity", "claim": "The study calculates up to 62% lower cost and 74% lower embodied carbon for earthen vaulted floors than for concrete flat slabs, and says seismic safety and building-scale behaviour still need research.", "source_type": "primary", "url": "https://iass2024.org/web/wp-content/uploads/2024/09/IASS_2024_Paper_105.pdf", "locator": "abstract and section 6"},
+    {"claim_type": "current_activity", "claim": "The Block Research Group's HiLo floor, a thin funicular shell with stiffeners, is reported to use 70% less concrete and 90% less steel than a conventional slab.", "source_type": "retrospective", "url": "https://iass2024.org/web/wp-content/uploads/2024/09/IASS_2024_Paper_105.pdf", "locator": "section 1.2"}
+   ],
+   "scores": null
+  },
+  {
+   "id": "052",
+   "status": "Rediscovered",
+   "reason": "The system did not become established, reportedly because assembly was slow and analysis demanding, and several groups now rework it with new joints, prefabrication and finite-element models.",
+   "summary": "Friedrich Zollinger's 1920s lamella roof used short standard boards and much less timber than ordinary roofs, but had many low-stiffness joints and slow assembly. It is being actively revisited, including a 25 m glulam Zollinger-system roof reported for Temuco, Chile (2024).",
+   "open_question": "Do prefabricated Zollinger elements without lamella-to-lamella contact behave under physical load as the finite-element models predict?",
+   "revisit_trigger": "",
+   "catalog_link": "ok",
+   "searches": [
+    {"query": "Zollinger lamella roof 1920s Merseburg history why abandoned timber shortage joints", "coverage": "Origin, housing use, material saving", "limitations": "No German engineering-history article read"},
+    {"query": "Zollinger lamella gridshell CNC timber digital fabrication 2024 2025 study structural testing joints", "coverage": "Recent conference papers", "limitations": "No journal-database search"},
+    {"query": "Zollinger roof digital fabrication revival built 2023 2024 lamella roof new buildings timber CNC company", "coverage": "Recent built example and research", "limitations": "Manufacturers not identified; patents not searched"}
+   ],
+   "evidence": [
+    {"claim_type": "history", "claim": "Zollinger developed the roof for the 1920s housing shortage; the patent was granted in 1923 and the system was also used outside housing.", "source_type": "retrospective", "url": "https://www.baunetzwissen.de/geneigtes-dach/fachwissen/dachtragwerke/zollingerdach-4958920", "locator": "page text (German)"},
+    {"claim_type": "cause", "claim": "Despite lower timber use and large spans, the method did not prevail because erecting the small-part structure takes much time; the structural calculation is also demanding.", "source_type": "retrospective", "url": "https://www.baunetzwissen.de/geneigtes-dach/fachwissen/dachtragwerke/zollingerdach-4958920", "locator": "page text (German)"},
+    {"claim_type": "performance", "claim": "The system is reported to use about 40% less wood than conventional construction, but many low-stiffness joints cause high deformation and need bracing.", "source_type": "retrospective", "url": "https://app.iass2024.org/files/IASS_2024_Paper_250.pdf", "locator": "section 1"},
+    {"claim_type": "current_activity", "claim": "A team measured joint rotational stiffness, built a 1:1 doubly curved lamella gridshell with redesigned joints and loaded it with 250 kg; deflections were about 1.2 times the model's.", "source_type": "primary", "url": "https://app.iass2024.org/files/IASS_2024_Paper_250.pdf", "locator": "abstract, sections 5.3 and 6"},
+    {"claim_type": "current_activity", "claim": "HTWK Leipzig and partners built an experimental roof from prefabricated Zollinger shell elements, compared four joint variants numerically, and call for further physical load tests.", "source_type": "primary", "url": "https://app.iass2024.org/files/IASS_2024_Paper_541.pdf", "locator": "abstract, sections 5.2 and 6"},
+    {"claim_type": "current_activity", "claim": "A glued-laminated timber roof using the Zollinger system, 25 m span, was installed over a roller rink in Temuco for the 2024 national games.", "source_type": "retrospective", "url": "https://www.dlubal.com/en/downloads-and-information/references/customer-projects/001450", "locator": "software vendor reference page, project description"}
+   ],
+   "scores": null
+  },
+  {
+   "id": "053",
+   "status": "Rediscovered",
+   "reason": "Thin concrete shells fell from favour mainly over formwork and labour cost, and digital fabrication research is now directly targeting that cost.",
+   "summary": "Freyssinet built hangar and factory shells a few centimetres thick from 1915, designed around repeated reuse of formwork, and some are still in use. Shell building later declined as labour costs rose; fabric, cable-net and robotic formwork are now active research.",
+   "open_question": "",
+   "revisit_trigger": "",
+   "catalog_link": "ok",
+   "searches": [
+    {"query": "Freyssinet Orly airship hangars 1921 reinforced concrete vault thickness span destroyed 1944", "coverage": "Orly dates and dimensions", "limitations": "Sources disagree on dimensions; the catalog paper does not treat Orly as a thin shell"},
+    {"query": "why thin concrete shells declined after 1970 formwork cost labour study", "coverage": "Causes of decline", "limitations": "No quantitative cost history read"},
+    {"query": "concrete shell revival fabric formwork cable-net formwork 2024 2025 pneumatic formwork thin shell construction research", "coverage": "Recent formwork research", "limitations": "Pneumatic formwork poorly covered"},
+    {"query": "construction robotics 2025 prefabricated fibre formwork reinforcement thin double-curved concrete shells Gantner", "coverage": "Robotic formwork paper", "limitations": "No patent search"}
+   ],
+   "evidence": [
+    {"claim_type": "performance", "claim": "Freyssinet's 1915-16 Avord hangar vaults spanned 46 m with an estimated shell depth of about 6 cm, and one original hangar still stands.", "source_type": "retrospective", "url": "https://dipot.ulb.ac.be/dspace/bitstream/2013/276281/4/esptcs_submitted.pdf", "locator": "Espion, section 2"},
+    {"claim_type": "history", "claim": "Freyssinet's designs aimed at lowest cost by reusing the same formwork and centring many times.", "source_type": "retrospective", "url": "https://dipot.ulb.ac.be/dspace/bitstream/2013/276281/4/esptcs_submitted.pdf", "locator": "conclusion"},
+    {"claim_type": "cause", "claim": "Concrete shells are expensive because of specialist labour and falsework; rising labour costs made formwork and cost the main reason they fell from favour.", "source_type": "retrospective", "url": "https://shura.shu.ac.uk/23460/1/Tang2012ICFF%28RiseAndFall%29.pdf", "locator": "Tang 2012, section 3"},
+    {"claim_type": "changed_constraint", "claim": "Robotic fibre winding with shotcrete 3D printing can make the reinforcement act as stay-in-place formwork, with the aim of cutting formwork waste and labour.", "source_type": "primary", "url": "https://link.springer.com/article/10.1007/s41693-025-00154-0", "locator": "abstract and introduction"},
+    {"claim_type": "current_activity", "claim": "A 2025 study built a real-scale thin double-curved reinforced concrete demonstrator with this process and assessed its structural performance.", "source_type": "primary", "url": "https://link.springer.com/article/10.1007/s41693-025-00154-0", "locator": "abstract"}
+   ],
+   "scores": null
+  },
+  {
+   "id": "054",
+   "status": "Rediscovered",
+   "reason": "Reciprocal frames were used only patchily in the past and are now a broad research and building topic, including large-span timber work published in December 2025.",
+   "summary": "Short members supporting one another were sketched and built from the 13th century to span more than the available timber length. The history is fragmented, and modern work on geometry, joints, digital fabrication and redundancy is extensive.",
+   "open_question": "Do the modelled advantages of the 2025 redundant reciprocal-frame configuration hold in a full-size roof load test?",
+   "revisit_trigger": "",
+   "catalog_link": "ok",
+   "searches": [
+    {"query": "reciprocal frame roof history Leonardo Villard de Honnecourt Wallis Japan Chogen why rarely used", "coverage": "History and reviews", "limitations": "No source found on why historical use stayed limited"},
+    {"query": "\"Reciprocal frame design for large-scale timber construction\" Nature Communications 2025", "coverage": "Confirms the catalog paper", "limitations": "No separate search of recent built projects"}
+   ],
+   "evidence": [
+    {"claim_type": "history", "claim": "Villard de Honnecourt drew reciprocal floor arrangements in 1225-1250, Lincoln Cathedral used reciprocal supports (1220-1235), and Wallis published calculations in 1695.", "source_type": "retrospective", "url": "https://link.springer.com/article/10.1007/s00004-014-0174-z", "locator": "history sections of 2014 review"},
+    {"claim_type": "current_activity", "claim": "Structural reciprocity is an extensive research topic with at least fourteen sub-topics, including digital form-finding, joints and structural analysis.", "source_type": "retrospective", "url": "https://link.springer.com/article/10.1007/s00004-014-0174-z", "locator": "section on research topics"},
+    {"claim_type": "cause", "claim": "Contemporary reciprocal frames have seen limited use in large buildings, which the authors attribute to poor structural redundancy; they also note limited curvature range and complex assembly.", "source_type": "retrospective", "url": "https://www.nature.com/articles/s41467-025-66491-4", "locator": "introduction"},
+    {"claim_type": "current_activity", "claim": "A 2025 study proposes a redundant timber reciprocal configuration and reports, from finite-element analysis, about 1.41 times the performance of a contemporary reciprocal frame for a shell form.", "source_type": "primary", "url": "https://www.nature.com/articles/s41467-025-66491-4", "locator": "abstract and results passages"}
+   ],
+   "scores": null
+  },
+  {
+   "id": "055",
+   "status": "Inconclusive",
+   "reason": "The 1854-1875 use of Fink railroad bridges is documented, but no source read says why the type was dropped; the follow-up searches for the cause could not run because the shared search budget was used up.",
+   "summary": "Albert Fink's iron truss was widely used on US railroads and at least some spans were later replaced, for example by a Pratt deck truss in 1886. The inverted form is still used in footbridges, such as London's Royal Victoria Dock Bridge (1998).",
+   "open_question": "What reason do contemporary railroad records give for replacing Fink trusses, for instance the 21 High Bridge spans in 1886?",
+   "revisit_trigger": "",
+   "catalog_link": "ok",
+   "searches": [
+    {"query": "Albert Fink truss bridge history B&O Railroad why superseded Pratt Warren heavier loads", "coverage": "History of the type", "limitations": "No cause of supersession found"},
+    {"query": "inverted Fink truss optimal bridge topology minimal mass study modern footbridge analysis", "coverage": "General truss optimisation", "limitations": "No study of Fink or inverted Fink found"},
+    {"query": "Bollman Fink suspension truss why abandoned after 1870s heavier locomotives independent diagonals iron inefficient HAER", "coverage": "Not run", "limitations": "Search budget exhausted"},
+    {"query": "Carpentieri Skelton Fraternali minimum mass bridge topology Fink tensegrity substructure optimal design simply supported bridge", "coverage": "Not run", "limitations": "Search budget exhausted"},
+    {"query": "Royal Victoria Dock Bridge inverted Fink truss footbridge design 1998 dynamic response vibration study", "coverage": "Not run", "limitations": "Search budget exhausted"}
+   ],
+   "evidence": [
+    {"claim_type": "history", "claim": "The all cast and wrought iron Fink truss was patented in 1854 and widely used from 1854 to 1875.", "source_type": "retrospective", "url": "https://www.asce.org/about-civil-engineering/history-and-heritage/historic-landmarks/fink-deck-truss-bridge/", "locator": "landmark description"},
+    {"claim_type": "history", "claim": "Fink's design was not adopted overseas or by other American bridge builders, except C. Shaler Smith and the Baltimore Bridge Company.", "source_type": "retrospective", "url": "https://www.structuremag.org/article/monongahela-river-bridge/", "locator": "article passage"},
+    {"claim_type": "interruption", "claim": "The High Bridge in Virginia received 21 Fink deck truss spans in 1869, which the Norfolk and Western replaced with a Pratt deck truss in 1886; no reason is stated in the passage.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/High_Bridge_(Appomattox_River)", "locator": "history passage"},
+    {"claim_type": "current_activity", "claim": "The Royal Victoria Dock footbridge, opened 1998, takes the form of an inverted Fink truss.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Royal_Victoria_Dock_Bridge", "locator": "design passage"}
+   ],
+   "scores": null
+  },
+  {
+   "id": "056",
+   "status": "Rediscovered",
+   "reason": "Brunel's system was abandoned over its leather seal and running cost, and Aeromovel now operates air-propelled lines with a different seal.",
+   "summary": "South Devon atmospheric trains ran in public service from 1847 to September 1848 and reached up to 70 mph, but the leather valve leaked and costs were high. Air propulsion survives in the Aeromovel system, reported in passenger service at Sao Paulo airport in 2026 with limitations.",
+   "open_question": "",
+   "revisit_trigger": "",
+   "catalog_link": "ok",
+   "searches": [
+    {"query": "South Devon atmospheric railway 1848 abandoned reasons leather flap seal cost performance speed measured", "coverage": "Timeline, causes, costs", "limitations": "Catalog SAGE article returned HTTP 403, so its 'ok' rating rests on the title only; columbia.edu pages also blocked"},
+    {"query": "Aeromovel pneumatic air-propelled rail system in operation Canoas airport Guarulhos 2025", "coverage": "Current operation", "limitations": "Vendor and trade press only; no independent operating data"}
+   ],
+   "evidence": [
+    {"claim_type": "history", "claim": "All scheduled South Devon trains were atmospheric from 23 February 1848, and atmospheric service ended on 9 September 1848.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/South_Devon_Railway_engine_houses", "locator": "history section"},
+    {"claim_type": "performance", "claim": "Speeds up to 70 mph were achieved, with service speeds usually around 40 mph.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/South_Devon_Railway_engine_houses", "locator": "operation section"},
+    {"claim_type": "cause", "claim": "The leather valve tended to dry out and leak air, and was hard to maintain in salt spray even with tallow greasing.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/South_Devon_Railway_engine_houses", "locator": "history section"},
+    {"claim_type": "cause", "claim": "1848 company accounts indicate atmospheric trains cost more than twice as much per mile to run as steam locomotives.", "source_type": "retrospective", "url": "https://www.engadget.com/2018-11-12-brunel-atmospheric-railway-history.html", "locator": "article passage"},
+    {"claim_type": "changed_constraint", "claim": "Aeromovel updated the design with a more robust rubber seal in place of the leather valve, with a line in Indonesia since 1989 and one at Porto Alegre airport since 2013.", "source_type": "retrospective", "url": "https://www.engadget.com/2018-11-12-brunel-atmospheric-railway-history.html", "locator": "closing section"},
+    {"claim_type": "current_activity", "claim": "A driverless Aeromovel A200 began passenger service at Sao Paulo international airport in February 2026, operating with limitations.", "source_type": "retrospective", "url": "https://rollingstockworld.com/lrv/pneumatic-driverless-trains-from-marcopolo-rail-enter-operation-in-brazil/", "locator": "news item dated 30 April 2026"}
+   ],
+   "scores": null
+  },
+  {
+   "id": "057",
+   "status": "Rediscovered",
+   "reason": "The New Zealand Edison railcar ended with a 1934 fire and was not replaced, and battery trains are now a mainstream procurement.",
+   "summary": "New Zealand's Edison battery railcar ran from 1926 to 1934 with a range of about 160 km and was not replaced during the Depression. Battery multiple units now run or are on order in many countries, helped by much better batteries.",
+   "open_question": "",
+   "revisit_trigger": "",
+   "catalog_link": "ok",
+   "searches": [
+    {"query": "Edison storage battery railcar 1910s 1920s performance range New Zealand RM class burnt 1934 history", "coverage": "Identity and dates of RM 6", "limitations": "One search only (below the rubric's two) before the budget ran out; current activity rests on a directly opened Wikipedia page; 1928 railway magazine account not read"}
+   ],
+   "evidence": [
+    {"claim_type": "performance", "claim": "RM 6 carried about 70 passengers with a range of about 100 miles (160 km) per charge.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/NZR_RM_class_(Edison_battery-electric)", "locator": "description section; the page gives conflicting recharge times"},
+    {"claim_type": "interruption", "claim": "RM 6 was destroyed in a Christchurch depot fire on 25 May 1934; the Depression prevented a replacement and battery railcar traction was not developed further in New Zealand.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/NZR_RM_class_(Edison_battery-electric)", "locator": "lead and history sections"},
+    {"claim_type": "contrary", "claim": "Battery railcars did not end everywhere with the Edison era: Germany's class ETA 150 ran until 1995.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Battery_electric_multiple_unit", "locator": "Germany section"},
+    {"claim_type": "changed_constraint", "claim": "Battery technology has greatly improved since the start of the 21st century, moving battery trains beyond niche uses.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Battery_electric_multiple_unit", "locator": "introduction"},
+    {"claim_type": "current_activity", "claim": "A TU Berlin estimate cited puts about 250 battery trains in operation in Germany in 2026, with 450 expected by 2030.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Battery_electric_multiple_unit", "locator": "Germany section"}
+   ],
+   "scores": null
+  },
+  {
+   "id": "058",
+   "status": "Screened",
+   "reason": "The history holds (two flywheel railcars still in service, maker liquidated in 2023), but no source documents why wider adoption stalled or that any barrier has changed.",
+   "summary": "Parry People Movers built light railcars that store braking energy in a flywheel; two have worked the Stourbridge Town branch since 2009. No further buyers were found and the company was liquidated, and no measured in-service fuel figures were found.",
+   "open_question": "What are the measured fuel use per car-km and availability of the Class 139 units in service, compared with the Class 153 diesel unit they replaced?",
+   "revisit_trigger": "",
+   "catalog_link": "weak",
+   "searches": [
+    {"query": "Parry People Movers Class 139 Stourbridge flywheel railcar 2025 2026 replacement company status", "coverage": "Company and fleet status", "limitations": "Mostly Wikipedia mirrors; no operator statement read"},
+    {"query": "Parry flywheel railcar trial fuel consumption measured light rail lightweight rail report RSSB", "coverage": "Flywheel rail energy research", "limitations": "RSSB project page needs a login; catalog TRID record could not be reached, so its 'weak' rating rests on the title only"}
+   ],
+   "evidence": [
+    {"claim_type": "history", "claim": "The flywheel railcar was trialled on the Stourbridge branch in 2006, and two Class 139 units replaced the diesel unit there in June 2009.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Parry_People_Movers", "locator": "Stourbridge sections"},
+    {"claim_type": "performance", "claim": "A typical Parry flywheel is about 1 m across, 500 kg, turning at up to 2,500 rpm, and recaptures braking energy for acceleration (manufacturer figures).", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Parry_People_Movers", "locator": "technology section"},
+    {"claim_type": "interruption", "claim": "The company did not find further buyers among transport operators and was liquidated in 2023 after its founder's death.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Parry_People_Movers", "locator": "lead section"},
+    {"claim_type": "current_activity", "claim": "Class 139 is listed as in service from June 2009 to the present, with a unit naming reported in August 2025.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/British_Rail_Class_139", "locator": "infobox, named units and reference list"},
+    {"claim_type": "current_activity", "claim": "The DDFlyTrain project projected about 10% fuel saving from a flywheel retrofit on diesel multiple units, based on simulation and rig testing (2015).", "source_type": "retrospective", "url": "https://www.imeche.org/news/news-article/flywheel-saves-fuel-for-dmu", "locator": "news article"}
+   ],
+   "scores": {"impact": 1, "change": null, "gap": null, "evidence": 2, "feasibility": 2, "affordability": 2, "access": 2, "transfer": 2, "confidence": "low", "justification": "Rests mainly on Wikipedia pages; no trial report or operator data was read."}
+  },
+  {
+   "id": "059",
+   "status": "Rediscovered",
+   "reason": "Gravity working of slate trains lapsed around 1939-40, and using loaded downhill runs to power the return is now being pursued with regenerative battery haulage.",
+   "summary": "Loaded Ffestiniog slate trains ran downhill by gravity from 1836, with horses and later steam bringing the empties back, until the Second World War; demonstration runs continue. Fortescue now runs battery locomotives intended to recharge on loaded downhill runs.",
+   "open_question": "",
+   "revisit_trigger": "",
+   "catalog_link": "weak",
+   "searches": [
+    {"query": "Ffestiniog Railway gravity trains slate 1836 gravity operation ended 1863 steam locomotives history", "coverage": "Operating history", "limitations": "Other Welsh gravity lines and quarry inclines not examined"},
+    {"query": "downhill loaded trains regenerative battery gravity recharge ore railway Fortescue Infinity Train 2025 2026 study", "coverage": "Modern downhill-loaded battery haulage", "limitations": "Company claims and trade press; no measured energy balance; Fortescue case-study page returned 404"}
+   ],
+   "evidence": [
+    {"claim_type": "history", "claim": "From 1836 all down trains were worked by gravity, with horses hauling the empties up; steam from 1863 allowed non-stop gravity workings.", "source_type": "retrospective", "url": "https://www.festipedia.org.uk/wiki/Gravity_Slate_Trains", "locator": "Old company gravity working"},
+    {"claim_type": "performance", "claim": "Well-oiled gravity trains could reach up to 40 miles per hour before the Light Railway Order.", "source_type": "retrospective", "url": "https://www.festipedia.org.uk/wiki/Gravity_Slate_Trains", "locator": "Old company gravity working"},
+    {"claim_type": "interruption", "claim": "Gravity trains operated until the passenger service was withdrawn at the start of the Second World War; demonstration runs have since been reintroduced.", "source_type": "retrospective", "url": "https://www.festipedia.org.uk/wiki/Gravity_Slate_Trains", "locator": "introduction"},
+    {"claim_type": "history", "claim": "The Ffestiniog railway began in 1836 with slate wagons using gravity downhill and horses uphill, and adapted to steam in the 1860s.", "source_type": "retrospective", "url": "https://www.llechi.cymru/sites/default/files/2021-09/Interpretation%20Strategy%20for%20Wales%20Slate%20_FINAL%20english2_email.pdf", "locator": "transport passage (catalog link)"},
+    {"claim_type": "current_activity", "claim": "Electrek reports that two Fortescue 14.5 MWh battery locomotives began operating in December 2025, intended to stay charged from regenerative braking on loaded downhill runs after an initial grid charge.", "source_type": "retrospective", "url": "https://electrek.co/2025/12/15/fortescue-infinity-train-electric-locomotive-never-needs-fuel-or-charging/", "locator": "article and 15 December 2025 update; trade press, performance stated as theoretical"}
+   ],
+   "scores": null
+  },
+  {
+   "id": "060",
+   "status": "Refuted",
+   "reason": "never lapsed: regenerative braking on electric railways, including steep mountain lines, has been in use from the 1910s to the present.",
+   "summary": "Mountain electrifications such as the Milwaukee Road returned downhill energy to the line from the 1910s. It remains routine today, for example on the Kiruna-Narvik ore line and on three-phase mountain railways in Switzerland.",
+   "open_question": "",
+   "revisit_trigger": "",
+   "catalog_link": "weak",
+   "searches": [
+    {"query": "regenerative braking mountain railway history Italian three-phase Milwaukee Road regeneration downhill percentage energy returned", "coverage": "Early and continuing use", "limitations": "One search only (below the rubric's two) before the budget ran out; remaining support from directly opened pages. Catalog link is a 1932 note mainly about tramway regeneration, abstract only"}
+   ],
+   "evidence": [
+    {"claim_type": "history", "claim": "The Milwaukee Road mountain electrification used regenerative braking from the 1910s, returning 40-60% of ascent energy on descents and about 12% of total locomotive energy.", "source_type": "retrospective", "url": "https://trainweb.us/milwhist/content/proud/page10.htm", "locator": "full page"},
+    {"claim_type": "history", "claim": "A 1932 note describes regenerative braking on trams and trains as lowering energy use and brake and tyre wear, at the price of larger, costlier motors.", "source_type": "primary", "url": "https://www.nature.com/articles/129864a0", "locator": "abstract only"},
+    {"claim_type": "history", "claim": "The Transcaucasus railway used regenerative braking from the early 1930s on the steep Surami Pass.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Regenerative_braking", "locator": "history section"},
+    {"claim_type": "current_activity", "claim": "Loaded ore trains from Riksgransen to Narvik use only a fifth of the power they regenerate, enough to take the empties back to the border.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Iron_Ore_Line", "locator": "operations section"},
+    {"claim_type": "current_activity", "claim": "Jungfraubahn, Gornergratbahn, Corcovado and La Rhune still use three-phase supply, a system that provides regenerative braking.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Three-phase_AC_railway_electrification", "locator": "regeneration and mountain-railway passages"}
+   ],
+   "scores": null
+  }
+ ]
+}

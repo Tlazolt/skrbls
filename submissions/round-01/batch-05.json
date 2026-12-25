@@ -1,0 +1,241 @@
+{"batch":"05","leads":[
+{
+ "id":"041",
+ "status":"Rediscovered",
+ "reason":"A traditional pit technique that was reintroduced and enlarged around 1980 in Yatenga has since spread widely. Others are already working on its main limit, digging labour, with a motorised auger.",
+ "summary":"Zai are planting pits dug into crusted soil to hold water and manure. An improved form emerged in northern Burkina Faso in the early 1980s and was taken up over large areas. What is open is whether motorised digging keeps the yield and pays for itself across farms and seasons.",
+ "open_question":"Across several seasons and farms, does auger-dug (Zainer) zai match hand-dug zai in grain yield and net return after fuel and equipment costs?",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"zai planting pits history Yatenga Burkina Faso revival 1980s Yacouba Sawadogo yield measured abandoned traditional practice","coverage":"History, revival, spread and headline yield claims.","limitations":"Mostly popular and NGO accounts; nothing read shows when or why the older practice lapsed."},
+  {"query":"zai pits labour constraint mechanized zai Delfino plough research 2024 2025 adoption","coverage":"Mechanisation options (Zainer auger, Delfino plough) and the labour limit.","limitations":"No peer-reviewed 2024-2025 adoption study of mechanised zai turned up."},
+  {"query":"Kaboré Reij zai emergence spreading improved traditional soil water conservation Burkina Faso abandoned 1950s wet period IFPRI discussion paper","coverage":"Found the IFPRI Discussion Paper 114 record and abstract.","limitations":"Full paper blocked (403); a lapse during the wetter 1950s was not confirmed by anything read."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"Improved traditional planting pits emerged in Burkina Faso in the early 1980s amid recurrent droughts and frequent harvest failures; farmers improved a local practice, supported by external intervention (Kaboré and Reij, IFPRI DP 114).","source_type":"retrospective","url":"https://ideas.repec.org/p/fpr/eptddp/114.html","locator":"abstract only"},
+  {"claim_type":"history","claim":"A widely published story, as the chapter calls it, has Yacouba Sawadogo experimenting with traditional zai around 1980, with bigger pits dug in the dry season and manure added; the technique has since been used to restore tens of thousands of hectares in Yatenga and elsewhere on the Central Plateau and in parts of Niger.","source_type":"retrospective","url":"https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf","locator":"p. 53"},
+  {"claim_type":"interruption","claim":"The record of the Oxfam-funded Agro-Forestry Project states that, with stone bunds, 'another traditional technique called zai was reintroduced'.","source_type":"primary","url":"https://www.fao.org/4/x5301e/x5301e04.htm","locator":"section 'Activities and techniques'"},
+  {"claim_type":"performance","claim":"Somyaga sorghum grain yields in kg/ha for 2016, 2017 and 2018: control 128, 54, 262; stone bunds 769, 612, 952; zai 1,384, 1,046, 1,489; half-moons 1,521, 1,312, 1,634 (Sawadogo and Serme 2020).","source_type":"retrospective","url":"https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf","locator":"p. 56, Table 1"},
+  {"claim_type":"contrary","claim":"Those figures do not isolate the effect of the pits: the note says '5 tonnes per hectare of organic matter were applied to all treatments except control plots'.","source_type":"inference","url":"https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf","locator":"p. 56, Table 1 note"},
+  {"claim_type":"cause","claim":"Stone bunds and planting pits need a large labour investment, so they are usually found where population density is high (30+ persons per km2).","source_type":"retrospective","url":"https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf","locator":"p. 57"},
+  {"claim_type":"changed_constraint","claim":"Working time is 330 h/ha for manual zai, 35 for mechanized zai and 61 for mechanized zai with the Zainer auger; yields are 1,413, 625 and 1,844 kg/ha and net margins 176,871, 56,025 and 263,548 FCFA/ha (citing Zongo et al. 2023, a Central Region study).","source_type":"retrospective","url":"https://ifdc.org/wp-content/uploads/2025/12/Zainer-English.pdf","locator":"factsheet, comparison table"},
+  {"claim_type":"current_activity","claim":"The Zainer is a component of the Soil Values Program, which trains Agricultural Equipment Use Cooperatives to provide it as a service with the NGO Practica.","source_type":"primary","url":"https://ifdc.org/wp-content/uploads/2025/12/Zainer-English.pdf","locator":"factsheet, 'Zainer scaling'"},
+  {"claim_type":"current_activity","claim":"An estimated 300,000 hectares on the Central Plateau have been restored to productivity with these techniques (Ouédraogo 2005).","source_type":"retrospective","url":"https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf","locator":"p. 53"}
+ ],
+ "scores":null
+},
+{
+ "id":"042",
+ "status":"Rediscovered",
+ "reason":"Simple stone lines had largely been forgotten until an Oxfam-funded project revived and improved them on the contour from the early 1980s. They are now widespread and studied, though long-term studies are still few.",
+ "summary":"Contour stone bunds are low lines of stone that slow runoff so that water and sediment stay on the field. Revived in Yatenga, Burkina Faso, they spread widely from the mid-1980s. Less is known about how much yield gain survives after many years, as bunds silt up.",
+ "open_question":"After ten or more years, how much yield gain remains on silted stone bunds that were maintained compared with those that were not?",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"contour stone bunds Sahel adoption history Yatenga Oxfam water levels tube 1980s yield increase","coverage":"Revival in Yatenga, the water-tube level and early yields.","limitations":"Catalog page (csaguide) failed the TLS handshake twice, so catalog_link is judged from its title only."},
+  {"query":"stone bunds Sahel abandonment maintenance labour long-term effect yields review 2020s Burkina Faso Niger","coverage":"Reviews of long-term performance and maintenance.","limitations":"No study comparing maintained with unmaintained old bunds turned up."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"'Traditionally simple stone lines had been used ... but this practice had largely been forgotten'; the Oxfam-funded project 'resurrected and improved' it along the contour, and contour stone bunds became its focus from 1982.","source_type":"primary","url":"https://www.fao.org/4/x5301e/x5301e04.htm","locator":"sections 'Approach and objectives' and 'Activities and techniques'"},
+  {"claim_type":"history","claim":"Around 1985 the approach shifted from soil bunds to contour stone bunds tested in the early 1980s; farmers were keen because they need less maintenance than soil bunds and gave better yields.","source_type":"retrospective","url":"https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf","locator":"p. 52"},
+  {"claim_type":"cause","claim":"In the 1962-1965 project in Yatenga, soil bunds built by machinery over 120,000 ha were not maintained and local farmers had not been involved.","source_type":"retrospective","url":"https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf","locator":"p. 52"},
+  {"claim_type":"performance","claim":"In a 1986 survey, a year of good rain, plots with stone bunds and zai averaged 972 kg/ha against 612 kg/ha untreated.","source_type":"primary","url":"https://www.fao.org/4/x5301e/x5301e04.htm","locator":"section 'Yields and benefits'"},
+  {"claim_type":"contrary","claim":"The same record says its yield data 'are not always of an acceptable scientific standard'.","source_type":"primary","url":"https://www.fao.org/4/x5301e/x5301e04.htm","locator":"section 'Yields and benefits'"},
+  {"claim_type":"performance","claim":"By the end of 1989 some 8,000 hectares in over 400 villages had been treated with stone bunds.","source_type":"primary","url":"https://www.fao.org/4/x5301e/x5301e04.htm","locator":"section 'Activities and techniques'"},
+  {"claim_type":"performance","claim":"Sorghum yield increases vary between 33% and 55% on Burkina Faso's Central Plateau, and millet yields rose by more than 40% up to 15 years after bunds were established in Niger.","source_type":"retrospective","url":"https://link.springer.com/article/10.1186/2048-7010-3-16","locator":"review text on stone bunds"},
+  {"claim_type":"contrary","claim":"Bunds silt up after several seasons, and what to do then 'is not yet satisfactorily answered', especially where stone is not available.","source_type":"primary","url":"https://www.fao.org/4/x5301e/x5301e04.htm","locator":"section 'Problems', maintenance"},
+  {"claim_type":"current_activity","claim":"In Ranawa village, image analysis shows the area under contour stone bunds rose from 11% in 1984 to 56% by 2019.","source_type":"primary","url":"https://www.unccd.int/sites/default/files/library/105_looseleaf_1-4-Belemvire.pdf","locator":"p. 54"},
+  {"claim_type":"current_activity","claim":"A 2022 review of West African Sahel research found relatively few long-term studies of stone bunds, half-moons and planting pits, with 80% of soil and water conservation studies lasting 3 years or less.","source_type":"retrospective","url":"https://link.springer.com/article/10.1007/s13593-022-00808-1","locator":"results and discussion passages on study duration"}
+ ],
+ "scores":null
+},
+{
+ "id":"043",
+ "status":"Inconclusive",
+ "reason":"The 1930s adoption and later erosion reductions are documented, but nothing accessible establishes how far contour strip cropping has declined since the 1992 inventory or why. The shared web search budget ran out before this could be pursued.",
+ "summary":"Contour strip cropping plants alternating bands of different crops across a slope, and the Soil Conservation Service promoted it from the 1930s. In the loess hills of the upper Mississippi it was still increasing in the 1982-1992 inventories. Whether it has since declined, and why, is open.",
+ "open_question":"Since 1992, has contour strip cropping acreage in the Driftless Area fallen, and is any fall tied to losing hay and small grains from rotations, to equipment width, or to no-till?",
+ "revisit_trigger":"",
+ "catalog_link":"weak",
+ "searches":[
+  {"query":"contour strip cropping 1930s Soil Erosion Service history effectiveness measured why farmers abandoned contour strips large machinery","coverage":"1930s history and measured effect.","limitations":"No dated evidence on abandonment in the accessible results."},
+  {"query":"contour strip cropping decline 2020s prairie strips precision conservation removal of contour strips Iowa Wisconsin study","coverage":"Modern Midwest conservation-strip research.","limitations":"Found prairie-strip research rather than data on contour-strip decline."},
+  {"query":"contour strips disappearing Driftless Area larger farm equipment removed strip cropping decline Wisconsin","coverage":"Driftless Area decline and equipment size.","limitations":"Nothing read gave an acreage trend or a documented cause."},
+  {"query":"GPS auto-steer contour farming large equipment strip cropping revival precision conservation study 2024 2025","coverage":"Whether guidance technology eases the operating constraint.","limitations":"One relevant 2018 study, seen as a search snippet. A further search on the decline itself was not run because the shared web search budget was used up."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"On the Southern Great Plains after the Soil Conservation Service was created in 1935, 'The three most often applied methods were contour plowing, listing, and strip cropping'.","source_type":"retrospective","url":"https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2026.1879741/full","locator":"section on SCS practices"},
+  {"claim_type":"contrary","claim":"The authors infer that listing on whole fields or with strip agriculture may have been an important and underappreciated factor in continued denudation on the Southern Great Plains.","source_type":"retrospective","url":"https://www.frontiersin.org/journals/earth-science/articles/10.3389/feart.2026.1879741/full","locator":"section on SCS practices"},
+  {"claim_type":"performance","claim":"Trimble and Lund found the average annual erosion rate per acre in 10 Coon Creek sub-basins fell by nearly 75 percent from 1934 to 1975, attributed to less woodland grazing, more meadow in rotations and conservation practices, 'especially contour stripcropping'.","source_type":"retrospective","url":"https://nrcs-prod.azureedge.us/sites/default/files/2022-09/Historical-Changes-In-Soil-Erosion_5.pdf","locator":"PDF page 38"},
+  {"claim_type":"contrary","claim":"In the report's study region (MLRA 105), the 1992 inventory had stripcropping and/or terraces on 1.3 million acres of cropland (130 thousand terraced), with stripcropping having increased since 1982 at a slightly lower rate than terracing's about 2 percent a year.","source_type":"primary","url":"https://nrcs-prod.azureedge.us/sites/default/files/2022-09/Historical-Changes-In-Soil-Erosion_5.pdf","locator":"PDF pages 66 and 68"},
+  {"claim_type":"interruption","claim":"A 1995 repeat photo of an Iowa farm that was contour stripcropped in 1944 is captioned 'Stripcropping is no longer practiced but contour farming is still used with conservation tillage'.","source_type":"primary","url":"https://nrcs-prod.azureedge.us/sites/default/files/2022-09/Historical-Changes-In-Soil-Erosion_5.pdf","locator":"PDF page 72"},
+  {"claim_type":"changed_constraint","claim":"A 2018 study reports that GIS-designed automated GNSS guidance on contoured and terraced fields in the Texas High Plains can meet operational and soil and water conservation needs.","source_type":"primary","url":"https://doaj.org/article/d7c2be0395ca4d858ec4f7188784ece1","locator":"search snippet only"},
+  {"claim_type":"current_activity","claim":"Prairie strips on 10 percent of a crop field can reduce soil leaving the field by 90 percent and have been a conservation reserve practice (CP-43) as of 2018; the page does not describe contour strip cropping.","source_type":"retrospective","url":"https://research.fs.usda.gov/nrs/projects/strips","locator":"'Key Findings' and programme text"}
+ ],
+ "scores":null
+},
+{
+ "id":"044",
+ "status":"Rediscovered",
+ "reason":"Most of the wide-row 1930s field shelterbelts have been removed. Researchers are already reassessing whether windbreaks still pay under no-till and modern crops.",
+ "summary":"The Prairie States Forestry Project planted shelterbelts across the Great Plains from 1935 to 1942 against wind erosion. Many were later removed or narrowed to make room for centre-pivot irrigation, field consolidation and larger equipment. Recent farm data show yield gains in many but not all crop-years, so when a belt pays is still open.",
+ "open_question":"Do one- or two-row belts laid out around centre-pivot fields raise whole-field net return compared with no belt, across more states, tillage systems and dry years than the 2018 study covered?",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"Great Plains shelterbelt removal center pivot irrigation aging windbreaks GAO 1975 why farmers removing shelterbelts Prairie States Forestry Project","coverage":"Planting history, removal and reasons.","limitations":"The 1975 GAO report page was blocked (403)."},
+  {"query":"shelterbelt renovation 2024 2025 Great Plains windbreak loss crop yield effect study Prairie States Forestry Project legacy remote sensing","coverage":"Current yield and mapping research.","limitations":"Yield evidence read from a 2018 Kansas-Nebraska study; no whole-field economic trial of belts around pivots turned up."},
+  {"query":"GAO 1975 \"shelter cropland\" removal of trees Great Plains shelterbelts report Comptroller General","coverage":"Confirmed the GAO report title and date.","limitations":"Report text not readable (403)."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"Between 1935 and 1942 the project produced nearly 19,000 miles of shelterbelts on 33,000 farms.","source_type":"retrospective","url":"https://news.unl.edu/article/fdr-s-great-wall-of-trees-continues-to-provide-lessons","locator":"article body"},
+  {"claim_type":"interruption","claim":"Most of the wide-row field shelterbelts have been removed to make way for center-pivot irrigation systems or field consolidation; some were replaced with single or double-row windbreaks.","source_type":"retrospective","url":"https://plainshumanities.unl.edu/encyclopedia/doc/egp.pe.055.html","locator":"encyclopedia entry"},
+  {"claim_type":"performance","claim":"Field shelterbelts increase crop production on sheltered fields by an average of 12 to 15 percent.","source_type":"retrospective","url":"https://plainshumanities.unl.edu/encyclopedia/doc/egp.pe.055.html","locator":"encyclopedia entry"},
+  {"claim_type":"cause","claim":"Removal is linked to center-pivot design, high commodity and land prices, pressure from ag lenders, and irrigation and federal crop insurance easing drought risk; in Nebraska 57 percent of the original plantings have been cut back or lost.","source_type":"retrospective","url":"https://www.circleofblue.org/2017/world/uprooting-fdrs-great-wall-trees/","locator":"article body"},
+  {"claim_type":"history","claim":"A GAO report dated June 20, 1975 was titled 'Action Needed To Discourage Removal of Trees That Shelter Cropland in the Great Plains'.","source_type":"primary","url":"https://www.gao.gov/products/RED-75-375","locator":"search snippet only"},
+  {"claim_type":"performance","claim":"In Kansas and Nebraska no-till yield-monitor data, 60 of 101 crop/years differed significantly and 38 of those 60 were increases; soybeans rose significantly 46% of the time (16% average) and wheat 30% of the time (10% average).","source_type":"primary","url":"https://link.springer.com/article/10.1007/s10457-018-0270-2","locator":"abstract and results"},
+  {"claim_type":"contrary","claim":"Of the 38 crop-years with a yield increase, 20 (53%) made up for the windbreak footprint: 71% for north and narrow windbreaks and 38% for south and wider ones.","source_type":"primary","url":"https://link.springer.com/article/10.1007/s10457-018-0270-2","locator":"results and conclusions"},
+  {"claim_type":"current_activity","claim":"The study authors recommend more data across windbreak widths, counties and states to broaden the tillage regimes, soil types and climate represented.","source_type":"primary","url":"https://link.springer.com/article/10.1007/s10457-018-0270-2","locator":"conclusions"},
+  {"claim_type":"current_activity","claim":"University of Nebraska-linked researchers were using aerial photography and digital maps to track how many of the project's shelterbelts remain.","source_type":"retrospective","url":"https://news.unl.edu/article/fdr-s-great-wall-of-trees-continues-to-provide-lessons","locator":"article body"}
+ ],
+ "scores":null
+},
+{
+ "id":"045",
+ "status":"Rediscovered",
+ "reason":"Raised fields fell out of use centuries ago, were revived by projects in the 1980s and then often abandoned again. Communities and NGOs are rehabilitating some of them now.",
+ "summary":"Waru waru are raised planting platforms separated by water canals around Lake Titicaca. Experiments and projects in the 1980s reported much higher tuber yields and rehabilitated 500 to 1,500 hectares, but many fields were later left for labour, livestock and funding reasons. Whether they pay without outside support is open.",
+ "open_question":"With building and upkeep labour costed and no outside incentives, do raised fields give a higher multi-year net return than flat plots, including frost and flood years?",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"waru waru raised fields Titicaca rehabilitation 1980s Erickson yields frost measured why farmers abandoned after project","coverage":"History, 1980s rehabilitation and reasons for abandonment.","limitations":"Catalog page (OAS) blocked (403), so catalog_link is judged from its title."},
+  {"query":"suka kollus raised field agriculture revival failure labor costs reassessment 2020s study Puno Bolivia","coverage":"Later reassessments of cost and adoption.","limitations":"IRD paper needed a VPN and SciELO was blocked; no controlled recent net-return comparison was read."},
+  {"query":"waru waru Puno 2024 recuperación camellones cambio climático abandono mano de obra estudio","coverage":"Current Spanish-language activity.","limitations":"Found project news, not measured results."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"Raised field agriculture fell into disuse around 1100 AD; Erickson estimated raised fields cover more than 120,000 hectares of the Titicaca basin, most not in use.","source_type":"retrospective","url":"https://openknowledge.worldbank.org/bitstreams/5bf4939b-47b9-50ab-b330-edba6ce9b1eb/download","locator":"IK Notes 99, pp. 1-2"},
+  {"claim_type":"history","claim":"After 1981-1987 experiments with farmers, several hundred Quechua and Aymara communities rehabilitated between 500 and 1,500 hectares of raised fields before 1990.","source_type":"retrospective","url":"https://openknowledge.worldbank.org/bitstreams/5bf4939b-47b9-50ab-b330-edba6ce9b1eb/download","locator":"IK Notes 99"},
+  {"claim_type":"performance","claim":"Quoting a UNESCO database, yields of potatoes and other Andean tubers were '50% to 100% higher', with a 7% annual average increase in profits after maintenance costs.","source_type":"retrospective","url":"https://openknowledge.worldbank.org/bitstreams/5bf4939b-47b9-50ab-b330-edba6ce9b1eb/download","locator":"IK Notes 99, p. 2"},
+  {"claim_type":"cause","claim":"Abandonment is attributed (citing Erickson) to competing labour demands and migration, fallow cycles, livestock competition, political instability and irregular NGO funding, reasons independent of the technique's effectiveness.","source_type":"retrospective","url":"https://openknowledge.worldbank.org/bitstreams/5bf4939b-47b9-50ab-b330-edba6ce9b1eb/download","locator":"IK Notes 99, list of reasons"},
+  {"claim_type":"cause","claim":"CARE and PIWA projects were subsidised, leaving farmers dependent on development organisations to finance raised-field work, and both stopped managing rehabilitation in Puno largely for lack of continued funding.","source_type":"retrospective","url":"https://openknowledge.worldbank.org/bitstreams/5bf4939b-47b9-50ab-b330-edba6ce9b1eb/download","locator":"IK Notes 99, section on NGO participation"},
+  {"claim_type":"contrary","claim":"Many apparently abandoned fields might be in fallow; benefits outweighed CARE's costs in 1999-2000, but the investment in CARE's staff participation did not give an impressive cost/benefit outcome.","source_type":"retrospective","url":"https://openknowledge.worldbank.org/bitstreams/5bf4939b-47b9-50ab-b330-edba6ce9b1eb/download","locator":"IK Notes 99, cost-benefit passage"},
+  {"claim_type":"current_activity","claim":"World Monuments Fund Perú, with the Asociación Aymara Suma Yapu and four communities in Ácora, recovered five waru waru, more than 12 hectares, and more than 50 potato varieties in the 2025-2026 season.","source_type":"primary","url":"https://caretas.pe/nacional/waru-waru-la-tecnologia-ancestral-de-puno-que-vuelve-a-florecer/","locator":"article of 31 August 2026"}
+ ],
+ "scores":null
+},
+{
+ "id":"046",
+ "status":"Rediscovered",
+ "reason":"Rammed earth became uncommon in the developed world, and a revival with standards and research is already under way. In some places it never stopped.",
+ "summary":"Rammed earth builds walls by compacting moist earth in layers between temporary forms. In the United States it stayed marginal and went out of fashion with post-war mass housing. It now has an ASTM guide and an active research literature.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"weak",
+ "searches":[
+  {"query":"rammed earth construction decline 19th 20th century revival history David Easton USDA rammed earth research 1920s 1940s tests","coverage":"Decline, US federal experiments and revival.","limitations":"History read mainly from US theses; little on other industrialised countries."},
+  {"query":"rammed earth building code barriers 2024 2025 stabilized rammed earth research houses adoption ASTM E2392 IRC appendix","coverage":"Current standards and code position.","limitations":"Catalog page (ScienceDirect) blocked (403), so catalog_link is judged from its title; the New Mexico code page was also blocked."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"Rammed earth had minimal success in the United States, with prominence in the Jeffersonian era, the Great Depression and the late 1970s to early 1980s, and was never a mainstream technique.","source_type":"retrospective","url":"https://scholarsbank.uoregon.edu/server/api/core/bitstreams/aa4aad90-f30e-4b0f-adc6-6afd5729ba35/content","locator":"thesis introduction"},
+  {"claim_type":"cause","claim":"It went out of fashion in the mid-1950s as mass construction of single-family homes became the norm: 'Labor became expensive and materials cheap. This precluded the use of rammed earth.'","source_type":"retrospective","url":"https://scholarsbank.uoregon.edu/server/api/core/bitstreams/aa4aad90-f30e-4b0f-adc6-6afd5729ba35/content","locator":"thesis history section"},
+  {"claim_type":"history","claim":"The Resettlement Administration built seven rammed earth homes at Gardendale, Alabama; a true federal rammed earth initiative never fully developed.","source_type":"retrospective","url":"https://drum.lib.umd.edu/bitstream/handle/1903/10740/Carpenter_DRUM.pdf;sequence=1","locator":"abstract only"},
+  {"claim_type":"history","claim":"Earthen techniques including pisé are still practised in many modern-day communities, but earth-walled buildings became uncommon in the developed world.","source_type":"retrospective","url":"https://mdpi.com/2075-5309/12/6/748","locator":"introduction"},
+  {"claim_type":"performance","claim":"On pisé walls at Albury, New South Wales, water-repellent sealants trapped falling damp and accelerated decay; external rammed earth walls need well-proportioned overhanging eaves.","source_type":"primary","url":"https://mdpi.com/2075-5309/12/6/748","locator":"abstract only"},
+  {"claim_type":"current_activity","claim":"ASTM E2392/E2392M-24 states that earthen systems 'have fallen into disfavor in parts of the world where they were once commonly used. At the same time, earthen construction is experiencing a revival in the industrialized world'.","source_type":"primary","url":"https://store.astm.org/e2392_e2392m-24.html","locator":"section 5.1 as shown on the store page"},
+  {"claim_type":"current_activity","claim":"New Mexico's earthen building code covers rammed earth, with exterior walls of minimum 18 inches and a maximum of two stories.","source_type":"primary","url":"https://www.srca.nm.gov/parts/title14/14.007.0004.html","locator":"search snippet only"}
+ ],
+ "scores":null
+},
+{
+ "id":"047",
+ "status":"Refuted",
+ "reason":"never lapsed: alkali-activated binders were developed continuously from Purdon and Soviet work through Davidovits to a large present-day research and commercial field.",
+ "summary":"Geopolymer or alkali-activated cement hardens by treating slag, ash or clay with alkalis instead of using Portland cement clinker. It has been worked on since at least 1940 and is in commercial use in places. Activator cost, standards and material supply still limit it.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"weak",
+ "searches":[
+  {"query":"geopolymer cement history Davidovits Pyrament Lone Star 1980s why not adopted alkali-activated Glukhovsky Purdon history","coverage":"Origins and early commercial attempts.","limitations":"Catalog link is a YouTube keynote by Davidovits; only its title and description could be read."},
+  {"query":"geopolymer alkali-activated concrete commercial use 2025 standards barriers adoption Earth Friendly Concrete PAS 8820 market","coverage":"Present commercial use and barriers.","limitations":"Barriers and uptake taken from a 2025 review; market size not assessed."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"Purdon published in 1940 and made 'Purdocement' commercially; it never reached full economic viability and the company was liquidated in 1957, though some 1950s structures still exist.","source_type":"retrospective","url":"https://eprints.whiterose.ac.uk/86435/11/Milestones.pdf","locator":"sections 1-2"},
+  {"claim_type":"history","claim":"For several decades afterwards the main developments were in Kiev under Glukhovsky and later Krivenko, whose materials were used in a wide range of applications with very good performance over decades.","source_type":"retrospective","url":"https://eprints.whiterose.ac.uk/86435/11/Milestones.pdf","locator":"section 1"},
+  {"claim_type":"current_activity","claim":"Research expanded in the 1980s and 1990s and the field is now highly active, including commercial deployment and national and international standardisation.","source_type":"retrospective","url":"https://eprints.whiterose.ac.uk/86435/11/Milestones.pdf","locator":"section 1"},
+  {"claim_type":"current_activity","claim":"Several infrastructure projects in Australia have adopted geopolymer concrete, particularly for roads and bridges.","source_type":"retrospective","url":"https://link.springer.com/article/10.1007/s44290-025-00281-1","locator":"review text before the conclusions"},
+  {"claim_type":"cause","claim":"Wider adoption is held back by costly alkaline activators, a lack of standardised codes, material variability and limited awareness and regulatory support.","source_type":"retrospective","url":"https://link.springer.com/article/10.1007/s44290-025-00281-1","locator":"section 11, 'Limitations'"},
+  {"claim_type":"contrary","claim":"Supply of blast furnace slag, a precursor, is likely to be a problem because it is almost fully utilised in most parts of the world.","source_type":"retrospective","url":"https://eprints.whiterose.ac.uk/86435/11/Milestones.pdf","locator":"passage on precursor supply"}
+ ],
+ "scores":null
+},
+{
+ "id":"048",
+ "status":"Rediscovered",
+ "reason":"The recipe was lost and research groups and a company are now pursuing its durability and self-healing features. The popular claim that it is stronger than modern concrete is wrong for compressive strength.",
+ "summary":"Roman harbour concrete used volcanic ash and lime set in seawater, and new minerals kept growing inside it. It has less compressive strength than typical Portland cement concrete, but its durability has prompted current research. Reproducing the marine behaviour with other materials is still open.",
+ "open_question":"Can a lime and volcanic-ash seawater mix made from non-Italian materials grow the reinforcing Al-tobermorite at ambient temperature within a practical test period?",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"Roman marine concrete Al-tobermorite ROMACONS Brandon Oleson Jackson strength durability findings","coverage":"Mineral findings and history.","limitations":"Catalog page (ScienceDirect) blocked (403), so catalog_link is judged from its title."},
+  {"query":"Roman-inspired marine concrete 2025 research startup DMAT lime clasts self-healing seawater concrete commercial trial pozzolan","coverage":"Current development and products.","limitations":"Commercial claims come from an institutional news article about the company; no independent marine trial was read."},
+  {"query":"Roman marine concrete compressive strength MPa compared with modern Portland concrete low strength Portus Cosanus Jackson measurements","coverage":"Strength measurements.","limitations":"Measured values come from one study of mortar-dominated Cosa samples."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"Drill cores collected by the ROMACONS project show Al-tobermorite and phillipsite that grew as seawater percolated through the concrete and dissolved components of the volcanic ash.","source_type":"retrospective","url":"https://unews.utah.edu/articles/roman-concrete/","locator":"article body"},
+  {"claim_type":"interruption","claim":"Marie Jackson says 'The recipe was completely lost' and was working on a replacement recipe using materials from the western U.S.","source_type":"retrospective","url":"https://unews.utah.edu/articles/roman-concrete/","locator":"article body"},
+  {"claim_type":"performance","claim":"Mortar-dominated samples from Cosa under triaxial compression (radial pressure 3 MPa) showed rapid stress drops at deviatoric stresses of 2.3-2.9 MPa and axial strains over 9%, with porosities of 46.3% and 51.4%.","source_type":"primary","url":"https://arxiv.org/pdf/2001.10974","locator":"results section"},
+  {"claim_type":"contrary","claim":"Roman concrete 'features less compressive strength than typical Portland cement', so it is unlikely to become widespread but could be useful in particular contexts.","source_type":"retrospective","url":"https://unews.utah.edu/articles/roman-concrete/","locator":"article body"},
+  {"claim_type":"current_activity","claim":"Dmat, co-founded by Admir Masic in 2021, makes lime-clast-based self-healing concrete technology, and its repair mortar has been used on the N13 motorway in Switzerland.","source_type":"primary","url":"https://news.mit.edu/2026/startup-dmat-brings-ancient-roman-concrete-technology-0819","locator":"article of 19 August 2026"},
+  {"claim_type":"performance","claim":"Company claim, not marine and not independently checked here: the additive 'increases the lifespan of concrete structures by 50 percent and reduces CO2 emissions to 40 percent of traditional concrete'.","source_type":"retrospective","url":"https://news.mit.edu/2026/startup-dmat-brings-ancient-roman-concrete-technology-0819","locator":"article of 19 August 2026"}
+ ],
+ "scores":null
+},
+{
+ "id":"049",
+ "status":"Rediscovered",
+ "reason":"Baled-hay building faded after about 1940 and has been revived as straw-bale construction, which now has a model-code appendix.",
+ "summary":"Settlers in the Nebraska Sandhills built load-bearing walls from stacked bales from about 1900 to 1940. Cheap mass-produced materials are given as the reason it faded. A revival from the 1970s has passed the original in scale and has an International Residential Code appendix.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"Nebraska baled hay houses Sandhills history why stopped 1940s straw bale revival 1980s Welsch load-bearing","coverage":"Original period and revival.","limitations":"Catalog page (history.nebraska.gov) returned a Cloudflare 403, so catalog_link is judged from its title."},
+  {"query":"straw bale construction 2024 2025 IRC appendix AS code adoption prefabricated straw panels research load-bearing Nebraska style performance","coverage":"Current code status and research.","limitations":"Code status taken from a state code-change proposal, not the IRC text."},
+  {"query":"baled hay construction ended 1940s Nebraska reason lumber available after World War II hay houses stopped being built","coverage":"Why the original building stopped.","limitations":"Only an informal web page gave a cause."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"The historic period dates from about 1900 to 1940, centred in the Nebraska Sandhills; one century-old dwelling still stands west of Alliance.","source_type":"retrospective","url":"https://plainshumanities.unl.edu/encyclopedia/doc/egp.arc.003.html","locator":"encyclopedia entry"},
+  {"claim_type":"current_activity","claim":"The contemporary resurgence has surpassed the original in numerical and spatial significance, and structural 'Nebraska style' bale walls enjoy renewed popularity.","source_type":"retrospective","url":"https://plainshumanities.unl.edu/encyclopedia/doc/egp.arc.003.html","locator":"encyclopedia entry"},
+  {"claim_type":"cause","claim":"Straw bale construction declined after the 1940s 'due to greater availability of massproduced, low cost building materials' (informal web page, weak source).","source_type":"retrospective","url":"https://sites.google.com/a/goodplanet.com/straw-hollow/home/a-history-of-straw-bale-building","locator":"history page"},
+  {"claim_type":"current_activity","claim":"The IRC strawbale appendix (now BJ) was approved by the ICC in 2013 and included in the 2015 IRC, covering load-bearing and non-load-bearing walls; the 2025 proposal says Minnesota has not adopted it.","source_type":"primary","url":"https://dli.mn.gov/sites/default/files/pdf/TAG-residential-040825-handouts2.pdf","locator":"2025 code change proposal for Appendix BJ"},
+  {"claim_type":"current_activity","claim":"Strawbale buildings number over a thousand in California alone and exist in over 55 countries.","source_type":"retrospective","url":"https://dli.mn.gov/sites/default/files/pdf/TAG-residential-040825-handouts2.pdf","locator":"proposal supporting statement"}
+ ],
+ "scores":null
+},
+{
+ "id":"050",
+ "status":"Rediscovered",
+ "reason":"Lime-based mortars lost mainstream ground to Portland cement from the late 19th century and have been revived for conservation, where a RILEM committee has reassessed them.",
+ "summary":"Lime mortars, with or without pozzolans, were used long before Portland cement, which sets faster and stronger and shortens construction. Damage from incompatible repairs renewed interest, and lime-based mortars are now accepted for restoration. Slow curing and some durability behaviour remain poorly understood.",
+ "open_question":"Does competition between hydration and carbonation lower lime-pozzolan mortar strength under realistic curing, and what test predicts damage under continuously dry conditions?",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"history of lime pozzolan mortars decline Portland cement 19th century revival restoration RILEM TC 277 review","coverage":"History and the RILEM review.","limitations":"Historical cause taken from a conservation institute summary that concerns lime mortars generally."},
+  {"query":"lime-pozzolan binders 2025 low-carbon cement research LC3 lime calcined clay mortar new construction slow setting barrier India surkhi","coverage":"Interest for new construction.","limitations":"Nothing read established a revival for new building."}
+ ],
+ "evidence":[
+  {"claim_type":"cause","claim":"Ordinary Portland cement, used since the end of the 19th century, gives mortars that are faster setting, stronger and stiffer, shortening construction time and reducing wall thickness; lime remains in use around the world.","source_type":"retrospective","url":"https://www.getty.edu/projects/lime-mortars-plasters/","locator":"project background"},
+  {"claim_type":"history","claim":"Damage to original lime mortars from misuse of modern materials led to a search for compatible conservation materials and a revival of traditional lime technology, about which scientific knowledge was lacking.","source_type":"retrospective","url":"https://www.getty.edu/projects/lime-mortars-plasters/","locator":"project background"},
+  {"claim_type":"current_activity","claim":"RILEM TC 277-LHS reported in 2022 that 'the basic appropriateness of lime-based mortars for restoration is undisputed'.","source_type":"retrospective","url":"https://link.springer.com/article/10.1617/s11527-022-02052-1","locator":"conclusions"},
+  {"claim_type":"contrary","claim":"Strength develops slowly, with risks such as frost damage and lime leaching, and lime-pozzolan and natural hydraulic lime mortars need a longer period of moist curing.","source_type":"retrospective","url":"https://link.springer.com/article/10.1617/s11527-022-02052-1","locator":"conclusions"},
+  {"claim_type":"contrary","claim":"Competition between hydration and carbonation may impair lime-pozzolan mortar strength, and knowledge of how much this matters is still insufficient.","source_type":"retrospective","url":"https://link.springer.com/article/10.1617/s11527-022-02052-1","locator":"conclusions"},
+  {"claim_type":"contrary","claim":"Continuous dry conditions may significantly harm the durability of lime-pozzolan mortars, and there is 'still no adequate test' to judge and predict this.","source_type":"retrospective","url":"https://link.springer.com/article/10.1617/s11527-022-02052-1","locator":"conclusions"}
+ ],
+ "scores":null
+}
+]}

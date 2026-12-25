@@ -1,0 +1,224 @@
+{"batch":"09","leads":[
+{
+ "id":"081",
+ "status":"Refuted",
+ "reason":"never lapsed: electroforming of printing plates carried on in intaglio security printing (documented in 1990 and 2022). Only the letterpress electrotype duplicate was bypassed, along with letterpress itself, and nothing read shows that has reversed.",
+ "summary":"Electrotyping made copper duplicates of printing plates from the early 1840s and was bypassed in general printing by offset in the late 20th century. Nickel electroforming of intaglio plates continued, although direct laser engraving of steel now competes with it. No capability to revive was identified.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"electrotype printing plates history decline replaced by photopolymer and offset lithography","coverage":"Rise and decline of electrotype plates","limitations":"Standard mode, US-only, first results page; nothing dated on photopolymer adoption"},
+  {"query":"electroformed nickel intaglio printing plates banknote production today","coverage":"Intaglio platemaking patents, SPIE papers, vendor page","limitations":"No current market split between electroformed and direct-engraved plates"},
+  {"query":"galvanography electrotyped printing plates Vienna 1840s State Printing Office physicochemical characterization heritage","coverage":"Heritage studies of 1840s Vienna electroforms","limitations":"German-language archives not searched"},
+  {"query":"electroforming current industrial uses stampers rotary screens holographic shims solar metallization stencils printing","coverage":"Current electroforming applications","limitations":"Nothing on solar metallization or stencils"}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"Electrotyping was applied to reproducing printing plates shortly after its 1838 invention, and a Vienna laboratory was producing high-quality plates at the beginning of the 1840s.","source_type":"retrospective","url":"https://www.sciencedirect.com/science/article/abs/pii/S0026265X19319976","locator":"abstract and introduction preview; full text paywalled"},
+  {"claim_type":"performance","claim":"Printing from a duplicate spared the engraved original from wear and the duplicate was harder-wearing than the rolled-copper engraving, so print numbers could in theory be extended indefinitely. No measured print counts are given.","source_type":"retrospective","url":"https://www.sciencedirect.com/science/article/abs/pii/S0026265X19319976","locator":"introduction preview"},
+  {"claim_type":"interruption","claim":"By the late 20th century, after more than a century of widespread use for preparing plates, electrotyping and stereotyping had been bypassed by offset printing and new platemaking techniques.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Electrotyping","locator":"history section"},
+  {"claim_type":"cause","claim":"Offset printing supplanted letterpress in most plants, and offset plates are made with light-sensitive coatings, so electrotyping is not used for them.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Electrotyping","locator":"history section"},
+  {"claim_type":"history","claim":"A US patent granted in 1990 states that intaglio print elements for banknote paper are made by electroforming, generally in nickel with a final chromium layer.","source_type":"primary","url":"https://patents.google.com/patent/US4947016A/en","locator":"background of the description"},
+  {"claim_type":"current_activity","claim":"Jura and OeBS laser-engraved plates, announced in 2022, can serve as masters from which nickel printing plates are electroformed (the traditional galvanic process).","source_type":"primary","url":"https://jura.hu/2632/","locator":"full page"},
+  {"claim_type":"contrary","claim":"The same system can also print directly from the laser-engraved steel plate, with no electroforming step.","source_type":"primary","url":"https://jura.hu/2632/","locator":"full page"},
+  {"claim_type":"current_activity","claim":"Electroforming is used for vinyl record and CD/DVD stampers and has taken on new importance for micro- and nano-scale devices and precision moulds.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Electroforming","locator":"introduction"}
+ ],
+ "scores":null
+},
+{
+ "id":"082",
+ "status":"Rediscovered",
+ "reason":"The 1967 concept stayed on paper while no machine could carry it out; with CNC and robots incremental sheet forming is now an actively researched process.",
+ "summary":"Leszak patented dieless incremental forming of a rotating sheet (filed 1964, granted 1967), and no machine able to carry out such processes was made until much later. It is now studied widely and applied to prototypes and small series. Accuracy, springback and thinning still limit volume production and are being worked on.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"history of incremental sheet forming Leszak 1967 dieless forming patent review Emmens van den Boogaard","coverage":"Patent and history reviews","limitations":"Emmens et al. 2010 history review not read (repository returned 403)"},
+  {"query":"single point incremental forming industrial applications review 2025","coverage":"Recent state-of-the-art reviews","limitations":"No 2025 review on industrial uptake surfaced; production adoption not quantified"}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"Leszak filed 'Apparatus and process for incremental dieless forming' on 10 August 1964; US 3,342,051 was granted on 19 September 1967.","source_type":"primary","url":"https://patents.google.com/patent/US3342051A/en","locator":"bibliographic data"},
+  {"claim_type":"interruption","claim":"In 1967-1989 only ideas were developed and no machines were made that could carry out the procedure.","source_type":"retrospective","url":"https://www.mdpi.com/2071-1050/17/6/2562","locator":"section 2.1"},
+  {"claim_type":"contrary","claim":"The same review says Leszak's process cannot be considered true incremental sheet forming and treats Mason (1978) as the real origin.","source_type":"retrospective","url":"https://www.mdpi.com/2071-1050/17/6/2562","locator":"section 2.1"},
+  {"claim_type":"cause","claim":"Application of CNC machines is named as a prerequisite for this line of development.","source_type":"retrospective","url":"https://www.mdpi.com/2071-1050/17/6/2562","locator":"section 2"},
+  {"claim_type":"changed_constraint","claim":"CNC made it possible to form more accurate and complex workpieces from the 1990s, and Japanese carmakers patented process variants.","source_type":"retrospective","url":"https://www.mdpi.com/2071-1050/17/6/2562","locator":"section 2.2"},
+  {"claim_type":"current_activity","claim":"A 2024 review reports uses in automotive, aerospace, medical and construction work, chiefly prototypes and small series, on CNC machines or industrial robots.","source_type":"retrospective","url":"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11642863/","locator":"abstract and equipment section"},
+  {"claim_type":"contrary","claim":"Dimensional accuracy, surface quality, thinning and springback remain challenges to high-volume use.","source_type":"retrospective","url":"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11642863/","locator":"conclusions"}
+ ],
+ "scores":null
+},
+{
+ "id":"083",
+ "status":"Refuted",
+ "reason":"never lapsed: patented in the 1950s, produced at tens of thousands of tons in the 1990s, and still in production and research (a US plant reported new automotive volume in November 2025).",
+ "summary":"Shroyer patented a cavityless mould built around a foam pattern that is consumed as metal is poured, the basis of today's lost foam casting. It became an industrial process and is still run commercially. What is open is ordinary process development, such as surface defects and pattern materials.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"weak",
+ "searches":[
+  {"query":"Shroyer 1958 patent full mold process history of lost foam casting","coverage":"Patent and origin accounts","limitations":"Origin accounts conflict; 1960s German full-mould use seen only in the search summary and not used"},
+  {"query":"lost foam casting current industrial production engine blocks cylinder heads foundry 2025","coverage":"Current producers, programme reports, market summaries","limitations":"No complete list of current producers; paid market reports not used"}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"H. F. Shroyer filed 'Cavityless casting mold and method of making same' on 26 April 1956; US 2,830,343 issued on 15 April 1958.","source_type":"primary","url":"https://patents.google.com/patent/US2830343A/en","locator":"bibliographic data"},
+  {"claim_type":"history","claim":"Interest in the method rose significantly in the late 1980s, when CNC machining and laser cutting gave more accurate foam patterns.","source_type":"retrospective","url":"https://www.mdpi.com/2075-4701/10/8/1022","locator":"introduction"},
+  {"claim_type":"history","claim":"A DOE programme sheet estimates lost foam aluminium castings at 40,000 tons in 1994 and 50,000 tons in 1997, and iron castings at 20,000 and 40,000 tons.","source_type":"primary","url":"https://www1.eere.energy.gov/manufacturing/resources/metalcasting/pdfs/uab_lostfoam.pdf","locator":"fact sheet dated December 2000, full"},
+  {"claim_type":"current_activity","claim":"BRP US's lost foam plant in Spruce Pine, operating since 1986, makes mid- to high-volume aluminium parts and was ramping up for an automotive customer, with 14,500 parts per month due from December 2025.","source_type":"primary","url":"https://www.castingsource.com/node/1792","locator":"full article, 12 November 2025"},
+  {"claim_type":"current_activity","claim":"A 2024 study tests 3D-printed PLA foam patterns for lost foam casting of A356 aluminium.","source_type":"primary","url":"https://torontomu.ca/content/dam/frames/publications/Fedorov_et_al_2024.pdf","locator":"abstract and introduction"},
+  {"claim_type":"contrary","claim":"Another account credits the sculptor Armand Vaillancourt with inventing lost foam casting in the early 1950s, so attribution to Shroyer alone is disputed.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Lost-foam_casting","locator":"history section"}
+ ],
+ "scores":null
+},
+{
+ "id":"084",
+ "status":"Refuted",
+ "reason":"never lapsed: rotary friction welding has been in industrial use since the 1960s and is widely used now; the linear variant, which did stall, is already in aero-engine production.",
+ "summary":"Friction heating was patented for joining tubes in 1891 and became a production welding process after Soviet work from 1956. Rotary welding is routine and linear welding is used for titanium bladed disks, where machine cost keeps it niche. No lapsed capability was identified.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"weak",
+ "searches":[
+  {"query":"friction welding history Bevington 1891 patent Chudikov 1956 rotary friction welding industrial adoption","coverage":"Origins and industrial adoption","limitations":"Soviet primary records not searched; adoption dates rest on later accounts"},
+  {"query":"linear friction welding blisk production aero engines current use","coverage":"Current linear friction welding use","limitations":"No current count of engine programmes"}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"Bevington's 1891 US patent used friction heating to form and join tubes.","source_type":"retrospective","url":"https://www.twi-global.com/technical-knowledge/published-papers/friction-based-technologies-for-joining-and-processing-september-2001","locator":"historical note and reference 5"},
+  {"claim_type":"history","claim":"Chudikov proposed commercial rotary friction welding in 1956, the process spread to the United States in 1960, and inertia friction welding followed in 1962.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Rotary_friction_welding","locator":"history section"},
+  {"claim_type":"current_activity","claim":"Rotary friction welding is widely implemented across manufacturing, including gas turbine and automotive parts.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Rotary_friction_welding","locator":"applications section"},
+  {"claim_type":"cause","claim":"Linear friction welding was patented in 1929 but was still described as very doubtful in the 1960s because linear reciprocation was hard to generate.","source_type":"retrospective","url":"https://www.twi-global.com/technical-knowledge/published-papers/solid-state-joining-of-metals-by-linear-friction-welding-a-literature-review","locator":"introduction"},
+  {"claim_type":"current_activity","claim":"In a review published in 2010/11, aero-engine blisks were the only major commercial use of linear friction welding, with high capital cost confining it to niche applications.","source_type":"retrospective","url":"https://www.twi-global.com/technical-knowledge/published-papers/solid-state-joining-of-metals-by-linear-friction-welding-a-literature-review","locator":"introduction and conclusions"},
+  {"claim_type":"current_activity","claim":"TWI describes linear friction welding as an established niche technology used by leading gas turbine makers to fabricate blisks.","source_type":"retrospective","url":"https://www.twi-global.com/who-we-are/who-we-work-with/industry-sectors/aerospace/welding-of-aircraft-engines/linear-friction-welding-of-blisks","locator":"opening section; page undated"}
+ ],
+ "scores":null
+},
+{
+ "id":"085",
+ "status":"Dormant",
+ "reason":"Trip hammers gave way to power hammers, and a documented Italian water-powered forge closed by the late 1970s as farm tools changed; nothing read shows either condition has reversed.",
+ "summary":"Water wheels drove trip hammers in Piedmont forges that remained a production sector until the mid-20th century; the La Pianca forge closed by the late 1970s. Much of its equipment survives and the authors of a 2023 study propose putting wheels back to work. No measured modern performance or cost comparison was found.",
+ "open_question":"At a restorable site such as La Pianca, what blow energy, blow rate and water use does a wheel-driven trip hammer achieve, and how does its cost per forging compare with a small electric power hammer?",
+ "revisit_trigger":"A measured trial or costing that favours water-driven hammering, or a documented off-grid need for forging or pounding at a site with year-round head and flow.",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"water-powered trip hammer forge decline replaced by steam hammer electric hammer history","coverage":"Decline and successor machines","limitations":"Mostly encyclopedia accounts; electric hammer history thin"},
+  {"query":"improved water-powered hammer rural blacksmith rice pounding appropriate technology micro-hydro Nepal today","coverage":"Appropriate-technology water mills","limitations":"Nothing specific to water-powered forging hammers; East Asian and non-English sources not searched; web-search budget ran out before a follow-up"}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"Trip hammers and metalworking workshops in the study area were a significant production sector until the mid-20th century.","source_type":"retrospective","url":"https://www.mdpi.com/2075-1702/11/2/180","locator":"introduction"},
+  {"claim_type":"performance","claim":"La Pianca's canal supplied up to 0.9 m³/s at about 2.6 m head (about 23 kW input) to four wheels.","source_type":"primary","url":"https://www.mdpi.com/2075-1702/11/2/180","locator":"section 3"},
+  {"claim_type":"performance","claim":"The two trip hammer heads, estimated at about 58 kg and 77 kg, release about 280 J and 380 J when falling half a metre. These are calculated values, not measured output.","source_type":"primary","url":"https://www.mdpi.com/2075-1702/11/2/180","locator":"section 3.1"},
+  {"claim_type":"interruption","claim":"The mill worked without interruption until the 1960s and closed slowly, finally at the end of the 1970s.","source_type":"retrospective","url":"https://www.mdpi.com/2075-1702/11/2/180","locator":"section 2"},
+  {"claim_type":"cause","claim":"La Pianca's closure followed changes in farming, in particular in the type and use of tools.","source_type":"retrospective","url":"https://www.mdpi.com/2075-1702/11/2/180","locator":"section 2"},
+  {"claim_type":"cause","claim":"During the Industrial Revolution the trip hammer was replaced by the power hammer, with steam drop hammers taking over the largest forgings.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Trip_hammer","locator":"introduction and history"},
+  {"claim_type":"current_activity","claim":"The study authors propose returning water wheels to drive refurbished artisanal machinery or generate local power, to be explored in future work.","source_type":"primary","url":"https://www.mdpi.com/2075-1702/11/2/180","locator":"conclusions"},
+  {"claim_type":"contrary","claim":"Nepal's improved water mills still drive processing such as rice hulling, paper-fibre beating and beaten-rice making; the report does not say any of them use trip hammers.","source_type":"retrospective","url":"https://www.inforse.org/asia/pdf/Pub_Nepal%20water%20mill_2014.pdf","locator":"IWM types and user services; data to 2014"},
+  {"claim_type":"changed_constraint","claim":"No source read shows a return in demand for locally forged tools or a loss of the powered hammer's advantage, so the obstacle is taken to hold.","source_type":"inference","url":"https://www.mdpi.com/2075-1702/11/2/180","locator":"reviewer inference"}
+ ],
+ "scores":{"impact":1,"change":0,"gap":2,"evidence":2,"feasibility":2,"affordability":2,"access":2,"transfer":2,"confidence":"low","justification":"Rests on one regional case study and an encyclopedia entry, with calculated rather than measured hammer figures and no modern cost comparison found."}
+},
+{
+ "id":"086",
+ "status":"Refuted",
+ "reason":"never lapsed: regenerative furnaces still dominated US flat and container glass melting in a 2008 estimate, and the same principle still serves blast furnace stoves; only the open-hearth steel use largely ended.",
+ "summary":"The Siemens furnace, patented in 1856, stores exhaust heat in brickwork and returns it to the incoming gases. It remains in glassmaking, while the open-hearth steel furnaces that used it were largely replaced by other processes. No lapsed capability was identified.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"Siemens regenerative furnace 1856 history fuel saving glass steel still used today regenerative glass furnace","coverage":"Invention history and descendants","limitations":"Only one search: web-search budget ran out; current use checked by opening known pages; the 2008 share figures are US only"}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"The regenerative furnace was patented in 1856 by Friedrich Siemens with his brother William's assistance and described to the Institution of Mechanical Engineers in 1857.","source_type":"retrospective","url":"https://www.gracesguide.co.uk/Friedrich_Siemens","locator":"biography"},
+  {"claim_type":"history","claim":"C. W. Siemens published 'On a regenerative gas furnace, as applied to glasshouses, puddling, heating, etc' in the IMechE Proceedings, volume 13, pages 21-45, June 1862.","source_type":"primary","url":"https://journals.sagepub.com/doi/10.1243/PIME_PROC_1862_013_007_02","locator":"title and metadata only; full text paywalled"},
+  {"claim_type":"current_activity","claim":"Regenerative furnaces are estimated at 80% of US flat glass, 70% of container glass and 26% of specialty glass melting.","source_type":"retrospective","url":"https://www.energystar.gov/sites/default/files/buildings/tools/Glass-Guide.pdf","locator":"Table 7; LBNL report dated March 2008"},
+  {"claim_type":"current_activity","claim":"Regenerative heating continues to be important today, and Cowper regenerative stoves are almost invariably used with blast furnaces.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Regenerative_heat_exchanger","locator":"history section"},
+  {"claim_type":"interruption","claim":"Most open-hearth steel furnaces had shut down by the early 1990s.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Open_hearth_furnace","locator":"introduction"},
+  {"claim_type":"cause","claim":"Open-hearth furnaces were replaced by basic oxygen or electric arc furnaces, not least because of their slow operation.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Open_hearth_furnace","locator":"introduction"}
+ ],
+ "scores":null
+},
+{
+ "id":"087",
+ "status":"Rediscovered",
+ "reason":"Gaugler's 1942 device was patented but not developed; Grover independently reinvented it in 1963 and heat pipes are now routine, so nothing is left to revive.",
+ "summary":"Gaugler of General Motors patented a sealed capillary heat-transfer tube, shown applied to refrigerators, and nothing came of it then. Grover's reinvention was taken up for space work and heat pipes are now common, for example in laptops. No source read says why GM did not pursue it.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"Gaugler 1942 heat pipe patent General Motors not developed Grover Los Alamos 1963 history","coverage":"Origin, reinvention and uptake","limitations":"Only one search: web-search budget ran out; reason for GM not developing it not found"}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"Gaugler's General Motors patent US 2,350,348, filed 21 December 1942 and issued 6 June 1944, describes a heat transfer method and apparatus shown in refrigerators.","source_type":"primary","url":"https://patents.google.com/patent/US2350348A/en","locator":"bibliographic data and description"},
+  {"claim_type":"history","claim":"A closed two-phase thermosyphon was patented earlier, by Jacob Perkins in 1836.","source_type":"retrospective","url":"https://ihpcs.org/technology-history/","locator":"full page"},
+  {"claim_type":"history","claim":"Gaugler patented the capillary heat pipe idea but did not develop it.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Heat_pipe","locator":"history section"},
+  {"claim_type":"interruption","claim":"Nothing seems to have come of Gaugler's patent at the time, and it was not widely known or put to use.","source_type":"retrospective","url":"https://www.siliconchip.com.au/Issue/2022/May/All+About+Heat+Pipes","locator":"history section"},
+  {"claim_type":"history","claim":"Grover independently devised the heat pipe in 1963, seemingly without prior knowledge of Gaugler; his patent issued in 1966 with the examiner aware of Gaugler's work.","source_type":"retrospective","url":"https://www.siliconchip.com.au/Issue/2022/May/All+About+Heat+Pipes","locator":"history section"},
+  {"claim_type":"current_activity","claim":"Heat pipes are used on domestic, industrial and space scales, including in laptops and spacecraft.","source_type":"retrospective","url":"https://www.lanl.gov/media/publications/national-security-science/0719-father-of-the-heat-pipe-passes-away","locator":"full article, 2019"}
+ ],
+ "scores":null
+},
+{
+ "id":"088",
+ "status":"Refuted",
+ "reason":"never lapsed: run-around coil systems are commonly used in large buildings today and are the subject of current control research.",
+ "summary":"Two coils joined by a pumped liquid loop move heat between separate air streams. They are in ordinary use where the streams must stay apart, though some Swedish facility managers report effectiveness often below 50%. Current research on liquid flow control addresses that shortfall.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"run-around coil heat recovery loop standard HVAC ventilation efficiency current use research optimization","coverage":"Current use, performance and research","limitations":"Only one search: web-search budget ran out; origin date of the technique not established"}
+ ],
+ "evidence":[
+  {"claim_type":"current_activity","claim":"Run-around systems have been used for many years and are commonly used in large buildings such as hospitals, shopping centres and offices.","source_type":"retrospective","url":"https://www.rehva.eu/rehva-journal/chapter?cHash=57456a21ccd2776e511b3efc1d790090&tx_wbjournals_chapterdetail%5Baction%5D=download&tx_wbjournals_chapterdetail%5Bchapter%5D=1206&tx_wbjournals_chapterdetail%5Bcontroller%5D=Chapter#page=1","locator":"page 17, REHVA Journal August 2025"},
+  {"claim_type":"performance","claim":"Several Swedish facility managers experience effectiveness often below 50% in their run-around systems.","source_type":"retrospective","url":"https://www.rehva.eu/rehva-journal/chapter?cHash=57456a21ccd2776e511b3efc1d790090&tx_wbjournals_chapterdetail%5Baction%5D=download&tx_wbjournals_chapterdetail%5Bchapter%5D=1206&tx_wbjournals_chapterdetail%5Bcontroller%5D=Chapter#page=1","locator":"page 18"},
+  {"claim_type":"performance","claim":"A cited 2012 review puts existing systems typically at 45-65% effectiveness, against an EU Ecodesign minimum of 68% for systems sold after 2018.","source_type":"retrospective","url":"https://research.chalmers.se/publication/526453/file/526453_Fulltext.pdf","locator":"introduction"},
+  {"claim_type":"current_activity","claim":"A lab-validated model shows effectiveness is highly sensitive to coupling liquid flow rate, especially in high-effectiveness and variable-airflow systems.","source_type":"primary","url":"https://research.chalmers.se/publication/526453/file/526453_Fulltext.pdf","locator":"abstract, Applied Thermal Engineering 2022"},
+  {"claim_type":"current_activity","claim":"A temperature-based flow control matched the traditional method in lab tests and is to be evaluated in existing systems.","source_type":"primary","url":"https://www.rehva.eu/rehva-journal/chapter?cHash=57456a21ccd2776e511b3efc1d790090&tx_wbjournals_chapterdetail%5Baction%5D=download&tx_wbjournals_chapterdetail%5Bchapter%5D=1206&tx_wbjournals_chapterdetail%5Bcontroller%5D=Chapter#page=1","locator":"results and future research"}
+ ],
+ "scores":null
+},
+{
+ "id":"089",
+ "status":"Refuted",
+ "reason":"never lapsed: in use worldwide since the 1920s and still made and used in power and boiler plants.",
+ "summary":"Ljungström's rotor carries heat-storing elements between hot exhaust gas and cold combustion air, and was first installed commercially in 1922. It spread widely and its role has extended to emission-control systems. Nothing lapsed.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"Ljungström regenerative air preheater history 1920s power plants still used today landmark","coverage":"History, landmark record, manufacturer account","limitations":"Only one search: web-search budget ran out; rotary wheels in building ventilation not separately searched"}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"Fredrik Ljungström invented the preheater in the 1920s and the first commercial installation was made in 1922 at a Stockholm chocolate factory.","source_type":"retrospective","url":"https://www.asme.org/about-asme/engineering-history/landmarks/185-ljungstrom-air-preheater","locator":"landmark page"},
+  {"claim_type":"performance","claim":"The first installation saved as much as 25 percent of fuel consumption; in a modern utility boiler the unit provides up to 20 percent of total heat transfer for 2 percent of the investment.","source_type":"retrospective","url":"https://www.asme.org/about-asme/engineering-history/landmarks/185-ljungstrom-air-preheater","locator":"landmark page"},
+  {"claim_type":"current_activity","claim":"A 1982 review calls the unit highly efficient for air-air heat recovery and presents case studies and recent developments.","source_type":"retrospective","url":"https://www.sciencedirect.com/science/article/abs/pii/0198759382900194","locator":"abstract only"},
+  {"claim_type":"current_activity","claim":"Howden states that the rotary heater continues to be used extensively in power generation and boiler-based processes, including with emission-control equipment.","source_type":"primary","url":"https://files.chartindustries.com/Howden_Heaters_Centenary_Article.pdf","locator":"full article, copyright 2023"}
+ ],
+ "scores":null
+},
+{
+ "id":"090",
+ "status":"Rediscovered",
+ "reason":"Uptake has been limited, partly because many units work well only on a vertical drain, and the obvious reassessment is already under way through commercial units, code recognition and horizontal-drain designs. No actual lapse was found.",
+ "summary":"A heat exchanger on the shower drain preheats incoming cold water. Vertical units are commercial and tested, while horizontal installation has performed much worse and has drawn both research and products. Uptake differs by jurisdiction and has been helped by government support.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"drain water heat recovery shower history patent 1980s GFX Vasile adoption barriers building codes","coverage":"Commercial history, codes, barriers","limitations":"Pre-1990s history and patents not established"},
+  {"query":"shower drain water heat recovery 2024 2025 review research adoption barriers payback","coverage":"Practitioner articles and a life-cycle study","limitations":"No 2024-2025 review surfaced; opened sources run from 2012 to 2014; web-search budget ran out before a follow-up"}
+ ],
+ "evidence":[
+  {"claim_type":"performance","claim":"In two test houses a commercial gravity-film exchanger raised incoming water about 15°F during showers and cut hot water use for a 20-gallon shower by 18% and 19%.","source_type":"primary","url":"https://info.ornl.gov/sites/publications/files/Pub37181.pdf","locator":"section 7, ORNL/TM-2012/243"},
+  {"claim_type":"performance","claim":"Cited tests give 30-75% for eight commercial vertical units, 5-15% for a horizontal unit in China, and 67% vertical against 17% horizontal for a coiled unit in Ireland.","source_type":"retrospective","url":"https://www.sciencedirect.com/science/article/pii/S0378778812006755","locator":"introduction preview"},
+  {"claim_type":"cause","claim":"Many existing systems work satisfactorily only when vertical, and many dwellings lack the space, which is a barrier to full-scale implementation.","source_type":"retrospective","url":"https://www.sciencedirect.com/science/article/pii/S0378778812006755","locator":"abstract"},
+  {"claim_type":"performance","claim":"A horizontal prototype measured 23% effectiveness under standard test conditions; the paper presents a satisfactory horizontal design as theoretically possible, with efficiencies over 50% found obtainable.","source_type":"primary","url":"https://www.sciencedirect.com/science/article/pii/S0378778812006755","locator":"abstract, highlights and section previews; full text paywalled"},
+  {"claim_type":"current_activity","claim":"Commercial shower units have achieved notable market penetration in certain jurisdictions with government support.","source_type":"retrospective","url":"https://www.sciencedirect.com/science/article/pii/S0378778812006755","locator":"introduction preview"},
+  {"claim_type":"current_activity","claim":"By April 2013 Ontario had become the first North American province or state to recognise drain water heat recovery in its building energy code; a manufacturer said France and the UK had already adopted the technology.","source_type":"retrospective","url":"https://www.greenbuildingadvisor.com/article/drain-water-heat-recovery-gets-a-boost-in-ontario","locator":"full news article"},
+  {"claim_type":"current_activity","claim":"A horizontally mounted commercial unit is reported to recover 30-45% of drainwater energy, depending on flow rates and pitch.","source_type":"retrospective","url":"https://www.greenbuildingadvisor.com/article/drainwater-heat-recovery-comes-of-age","locator":"article body, December 2014"}
+ ],
+ "scores":null
+}
+]}

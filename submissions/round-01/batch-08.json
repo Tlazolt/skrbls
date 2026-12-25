@@ -1,0 +1,243 @@
+{
+"batch": "08",
+"leads": [
+{
+"id": "071",
+"status": "Rediscovered",
+"reason": "UK support for new development ended in 1982, and duck-shaped converters have since been revisited, including a modified duck tested at sea in China (published 2019). Nothing read shows the cost barrier has been removed.",
+"summary": "Salter's duck was a nodding wave energy converter developed in Edinburgh from the 1970s under the UK wave programme. Government support for new development ended in 1982 on cost grounds that researchers disputed. Duck-shaped devices are still modelled and tested; the size of any error in the 1982 costings is not settled by what was read.",
+"open_question": "Which cost items account for the reported gap between the consultants' (Rendel Palmer & Tritton) duck capital costs and the lower estimates made at the time?",
+"revisit_trigger": "",
+"catalog_link": "ok",
+"searches": [
+{"query": "Salter's duck wave energy 1970s Edinburgh measured efficiency UK Wave Energy Programme cancelled 1982 reasons cost assessment error", "coverage": "Original work, performance and cancellation: encyclopedia, Edinburgh archive, Hansard.", "limitations": "US-only web search. Efficiency figures found mainly in secondary pages."},
+{"query": "Salter duck wave energy converter recent numerical experimental study 2020s duck-shaped pitching WEC", "coverage": "Modern duck-shaped device studies, mostly 2019-2021.", "limitations": "No study after 2021 surfaced; that does not show none exists."},
+{"query": "\"Salter's Duck\" case study Iphofen 2022 UK Wave Power Project Springer ethics integrity policymaking chapter", "coverage": "Not run: the turn-wide web search budget was used up.", "limitations": "The catalog page is behind a reCAPTCHA and was not opened; it is identified from the encyclopedia article's citation of the same chapter."}
+],
+"evidence": [
+{"claim_type": "history", "claim": "The UK wave programme was formally launched in April 1976 with a £1 million allocation, and the Salter duck was one of the competing devices.", "source_type": "retrospective", "url": "https://era.ed.ac.uk/bitstreams/bbdbb62f-8d75-4040-a478-65808e28932e/download", "locator": "D. Elliott, 'Ruling Out the Waves' (NATTA report), section 'The rise and fall of wave power'; OCR text"},
+{"claim_type": "performance", "claim": "Swift-Hook and others (1975) are reported to have found the duck could convert 90% of wave energy into mechanical energy; the figure was lower in laboratory tests and often around 50% in realistic conditions.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Salter%27s_duck", "locator": "'Energy efficiency' section; cited works not opened"},
+{"claim_type": "performance", "claim": "A 1979 Japanese study examined the duck numerically and experimentally with a hydraulic power take-off and concluded linear theory holds as a first approximation for energy extraction.", "source_type": "primary", "url": "https://www.jstage.jst.go.jp/article/jjasnaoe1968/1979/146/1979_146_206/_pdf", "locator": "English summary only; body is Japanese and its efficiency figures were not read"},
+{"claim_type": "interruption", "claim": "On 17 May 1982 a minister told the Commons that wave energy was one of the less promising options and there would be limited scope for further research.", "source_type": "primary", "url": "https://api.parliament.uk/historic-hansard/written-answers/1982/may/17/wave-energy", "locator": "Written answer, full"},
+{"claim_type": "cause", "claim": "The Advisory Council (ACORD) advised in April 1982 that no new development work on wave power should be supported from the Department's R&D budget.", "source_type": "primary", "url": "https://era.ed.ac.uk/bitstreams/bbdbb62f-8d75-4040-a478-65808e28932e/download", "locator": "ACORD Summary of Advice of 27 April 1982, as reproduced by Elliott"},
+{"claim_type": "cause", "claim": "Wave researchers alleged that inaccurate and out-of-date unit cost estimates had been used in the 1982 review.", "source_type": "retrospective", "url": "https://era.ed.ac.uk/bitstreams/bbdbb62f-8d75-4040-a478-65808e28932e/download", "locator": "Elliott, reactions to the ACORD review"},
+{"claim_type": "cause", "claim": "A member of the Edinburgh wave project wrote that the Department's 1984 figures omitted the duck although it was by then conceding the reliability argument, and should therefore allow at worst about 5p for the duck.", "source_type": "primary", "url": "https://era.ed.ac.uk/bitstreams/bbdbb62f-8d75-4040-a478-65808e28932e/download", "locator": "Appendix: D. Mollison paper to the Commons Energy Committee, section 6(c); OCR text; a participant's view"},
+{"claim_type": "cause", "claim": "Consultants Rendel Palmer & Tritton are reported to have given duck capital costs almost ten times higher than Department of Energy engineer Clive Grove-Palmer's; the government said it was the best available advice.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Salter%27s_duck", "locator": "'History' section; cited works not opened, treat as contested"},
+{"claim_type": "contrary", "claim": "A 22 January 1982 answer still lists the Salter duck among devices under investigation, which conflicts with Elliott's statement that duck funding was halted in 1980.", "source_type": "primary", "url": "https://api.parliament.uk/historic-hansard/written-answers/1982/jan/22/wave-energy", "locator": "Written answer, full"},
+{"claim_type": "history", "claim": "The duck wave-farm plan was eventually shelved because offshore construction was costly.", "source_type": "retrospective", "url": "https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2019.00120/pdf", "locator": "Zhang et al. 2019, Introduction"},
+{"claim_type": "current_activity", "claim": "A modified Edinburgh duck with 30 kW and 70 kW generators was built and sea-tested near WanShan Island, South China Sea; total generation over the 10-day test was 207 kWh.", "source_type": "primary", "url": "https://www.frontiersin.org/journals/energy-research/articles/10.3389/fenrg.2019.00120/pdf", "locator": "Zhang et al. 2019, Open Sea Tests section"},
+{"claim_type": "current_activity", "claim": "Li and Teng (2021) studied duck power take-off efficiency with a two-dimensional CFD model.", "source_type": "primary", "url": "https://link.springer.com/article/10.1007/s42241-021-0026-8", "locator": "search snippet only"},
+{"claim_type": "contrary", "claim": "A 2024 review gives the levelised cost of wave energy as 0.3 to 1.2 EUR/kWh in 2023.", "source_type": "retrospective", "url": "https://www.lidsen.com/journals/jept/jept-06-01-005", "locator": "Konispoliatis 2024, Introduction"}
+],
+"scores": null
+},
+{
+"id": "072",
+"status": "Rediscovered",
+"reason": "Government funding for Cockerell's raft was halted around 1980, and raft-type and hinged attenuator converters have since been pursued, including the M4, slated for a sea demonstration in Western Australia.",
+"summary": "Cockerell's raft, designed from 1974, was a string of hinged pontoons that drove hydraulic pumps as waves flexed the joints; it was tested in Isle of Wight tanks and in the Solent. UK funding for it stopped as the programme narrowed. Raft-type converters are an active line of work today; no measured results from the Solent trials were found.",
+"open_question": "Do records of the Solent trials give measured capture figures that can be compared with modern two-raft models?",
+"revisit_trigger": "",
+"catalog_link": "weak",
+"searches": [
+{"query": "Cockerell raft wave contouring 1970s Wavepower Ltd trials Solent scale model measured efficiency why abandoned", "coverage": "Trials and funding history: Hansard, Edinburgh archive.", "limitations": "No measured Solent results surfaced."},
+{"query": "hinged raft attenuator wave energy converter 2024 2025 sea trial Mocean Energy M4 multi-float descended from Cockerell raft", "coverage": "Current hinged-raft and attenuator work, mainly M4.", "limitations": "No source found tying M4 to Cockerell; core.ac.uk and two repository pages refused access (403)."}
+],
+"evidence": [
+{"claim_type": "history", "claim": "As early as 1974 Cockerell designed a raft-type structure of hinged rafts with a hydraulic pump power take-off at each joint.", "source_type": "retrospective", "url": "https://www.sciencedirect.com/science/article/pii/S0889974615001942", "locator": "Zheng et al. 2015, Introduction (publisher preview page)"},
+{"claim_type": "history", "claim": "In 1978 the raft was one of four leading devices in the national programme, developed by Wave Power Limited of Southampton and tested in British Hovercraft Corporation tanks and in the Solent.", "source_type": "primary", "url": "https://api.parliament.uk/historic-hansard/written-answers/1978/jun/08/wave-power", "locator": "Written answer, full"},
+{"claim_type": "interruption", "claim": "In 1980 the Department cut the wave projects it funded from nine to four, halting further funding for Cockerell's raft.", "source_type": "retrospective", "url": "https://era.ed.ac.uk/bitstreams/bbdbb62f-8d75-4040-a478-65808e28932e/download", "locator": "Elliott, 'The rise and fall of wave power'; OCR text"},
+{"claim_type": "cause", "claim": "The halt is described as part of narrowing the funded projects; no raft-specific technical reason appears in the text read.", "source_type": "inference", "url": "https://era.ed.ac.uk/bitstreams/bbdbb62f-8d75-4040-a478-65808e28932e/download", "locator": "Reviewer reading of Elliott"},
+{"claim_type": "cause", "claim": "The Commons Energy Committee in 1984 criticised the wave programme because no sea trials on a reasonable scale had taken place.", "source_type": "primary", "url": "https://era.ed.ac.uk/bitstreams/bbdbb62f-8d75-4040-a478-65808e28932e/download", "locator": "Committee extract as quoted by Elliott"},
+{"claim_type": "current_activity", "claim": "A 2015 study modelled a two-raft converter numerically and names the McCabe Wave Pump and Pelamis as related raft-type devices.", "source_type": "primary", "url": "https://www.sciencedirect.com/science/article/pii/S0889974615001942", "locator": "Zheng et al. 2015, abstract and introduction"},
+{"claim_type": "current_activity", "claim": "The M4, a hinged attenuator, was to be deployed at Albany, Western Australia, for about six months from summer 2024-25, with a design objective of levelised cost similar to offshore wind.", "source_type": "primary", "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/Guadin_et_al_2026.pdf", "locator": "Gaudin et al., Int. Marine Energy Journal 8(5), 2026: abstract and opening sections; deployment results not read"},
+{"claim_type": "current_activity", "claim": "M4 drivetrain work reports sea trials from November 2024.", "source_type": "primary", "url": "https://research.manchester.ac.uk/en/publications/ec3b7735-8bc8-4ee2-b5f9-24896a9bd90d", "locator": "search snippet only"}
+],
+"scores": null
+},
+{
+"id": "073",
+"status": "Refuted",
+"reason": "never lapsed: floating oscillating water columns have been used or researched from Masuda's navigation buoys (commercial since 1965) through Kaimei, the backward bent duct buoy and Mighty Whale to current prototypes. Only the Kaimei test barge itself ended.",
+"summary": "Kaimei was an 80 m barge carrying several water column chambers and air turbines, put to sea in Japan in 1978; a later review says its power output was not good because theory was immature. Work on floating water columns carried on and continues, though without full-scale commercial use.",
+"open_question": "",
+"revisit_trigger": "",
+"catalog_link": "ok",
+"searches": [
+{"query": "Kaimei floating oscillating water column JAMSTEC 1978 sea trials power output results IEA Masuda", "coverage": "Original trials and design.", "limitations": "The JAMSTEC original paper could not be opened (TLS failure with curl, two Firecrawl timeouts), so no measured output was read."},
+{"query": "Falcão review oscillating water column Kaimei results not successful power output low air turbines 1978-1980 and 1985-1986 tests", "coverage": "Later assessments and reviews.", "limitations": "Falcão and Henriques 2016 full text not accessed; second test campaign dates not verified."}
+],
+"evidence": [
+{"claim_type": "history", "claim": "Masuda's wave-powered navigation buoys with air turbines have been sold commercially in Japan since 1965.", "source_type": "retrospective", "url": "https://www.lidsen.com/journals/jept/jept-06-01-005", "locator": "Konispoliatis 2024, section 2"},
+{"claim_type": "history", "claim": "Kaimei, a barge 80 m long, 12 m broad and 5.5 m high with several water columns, was deployed in 1978 and operated for almost three years.", "source_type": "retrospective", "url": "https://www.lidsen.com/journals/jept/jept-06-01-005", "locator": "Section 2"},
+{"claim_type": "performance", "claim": "In its second test campaign Kaimei had 13 chambers, five with air turbines each nominally rated at 125 kW, and was connected to the shore grid.", "source_type": "retrospective", "url": "https://www.lidsen.com/journals/jept/jept-06-01-005", "locator": "Section 2; ratings are nominal, not measured output"},
+{"claim_type": "performance", "claim": "Kaimei's power output performance was not good, which the review attributes to the immature theory of wave energy absorption at the time.", "source_type": "retrospective", "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/Aderintoetal2019.pdf", "locator": "Aderinto and Li, Energies 2019, 12, 4329, introduction"},
+{"claim_type": "current_activity", "claim": "The backward bent duct buoy (1986) led to the OE Buoy, tested in Galway Bay 2007-2009 and 2011, and to the OE35 demonstration under the EU WEDUSEA programme.", "source_type": "retrospective", "url": "https://www.lidsen.com/journals/jept/jept-06-01-005", "locator": "Section 2"},
+{"claim_type": "current_activity", "claim": "JAMSTEC built the floating water column device Mighty Whale by May 1998 and began open sea tests in September 1998.", "source_type": "primary", "url": "https://www.jstage.jst.go.jp/article/jjasnaoe1968/2001/190/2001_190_395/_article/-char/en", "locator": "abstract only"},
+{"claim_type": "contrary", "claim": "The technology readiness of offshore water columns is still relatively low and there is no full-scale commercial application yet.", "source_type": "retrospective", "url": "https://www.lidsen.com/journals/jept/jept-06-01-005", "locator": "Conclusions of section 3"}
+],
+"scores": null
+},
+{
+"id": "074",
+"status": "Rediscovered",
+"reason": "Pelamis failed in 2014 for want of further funding; its lessons were captured for later developers and hinged attenuators are still being pursued. Nothing read shows the cost-of-energy barrier has gone.",
+"summary": "Pelamis was a jointed floating attenuator driving hydraulic generators, and the first offshore wave converter to feed a national grid. The company went into administration in November 2014; its own economic record says early yield and cost projections were far too optimistic. Its operating data are public and attenuator work continues with other designs.",
+"open_question": "Which of the cost-reduction innovations ranked in Pelamis's Energy Technologies Institute study have since been tested at sea by anyone?",
+"revisit_trigger": "",
+"catalog_link": "ok",
+"searches": [
+{"query": "Pelamis Wave Power administration 2014 why failed Agucadoura Wave Energy Scotland lessons learned", "coverage": "Company failure and closure.", "limitations": "Mostly press coverage; offshore-energy.biz rate-limited the page fetch (429)."},
+{"query": "Wave Energy Scotland Pelamis knowledge capture lessons learnt report cost of energy reliability power take-off survivability attenuator", "coverage": "Public knowledge-capture library; operations and economics reports then opened.", "limitations": "Only the operations and economics reports were read; other work packages and survivability detail were not."}
+],
+"evidence": [
+{"claim_type": "history", "claim": "The P1 was demonstrated at EMEC in Orkney in 2004 and was the first offshore wave converter to generate into a national grid; a 750 kW P2 was installed there in 2010.", "source_type": "retrospective", "url": "https://www.emec.org.uk/about-us/wave-clients/pelamis-wave-power/", "locator": "Full page"},
+{"claim_type": "history", "claim": "Three 750 kW Pelamis machines were installed in 2008 as the Aguçadoura Wave Farm in Portugal.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Pelamis_Wave_Power", "locator": "Article history section"},
+{"claim_type": "performance", "claim": "The P2 programme logged nearly 12,000 grid-connected operating hours, over 250 MWh of energy and 33 installation and removal cycles.", "source_type": "primary", "url": "https://www.waveenergyscotland.co.uk/media/5qth1uyu/se01_overviewandoperations.zip", "locator": "P2 Operations Review, key statistics"},
+{"claim_type": "performance", "claim": "The P2's proven average output capability over the annual wave spectrum was close to 100 kW, with smoothed 30-minute average generation above 280 kW and conversion efficiencies above 70% in a range of conditions.", "source_type": "primary", "url": "https://www.waveenergyscotland.co.uk/media/5qth1uyu/se01_overviewandoperations.zip", "locator": "P2 Operations Review, key statistics; developer's own measurements"},
+{"claim_type": "interruption", "claim": "Pelamis went into administration in November 2014 and Wave Energy Scotland took ownership of its assets and IP.", "source_type": "retrospective", "url": "https://www.emec.org.uk/about-us/wave-clients/pelamis-wave-power/", "locator": "Full page"},
+{"claim_type": "cause", "claim": "The company was unable to secure the additional funding required for further development.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Pelamis_Wave_Power", "locator": "Article introduction and history"},
+{"claim_type": "cause", "claim": "Real-sea experience more than halved the P1 yield estimate and pushed cost-of-energy projections above what was deemed acceptable; the 2008 financial crash then ended the planned venture-capital exit route.", "source_type": "primary", "url": "https://www.waveenergyscotland.co.uk/media/tygfq42q/economics-non-confidential-summary-report_c2.pdf", "locator": "Quoceant economics summary 2016, section 2.3"},
+{"claim_type": "current_activity", "claim": "The Pelamis reports were to be shared with developers in Wave Energy Scotland programmes so they would not have to repeat the same learning.", "source_type": "primary", "url": "https://www.waveenergyscotland.co.uk/media/5qth1uyu/se01_overviewandoperations.zip", "locator": "Project overview, introduction"},
+{"claim_type": "current_activity", "claim": "The M4 hinged attenuator was being taken to a sea demonstration at Albany, Western Australia.", "source_type": "primary", "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/Guadin_et_al_2026.pdf", "locator": "abstract and opening sections"},
+{"claim_type": "contrary", "claim": "A 2024 review gives the levelised cost of wave energy as 0.3 to 1.2 EUR/kWh in 2023.", "source_type": "retrospective", "url": "https://www.lidsen.com/journals/jept/jept-06-01-005", "locator": "Introduction"}
+],
+"scores": null
+},
+{
+"id": "075",
+"status": "Rediscovered",
+"reason": "The single Norwegian pilot was destroyed, with accounts differing on how, and planned follow-ons were not built; the overtopping-reservoir principle is now being pursued inside breakwaters.",
+"summary": "Tapchan funnelled waves up a narrowing channel into a raised reservoir that drained through a turbine; one 350 kW plant was built at Toftestallen, Norway, in 1985. It needs an unusual coast, with small tides, deep water close in and somewhere to hold the reservoir. Newer overtopping designs share costs with breakwaters instead.",
+"open_question": "What annual energy did the Toftestallen Tapchan actually deliver while it operated?",
+"revisit_trigger": "",
+"catalog_link": "weak",
+"searches": [
+{"query": "TAPCHAN tapered channel wave power plant Toftestallen Norway 1985 output 350 kW why closed damaged", "coverage": "Pilot history and closure.", "limitations": "No primary technical report found; accounts of the closure conflict. The catalog record returned 502 (two curl tries, one Firecrawl) and was not read."},
+{"query": "overtopping wave energy converter breakwater OBREC SSG Tapchan site requirements tidal range limitation review", "coverage": "Site requirements and modern overtopping work.", "limitations": "OBREC paper and Open University page refused access (403)."}
+],
+"evidence": [
+{"claim_type": "history", "claim": "Only one Tapchan has been built, in 1985 at Toftestallen by Norwave A.S., with a 40 m wide, 90 m long scheme, an 8,500 m2 reservoir and a Kaplan turbine on a 3 m nominal head.", "source_type": "retrospective", "url": "https://www.slideshare.net/slideshow/wave-energy-technologies-overtopping-1-tom-thorpepdf/266769998", "locator": "Excerpt from an unpublished book by Tom Thorpe, section 1.1"},
+{"claim_type": "performance", "claim": "The turbine drove a 350 kW asynchronous generator and the plant ran successfully for several years.", "source_type": "retrospective", "url": "https://www.slideshare.net/slideshow/wave-energy-technologies-overtopping-1-tom-thorpepdf/266769998", "locator": "Section 1.1; rating only, no measured output"},
+{"claim_type": "interruption", "claim": "The collector was destroyed during an attempt to reshape it to improve collection efficiency.", "source_type": "retrospective", "url": "https://www.slideshare.net/slideshow/wave-energy-technologies-overtopping-1-tom-thorpepdf/266769998", "locator": "Section 1.1"},
+{"claim_type": "cause", "claim": "A local history says both Toftestallen power stations failed because the wave energy was underestimated.", "source_type": "retrospective", "url": "https://www.grind.no/en/midthordland/oygarden/toftestallen", "locator": "Full page"},
+{"claim_type": "contrary", "claim": "Another account says a winter storm destroyed the tapered-channel plant three years after it opened.", "source_type": "retrospective", "url": "https://atlasobscura.com/places/ocean-wave-power-plants", "locator": "Entry text"},
+{"claim_type": "cause", "claim": "Sites need consistent waves, a tidal range under 1 m, deep water near shore and a suitable reservoir location, so many coasts are unsuitable; schemes studied at Golta and in Bali and Java were never built.", "source_type": "retrospective", "url": "https://www.slideshare.net/slideshow/wave-energy-technologies-overtopping-1-tom-thorpepdf/266769998", "locator": "Section 1.1, 'Future Plans'"},
+{"claim_type": "current_activity", "claim": "The Seawave Slot-cone Generator is a Norwegian breakwater version of the run-up concept using stacked reservoirs.", "source_type": "retrospective", "url": "https://www.ocean-energy-systems.org/what-is-ocean-energy/waves/overtopping-devices/", "locator": "A. Falcão overview, full page"},
+{"claim_type": "changed_constraint", "claim": "Building overtopping converters into breakwaters can offset construction cost, and a dual-level design aimed at smaller waves and larger tidal ranges has been tested in a wave tank.", "source_type": "primary", "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/ZhenLiu-2026.pdf", "locator": "Liu et al., J. Mar. Sci. Eng. 2026, 14, 904: abstract and introduction; laboratory scale only"},
+{"claim_type": "contrary", "claim": "A 2025 paper says overtopping devices still suffer from low efficiency, site constraints and high construction cost.", "source_type": "retrospective", "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/Chen_et_al_2025.pdf", "locator": "Chen et al., Energies 2025, 18, 4711, introduction"}
+],
+"scores": null
+},
+{
+"id": "076",
+"status": "Refuted",
+"reason": "never lapsed: vacuum waste collection has stayed in use since the 1961 Sollefteå hospital installation, with close to a thousand systems reported in operation as of 2018.",
+"summary": "Pneumatic collection moves waste through buried pipes by vacuum and was first installed in Sweden in the 1960s. It is a commercial technology today, with new systems into the 2020s. Cost and electricity use are its contested points.",
+"open_question": "",
+"revisit_trigger": "",
+"catalog_link": "weak",
+"searches": [
+{"query": "pneumatic waste collection Sweden 1961 Sollefteå hospital Envac history first system Sundbyberg 1960s", "coverage": "First installations and company history.", "limitations": "Sources give 1965 or 1967 for the first household system; the company history page returned 404."},
+{"query": "automated vacuum waste collection system lifecycle cost energy use study 2024 city dismantled pneumatic system high cost", "coverage": "Lifecycle and cost assessments.", "limitations": "No 2024 study or decommissioning case found; the catalog article (ScienceDirect) and the Manhattan report refused access (403)."}
+],
+"evidence": [
+{"claim_type": "history", "claim": "The first installation was in 1961 at Sollefteå Hospital, and the first household system was installed in Ör-Hallonbergen, Sweden, in 1965.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Automated_vacuum_collection", "locator": "'History' section"},
+{"claim_type": "current_activity", "claim": "As of 2018 there were close to a thousand systems in operation worldwide.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Automated_vacuum_collection", "locator": "Article body; its cited source not opened"},
+{"claim_type": "current_activity", "claim": "The first system in Australia became operational in Maroochydore in 2020.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Automated_vacuum_collection", "locator": "Article body"},
+{"claim_type": "contrary", "claim": "In March 2015 Montreal abandoned a $3 million investment in a planned vacuum collection system.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Automated_vacuum_collection", "locator": "Article body"},
+{"claim_type": "contrary", "claim": "For a hypothetical Spanish city, pneumatic collection needed 1,291 MJ per tonne, 5.3 times the energy dependency of door-to-door collection, with about 3 times the greenhouse gas emissions.", "source_type": "primary", "url": "https://www.aidic.it/CET/18/70/284.pdf", "locator": "Garcia-Herrero et al. 2018, results and conclusions"},
+{"claim_type": "contrary", "claim": "A Manhattan study found pneumatic systems would use 60% less energy than manual collection but cost 3.3 to 6.6 times more on a net present value basis.", "source_type": "primary", "url": "https://rosap.ntl.bts.gov/view/dot/26550/dot_26550_DS1.pdf", "locator": "search snippet only"}
+],
+"scores": null
+},
+{
+"id": "077",
+"status": "Refuted",
+"reason": "never lapsed: foamed glass has been developed since the 1930s, was commercialised as Foamglas block insulation, and new recycled-glass plants were still being planned in the 2020s.",
+"summary": "Foamed glass is powdered glass heated with a foaming agent to make insulating blocks or lightweight gravel. It was patented in the 1930s, became the Foamglas block product and is made from recycled glass today. There is no lapsed technology here.",
+"open_question": "",
+"revisit_trigger": "",
+"catalog_link": "weak",
+"searches": [
+{"query": "foam glass gravel thermal insulation from waste glass cullet history 1930s Pittsburgh Corning cellular glass recycled content today market", "coverage": "Origin and present products.", "limitations": "No reliable market data."},
+{"query": "foam glass gravel production plants 2024 2025 Glasopor Misapor Geocell Aero Aggregates recycled glass annual production", "coverage": "Current plants and producers.", "limitations": "No audited output figures; the catalog article (ScienceDirect) refused access (403)."}
+],
+"evidence": [
+{"claim_type": "history", "claim": "Saint-Gobain developed foam glass in the 1930s with calcium carbonate as the foaming agent and applied for a patent in 1932.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Foam_glass", "locator": "'History' section"},
+{"claim_type": "history", "claim": "Foamglas cellular glass insulation was developed by Pittsburgh Corning and later acquired by Owens Corning.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Foam_glass", "locator": "'History' section"},
+{"claim_type": "current_activity", "claim": "A 2020 trade article describes producing foam glass from recycled glass, including gravel used as insulation under an industrial building, and a German company implementing international plant projects.", "source_type": "retrospective", "url": "https://www.at-minerals.com/en/artikel/at_A_valuable_resource_for_production_of_high-quality_foamglass_products_3552634.html", "locator": "AT 07-08/2020 article, text and figure caption"},
+{"claim_type": "current_activity", "claim": "In February 2023 Aero Aggregates was planning a new Massachusetts facility to process glass bottles into foamed aggregate for construction.", "source_type": "retrospective", "url": "https://resource-recycling.com/recycling/2023/02/27/aero-aggregates-plans-massachusetts-glass-plant/amp", "locator": "News article, full"}
+],
+"scores": null
+},
+{
+"id": "078",
+"status": "Refuted",
+"reason": "never lapsed: recycled-paper cellulose insulation has been in mainstream use for decades and is still manufactured and sold.",
+"summary": "Cellulose insulation is shredded recycled paper treated with fire retardant and blown or sprayed into buildings. US production boomed in the late 1970s, and it remains the leading bio-based insulation in Europe. A current pressure is feedstock, with cardboard standing in as newspaper supply falls.",
+"open_question": "",
+"revisit_trigger": "",
+"catalog_link": "weak",
+"searches": [
+{"query": "cellulose insulation recycled newspaper history 1920s 1950s 1970s energy crisis market share current production", "coverage": "History and older market shares.", "limitations": "Market shares mostly date from the 1990s."},
+{"query": "cellulose insulation manufacturers 2024 2025 market production Europe North America recycled paper insulation industry", "coverage": "Current market.", "limitations": "Mostly paid market reports with conflicting numbers, not used. The catalog record (CiNii) returned an empty response."}
+],
+"evidence": [
+{"claim_type": "history", "claim": "Cellulose was used widely as insulation in Scandinavia from the 1920s.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Cellulose_insulation", "locator": "'History' section"},
+{"claim_type": "history", "claim": "The US had roughly 100 cellulose insulation firms with 125 plants in 1976 and more than 350 firms with more than 500 plants by 1978.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Cellulose_insulation", "locator": "'History' section"},
+{"claim_type": "contrary", "claim": "After 1978, complaints, fire-testing costs and bad publicity cut demand, and many small producers closed or merged.", "source_type": "retrospective", "url": "https://en.wikipedia.org/wiki/Cellulose_insulation", "locator": "'History' section"},
+{"claim_type": "current_activity", "claim": "In March 2023 manufacturers were still operating and turning to cardboard as US recycled newspaper fell from about 11 million tons a year in 2006 to less than 3 million in 2019.", "source_type": "retrospective", "url": "https://www.greenbuildingadvisor.com/article/shrinking-supplies-of-old-newspapers-challenge-cellulose-manufacturers", "locator": "Article, main text"},
+{"claim_type": "current_activity", "claim": "Cellulose is by far the most widely used bio-based insulation material in Europe, with almost 46% of that segment.", "source_type": "retrospective", "url": "https://renewable-carbon.eu/news/?p=162674", "locator": "Ceresana study announcement, May 2025; study itself not read"}
+],
+"scores": null
+},
+{
+"id": "079",
+"status": "Refuted",
+"reason": "never lapsed: slag wool has stayed in production; the direct hot-slag route, whose drawbacks an 1888 patent filing lists, is already being pursued again with electric conditioning furnaces.",
+"summary": "Slag wool is mineral wool blown from blast-furnace slag. Blowing it straight from the furnace suffered from supply breaks, variable slag and cooling losses, and coke-fired cupola melting is described as the traditional route. Chinese work published in 2014 and 2023 returns to molten slag to save that remelting energy.",
+"open_question": "What share of current slag wool output is made from molten slag rather than cupola remelting?",
+"revisit_trigger": "",
+"catalog_link": "weak",
+"searches": [
+{"query": "direct fiberizing molten blast furnace slag into mineral wool history 1870s slag wool current research hot slag sensible heat industrial practice", "coverage": "Patents on slag wool processes.", "limitations": "Nothing on 1870s origins."},
+{"query": "direct fiberization molten blast furnace slag mineral wool industrial production line China hot slag energy saving review 2023", "coverage": "Modern molten-slag research and one industrial plant.", "limitations": "No current industry-wide figures; Chinese-language literature not searched. The catalog page returned 502 and then a security check."}
+],
+"evidence": [
+{"claim_type": "history", "claim": "An application filed in February 1888 says the process then in use took molten slag from a blast furnace in a metal car to a blowing device.", "source_type": "primary", "url": "https://patents.google.com/patent/US447360A/en", "locator": "US patent 447,360 (issued 1891), specification"},
+{"claim_type": "cause", "claim": "The same filing lists four objections to direct blowing: dependence on the blast furnace running, only one car-load per flush, much slag giving no or inferior wool, and cooled slag wasted; it proposes remelting hardened slag with lime in a cupola.", "source_type": "primary", "url": "https://patents.google.com/patent/US447360A/en", "locator": "Specification; one inventor's account"},
+{"claim_type": "history", "claim": "A 1961 US patent describes feeding molten slag from a cupola or furnace spout onto a rotating distributor for fiberising.", "source_type": "primary", "url": "https://patents.google.com/patent/US3013299", "locator": "search snippet only"},
+{"claim_type": "history", "claim": "The traditional way of making slag wool melts raw materials with coke in a cupola, using an estimated 350 to 800 kg of standard coal per tonne.", "source_type": "retrospective", "url": "https://mdpi.com/1996-1073/7/5/3121", "locator": "Energies 2014, 7, 3121, introduction"},
+{"claim_type": "changed_constraint", "claim": "A plant with 20,000 t annual output built in Shanxi takes molten blast-furnace slag by tanker truck into an electric furnace, adding coal ash.", "source_type": "primary", "url": "https://mdpi.com/1996-1073/7/5/3121", "locator": "Section 4.1, industrial application"},
+{"claim_type": "current_activity", "claim": "A 2023 study tested modifying agents for making high-acidity slag wool from molten slag, aiming at fibre formation, energy saving and waste heat recovery.", "source_type": "primary", "url": "https://link.springer.com/article/10.1007/s42243-023-01008-1", "locator": "abstract only"},
+{"claim_type": "history", "claim": "Production is taken to have been continuous between these records; no single source read states it year by year.", "source_type": "inference", "url": "https://mdpi.com/1996-1073/7/5/3121", "locator": "Reviewer reasoning from dated records"}
+],
+"scores": null
+},
+{
+"id": "080",
+"status": "Rediscovered",
+"reason": "After a 1953 Tel Aviv operation it was reportedly not applied again until the 1980s, and landfill and urban mining have since become an active research field with EU-funded programmes.",
+"summary": "Landfill mining digs up buried waste to recover soil, materials, fuel or space, first documented in Tel Aviv in 1953 to obtain a soil amendment. Projects from the 1980s and 1990s mostly addressed landfill management, and later research aims at resource recovery. A 2013 review judged the state of the art still theoretical.",
+"open_question": "At one surveyed old landfill, do recovered materials, fuel and reclaimed land cover the cost of excavation and processing?",
+"revisit_trigger": "",
+"catalog_link": "ok",
+"searches": [
+{"query": "landfill mining history 1953 Tel Aviv first excavation enhanced landfill mining review economic feasibility 2020s barriers", "coverage": "Origin, barriers and enhanced landfill mining.", "limitations": "The 1953 paper itself was not seen."},
+{"query": "enhanced landfill mining 2024 2025 pilot project Europe EU Landfill Directive amendment landfill mining economic viability review", "coverage": "EU projects and practice guidance.", "limitations": "No 2024-2025 results or recent economic review surfaced; two university repositories and one article could not be fetched."}
+],
+"evidence": [
+{"claim_type": "history", "claim": "Landfill mining was first described in 1953 in an article on a Tel Aviv landfill operation whose main aim was to recover a soil amendment.", "source_type": "retrospective", "url": "https://semspub.epa.gov/work/01/277818.pdf", "locator": "World Resource Foundation technical brief, 'History'"},
+{"claim_type": "performance", "claim": "The Tel Aviv soil amendment had an NPK concentration of 1.4% and was used mainly in citrus groves because of its broken glass.", "source_type": "retrospective", "url": "https://semspub.epa.gov/work/01/277818.pdf", "locator": "'History' section"},
+{"claim_type": "interruption", "claim": "According to the literature, the Tel Aviv operation remained the only application until the 1980s; the brief gives no reason for the gap.", "source_type": "retrospective", "url": "https://semspub.epa.gov/work/01/277818.pdf", "locator": "'History' section"},
+{"claim_type": "cause", "claim": "A major difficulty in marketing mined materials is producing the necessary quality, and limited waste-to-energy capacity is another obstacle in some areas.", "source_type": "retrospective", "url": "https://semspub.epa.gov/work/01/277818.pdf", "locator": "Technical brief, discussion of markets"},
+{"claim_type": "history", "claim": "In projects of the 1980s and 1990s, recovering deposited materials was seldom the main driver, and simple excavation and screening gave moderate recovery performance.", "source_type": "retrospective", "url": "https://www.sciencedirect.com/science/article/pii/S0959652613002916", "locator": "Krook et al., Introduction (publisher preview page)"},
+{"claim_type": "current_activity", "claim": "The EU training network NEW-MINE on enhanced landfill mining ran from 1 September 2016 to 31 August 2020.", "source_type": "primary", "url": "https://cordis.europa.eu/project/id/721185", "locator": "CORDIS fact sheet"},
+{"claim_type": "current_activity", "claim": "A 2023 practice guide sets out inventory and decision tools for enhanced landfill mining and names the lack of specific legislation in most North-West European regions as a main barrier.", "source_type": "primary", "url": "https://vb.nweurope.eu/media/20147/wp-c24-good-practice-guide_final-2023.pdf", "locator": "RAWFILL guide, opening sections and contents"},
+{"claim_type": "contrary", "claim": "Urban and landfill mining show high potential but the state of the art was theoretical, needing applied work to develop methods and assess performance in practice.", "source_type": "retrospective", "url": "https://www.sciencedirect.com/science/article/pii/S0959652613002916", "locator": "abstract only"}
+],
+"scores": null
+}
+]
+}

@@ -1,0 +1,90 @@
+# Validates one shallow-pass batch file and appends it to the data tables.
+# Usage: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/import-batch.ps1 -Path submissions/round-01/batch-01.json
+# Agents never assign evidence IDs. This script does, so parallel batches cannot collide.
+param(
+    [Parameter(Mandatory)][string]$Path,
+    [string]$Date = (Get-Date -Format 'yyyy-MM-dd'),
+    [string]$Index = 'WebSearch',
+    [switch]$CheckOnly
+)
+$ErrorActionPreference = 'Stop'
+$root = Split-Path $PSScriptRoot
+$file = (Resolve-Path -LiteralPath $Path).Path
+$batch = Get-Content -Raw -Encoding UTF8 -LiteralPath $file | ConvertFrom-Json
+$reviewer = "agent:batch-$($batch.batch)"
+
+$statuses = 'Promising','Screened','Rediscovered','Refuted','Dormant','Inconclusive'
+$scored = 'Promising','Screened','Dormant'
+$claimTypes = 'performance','history','interruption','cause','changed_constraint','current_activity','contrary'
+$sourceTypes = 'primary','retrospective','inference'
+$criteria = 'impact','change','gap','evidence','feasibility','affordability','access','transfer'
+
+function Read-Table($name) { @(Import-Csv -Encoding UTF8 -LiteralPath (Join-Path $root "data/$name.csv")) }
+function Write-Table($name, $rows, $columns) {
+    $rows | Select-Object $columns | Export-Csv -NoTypeInformation -Encoding UTF8 -LiteralPath (Join-Path $root "data/$name.csv")
+}
+function Flat($text) { if ($null -eq $text) { '' } else { (([string]$text) -replace '\s+', ' ').Trim() } }
+
+$leadIds = (Read-Table 'leads').id
+$problems = @()
+$seen = @{}
+foreach ($l in $batch.leads) {
+    $id = [string]$l.id
+    if ($id -notin $leadIds) { $problems += "$id is not in the catalog" }
+    if ($seen[$id]) { $problems += "$id appears twice" }
+    $seen[$id] = $true
+    if ($l.status -notin $statuses) { $problems += "$id has unknown status '$($l.status)'" }
+    if (-not (Flat $l.reason)) { $problems += "$id has no reason" }
+    if ($l.status -eq 'Refuted' -and (Flat $l.reason) -notmatch '^(never lapsed|claim contradicted):') { $problems += "$id is Refuted without a 'never lapsed:' or 'claim contradicted:' reason" }
+    if ($l.status -eq 'Dormant' -and -not (Flat $l.revisit_trigger)) { $problems += "$id is Dormant without a revisit trigger" }
+    if ($l.status -eq 'Promising' -and -not (Flat $l.open_question)) { $problems += "$id is Promising without an open question" }
+    if ($l.status -notin $scored -and $null -ne $l.scores) { $problems += "$id is $($l.status) but carries scores" }
+    if (-not $l.evidence) { $problems += "$id has no evidence" }
+    foreach ($e in $l.evidence) {
+        if ($e.claim_type -notin $claimTypes) { $problems += "$id evidence has claim_type '$($e.claim_type)'" }
+        if ($e.source_type -notin $sourceTypes) { $problems += "$id evidence has source_type '$($e.source_type)'" }
+        if ($e.source_type -ne 'inference' -and (Flat $e.url) -notmatch '^https?://\S+$') { $problems += "$id evidence has no usable url" }
+        if (-not (Flat $e.claim)) { $problems += "$id evidence has an empty claim" }
+    }
+    if ($l.scores) {
+        foreach ($c in $criteria) {
+            $v = $l.scores.$c
+            if ($null -ne $v -and "$v" -notmatch '^[0-4]$') { $problems += "$id score $c is '$v'" }
+        }
+        if ($l.scores.confidence -notin 'low','medium','high') { $problems += "$id has confidence '$($l.scores.confidence)'" }
+    }
+}
+if ($problems) { $problems | ForEach-Object { Write-Output "PROBLEM: $_" }; throw "$($problems.Count) problems in $file" }
+Write-Output "$($batch.leads.Count) leads valid in batch $($batch.batch)"
+if ($CheckOnly) { return }
+
+$decisions = @(Read-Table 'decisions')
+if ($decisions | Where-Object { $_.reviewer -eq $reviewer }) { throw "$reviewer is already imported" }
+$evidence = @(Read-Table 'evidence')
+$searches = @(Read-Table 'searches')
+$scores = @(Read-Table 'scores')
+$next = 1 + [int](($evidence | ForEach-Object { [int]($_.id -replace '\D') } | Measure-Object -Maximum).Maximum)
+
+foreach ($l in $batch.leads) {
+    $id = [string]$l.id
+    $ids = @()
+    foreach ($e in $l.evidence) {
+        $eid = 'E{0:D4}' -f $next; $next++; $ids += $eid
+        $evidence += [pscustomobject]@{ id=$eid; lead=$id; claim_type=$e.claim_type; claim=(Flat $e.claim); source_type=$e.source_type; url=(Flat $e.url); locator=(Flat $e.locator); reviewer=$reviewer; date=$Date; check='unchecked' }
+    }
+    foreach ($s in $l.searches) {
+        $searches += [pscustomobject]@{ lead=$id; date=$Date; index=$Index; query=(Flat $s.query); coverage=(Flat $s.coverage); limitations=(Flat $s.limitations); reviewer=$reviewer }
+    }
+    $decisions += [pscustomobject]@{ lead=$id; date=$Date; reviewer=$reviewer; status=$l.status; reason=(Flat $l.reason); evidence_ids=($ids -join '|'); revisit_trigger=(Flat $l.revisit_trigger); summary=(Flat $l.summary); open_question=(Flat $l.open_question); catalog_link=(Flat $l.catalog_link) }
+    if ($l.scores) {
+        $row = [ordered]@{ lead=$id }
+        foreach ($c in $criteria) { $row[$c] = if ($null -eq $l.scores.$c) { '' } else { [string]$l.scores.$c } }
+        $row.confidence = $l.scores.confidence; $row.justification = (Flat $l.scores.justification); $row.reviewer = $reviewer
+        $scores += [pscustomobject]$row
+    }
+}
+Write-Table 'evidence' $evidence @('id','lead','claim_type','claim','source_type','url','locator','reviewer','date','check')
+Write-Table 'searches' $searches @('lead','date','index','query','coverage','limitations','reviewer')
+Write-Table 'decisions' $decisions @('lead','date','reviewer','status','reason','evidence_ids','revisit_trigger','summary','open_question','catalog_link')
+Write-Table 'scores' $scores (@('lead') + $criteria + @('confidence','justification','reviewer'))
+Write-Output "Imported batch $($batch.batch) as $reviewer"

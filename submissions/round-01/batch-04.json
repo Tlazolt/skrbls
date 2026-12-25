@@ -1,0 +1,220 @@
+{"batch":"04","leads":[
+{
+ "id":"031",
+ "status":"Refuted",
+ "reason":"never lapsed: it lost ground to electric pumps but stayed in commercial manufacture and rural use, and it is still being studied.",
+ "summary":"A self-acting pump that uses water hammer to lift part of a stream's flow without fuel, following Whitehurst's manual device of 1772 and Montgolfier's automatic one of the 1790s. Electric pumps pushed it to the margins, yet a maker and rural programmes still supply it. A 2023 study says design data for the waste valve are still insufficient.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"weak",
+ "searches":[
+  {"query":"hydraulic ram pump history Whitehurst Montgolfier performance efficiency decline electric pumps","coverage":"WebSearch standard: encyclopedia pages, maker's page, period documents","limitations":"Nothing measured on displacement by electric pumps. The catalog PDF returned HTTP 403 (server error) on two curl attempts, so its content is unread and the weak rating reflects only that."},
+  {"query":"hydraulic ram pump 2025 research manufacturer in use rural water supply","coverage":"WebSearch standard: programme pages, studies and theses","limitations":"No independent current installation counts."},
+  {"query":"hydraulic ram pump 2025 experimental numerical study waste valve optimization efficiency review","coverage":"WebSearch standard: laboratory and CFD studies, 2017-2023","limitations":"Abstracts only; no matching 2025 study appeared."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"John Whitehurst built a manually controlled precursor at Oulton, Cheshire, in 1772; Joseph Michel Montgolfier made the first self-acting ram in 1796 for a paper mill at Voiron (the maker Green & Carter instead credits Pierre Montgolfier in 1798).","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Hydraulic_ram","locator":"History section"},
+  {"claim_type":"performance","claim":"A typical ram energy efficiency is 60%, with up to 80% possible.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Hydraulic_ram","locator":"Efficiency section"},
+  {"claim_type":"interruption","claim":"In the US, interest waned toward the end of the 19th century as electricity and electric pumps became widely available; the article says interest revived by the end of the 20th century.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Hydraulic_ram","locator":"History section"},
+  {"claim_type":"current_activity","claim":"Green & Carter says it holds records back to 1774 and is selling and installing considerably more rams than it did 100 years ago (the maker's own claim).","source_type":"primary","url":"https://greenandcarter.com/about-us/","locator":"About us page, full"},
+  {"claim_type":"current_activity","claim":"AIDFI, which offers a ram pump in ten sizes, reports serving over 602 villages and more than 303,000 people (its own figures, not broken down by technology).","source_type":"primary","url":"https://empowering-people-network.siemens-stiftung.org/solutions/aidfi-ram-pump/","locator":"solution profile, overview paragraph"},
+  {"claim_type":"current_activity","claim":"A 2023 study compared a CFD model of the waste valve with a laboratory ram at the University of Salerno and states that sufficient data are not available for designing the hydram and waste valve.","source_type":"primary","url":"https://ideas.repec.org/a/gam/jsusta/v15y2023i17p13104-d1229643.html","locator":"abstract only"},
+  {"claim_type":"contrary","claim":"The same 2023 abstract calls the machine essentially forgotten and abandoned in the last century, which cuts against the never-lapsed reading; the maker's account of continuous trade points the other way.","source_type":"retrospective","url":"https://ideas.repec.org/a/gam/jsusta/v15y2023i17p13104-d1229643.html","locator":"abstract only"}
+ ],
+ "scores":null
+},
+{
+ "id":"032",
+ "status":"Rediscovered",
+ "reason":"The slow, heavy pump became obsolete with fast steam engines, was rebuilt in plastic pipe from the 1980s, and a commercial river-driven version and new lab studies now pursue the obvious reassessment.",
+ "summary":"A rotating coil of pipe that takes in alternate water and air to raise water above the wheel, devised by H. A. Wirtz in Zurich in 1746. It fell out of use, was revived with light plastic pipe, and one version was in commercial production for smallholder irrigation by 2021. No independent field measurement of that commercial pump turned up in this pass.",
+ "open_question":"What discharge, delivery head and uptime does a current commercial spiral pump achieve in farmers' fields when measured independently of its maker?",
+ "revisit_trigger":"",
+ "catalog_link":"weak",
+ "searches":[
+  {"query":"Wirtz spiral pump 1746 Zurich history revived research Tailer Morgan performance head","coverage":"WebSearch standard: history article, project reports, a 2018 model paper","limitations":"Mortimer and Annable 1984 and Morgan's own publications not read. The catalog page (a print listing) returned HTTP 403; rated from URL and title."},
+  {"query":"aQysta Barsha pump spiral pump river irrigation field performance study","coverage":"WebSearch standard: EU project pages, a TU Delft abstract, a 2024 lab study","limitations":"No independent field performance study appeared; patents not searched."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"H.A. Wirtz, a pewterer of Zurich, created the spiral pump in 1746 to supply water to a dye works.","source_type":"retrospective","url":"https://lurkertech.com/water/pump/tailer/","locator":"history section"},
+  {"claim_type":"performance","claim":"Ewbank (1849) records that in 1784 a machine at Archangelsky raised a hogshead of water in a minute to an elevation of seventy-four feet, through a pipe seven-hundred-sixty feet long.","source_type":"retrospective","url":"https://lurkertech.com/water/pump/tailer/","locator":"history section quoting Ewbank"},
+  {"claim_type":"cause","claim":"These slow turning, cumbersome pumps became obsolete with the development of high speed steam engines.","source_type":"retrospective","url":"https://lurkertech.com/water/pump/tailer/","locator":"history section"},
+  {"claim_type":"history","claim":"Peter Morgan in Zimbabwe was probably the first to build a Wirtz pump after it had been forgotten and lost for more than a century.","source_type":"retrospective","url":"https://lurkertech.com/water/pump/tailer/","locator":"section introducing Morgan's account"},
+  {"claim_type":"performance","claim":"Morgan reports that a 4 meter wheel on a canal pumped 3697 liters of water per hour to 8 meters above the canal.","source_type":"primary","url":"https://lurkertech.com/water/pump/tailer/","locator":"Morgan's account quoted on the page"},
+  {"claim_type":"changed_constraint","claim":"Built with modern lightweight and inexpensive plastic pipe, the spiral pump can be mounted on and driven by a paddle wheel.","source_type":"primary","url":"https://lurkertech.com/water/pump/tailer/","locator":"model construction section"},
+  {"claim_type":"current_activity","claim":"The Barsha pump is described as the first mass-produced, commercially available spiral pump, used mainly for smallholder irrigation in a number of countries and still facing market and field challenges (co-authored with its maker, aQysta).","source_type":"primary","url":"https://repository.tudelft.nl/file/File_0d84b996-21c5-41a2-9c00-30bc26fe9e13","locator":"two-page conference abstract, 2021"},
+  {"claim_type":"current_activity","claim":"A 2024 lab prototype (1.5 m water wheel, 4 m of 3/4 inch tube) reached about 30 L per minute and a 3.3 m head; the authors say limited research has been done in this field in recent years.","source_type":"primary","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC11439012","locator":"abstract and introduction (Meseret et al., Scientific Reports 2024)"}
+ ],
+ "scores":null
+},
+{
+ "id":"033",
+ "status":"Dormant",
+ "reason":"Electric pumps have largely replaced the animal-powered wheel, and the obstacle still holds: its output is low and lifting by animal power costs about 10-20 times more than by electric motor.",
+ "summary":"An endless chain of pots or a bucketed wheel, turned mainly by draught animals, lifting irrigation water from shallow sources in South Asia and the Middle East. Motor pumps have displaced it in most places, though some small fields still use it. Whether a renewably driven version could compete at low lift was not established.",
+ "open_question":"At 1.5-10 m lift, does a metal Persian wheel driven by a small solar motor deliver water at a lower measured cost per cubic metre than a small solar pump?",
+ "revisit_trigger":"A measured cost-per-cubic-metre result showing a renewably driven wheel beating a solar or electric pump at low lift, or lasting loss of affordable electricity and diesel where draught animals are already kept.",
+ "catalog_link":"weak",
+ "searches":[
+  {"query":"Persian wheel saqiya water lift decline replaced by diesel electric pumps efficiency measured study","coverage":"WebSearch standard: FAO water-lifting paper, encyclopedia, JRC and ICAR items","limitations":"No modern measured comparison with motor pumps. The JRC record page was temporarily unavailable. Catalog link is a YouTube video, checked by title only."},
+  {"query":"Persian wheel rahat research improvement 2024 micro hydro solar powered design still used Pakistan India","coverage":"WebSearch standard: adjacent waterwheel and solar pumping work","limitations":"No 2024 study on improving the wheel appeared; a Pakistan solar comparison PDF returned HTTP 403."},
+  {"query":"animal-powered Persian wheel modern improvement bullock-driven water lifting 2020s study why abandoned tubewells electricity India Pakistan history","coverage":"none, the search was refused","limitations":"Not performed: the turn-wide WebSearch budget shared by all agents was exhausted."}
+ ],
+ "evidence":[
+  {"claim_type":"performance","claim":"Molenaar's figures for animal-powered Persian wheels: 8-10 m3/h at 9 m, 10-12 at 6 m, 15-17 at 3 m and 20-22 at 1.5 m, implying efficiency in the order of 50% at medium lifts such as 6 m.","source_type":"retrospective","url":"https://www.fao.org/4/ah810e/AH810E05.htm","locator":"FAO Irrigation and Drainage Paper 43, section 3.4.1"},
+  {"claim_type":"performance","claim":"A modernised metal Persian wheel lifting 153 m3/h through 0.75 m implies that efficiencies as high as 75% are possible.","source_type":"retrospective","url":"https://www.fao.org/4/ah810e/AH810E05.htm","locator":"section 3.4.2, citing Roberts and Singh"},
+  {"claim_type":"interruption","claim":"Persian wheels and norias are tending to be replaced by more modern mechanical water lifting techniques as they are old-fashioned and low in output.","source_type":"retrospective","url":"https://www.fao.org/4/ah810e/AH810E05.htm","locator":"section 3.4.1"},
+  {"claim_type":"interruption","claim":"Although a few are still in use, almost everyone has switched to electric pumps.","source_type":"retrospective","url":"https://www.ecomena.org/persian-wheel-for-lifting-water-another-ancient-innovation","locator":"article text"},
+  {"claim_type":"cause","claim":"The cost of lifting water by animal power is about 10-20 times more than electric motors.","source_type":"retrospective","url":"https://epubs.icar.org.in/index.php/IndFarm/article/download/115849/47687/331723","locator":"Indian Farming, July 2022, p. 5"},
+  {"claim_type":"cause","claim":"Farmers near Udaipur, some of whom had moved to electric pumps, say the rahat cannot raise large quantities of water; the piece adds that it can only use open wells no more than 12 metres deep.","source_type":"primary","url":"https://www.videovolunteers.org/the-last-persian-wheel/","locator":"article text accompanying interviews, undated"},
+  {"claim_type":"current_activity","claim":"The Persian wheel is still used in India to irrigate small fields; the authors propose research on upgrading historical lifts by replacing muscle power with natural sources of energy.","source_type":"retrospective","url":"https://epubs.icar.org.in/index.php/IndFarm/article/download/115849/47687/331723","locator":"Indian Farming, July 2022, p. 6"},
+  {"claim_type":"contrary","claim":"The same article says the wheel is commonly used for irrigation in North Indian states, with an average discharge of 14,000-18,000 litres/hour at 5-10 m, which is at odds with near-total replacement and higher than Molenaar's figures.","source_type":"retrospective","url":"https://epubs.icar.org.in/index.php/IndFarm/article/download/115849/47687/331723","locator":"Indian Farming, July 2022, p. 4"}
+ ],
+ "scores":{"impact":2,"change":0,"gap":null,"evidence":2,"feasibility":2,"affordability":2,"access":2,"transfer":2,"confidence":"low","justification":"Niche value for smallholders with shallow water; the animal-power cost barrier still holds. Gap is blank because one article proposes research on non-muscle drives but the search for existing work was cut short. Confidence is low because accounts of current use conflict and the performance figures are second-hand."}
+},
+{
+ "id":"034",
+ "status":"Rediscovered",
+ "reason":"The chain-and-washer lift was reworked as the PVC rope pump from the 1980s and is in routine use, with an estimated 70,000 installed in Nicaragua by 2010.",
+ "summary":"A chain of discs or pallets raising water through a tube or trough, used for irrigation in China from at least the 1st century AD and for low-lift irrigation elsewhere into the 1800s. The same principle returned as the cheap rope pump, used for community and household wells. When and why traditional chain-pump irrigation declined was not established.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"weak",
+ "searches":[
+  {"query":"rope pump history Chinese chain pump revival Nicaragua number installed","coverage":"WebSearch standard: encyclopedia pages, IRC and WSP reports, Dutch heritage and SuSanA records","limitations":"Only search for this lead; the shared search budget ran out before a second. IRC, WSP and Akvopedia pages returned HTTP 403. Irrigation-specific decline and rope pump irrigation performance not checked. Catalog link is a YouTube lesson, checked by title only."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"From the 1st century onwards, chain pumps were widespread in the Chinese countryside; the square-pallet type was used mostly for irrigation.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Chain_pump","locator":"China section"},
+  {"claim_type":"history","claim":"Examples of chain pumps used for low-lift irrigation are known in the nineteenth century.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Chain_pump","locator":"Near East and Europe section"},
+  {"claim_type":"changed_constraint","claim":"In the 1980s Reinder van Tijen taught communities to make rope pumps from simple available parts using PVC pipes and plastic moldings.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Chain_pump","locator":"rope pump paragraph"},
+  {"claim_type":"current_activity","claim":"Introduced in Nicaragua around 1985, rope pumps numbered an estimated 70,000 by 2010, about 50,000 of them on private wells of rural families and farmers; many are now being replaced by electric pumps.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Chain_pump","locator":"rope pump paragraph"},
+  {"claim_type":"performance","claim":"The Nicaraguan rope pump, a centuries-old design refined in the 1980s and 1990s, is said to operate as well as the Afridev and India Mark II pumps at groundwater depths of up to 50 meters.","source_type":"retrospective","url":"https://www.susana.org/knowledge-hub/resources?id=4251","locator":"abstract only (WSP/CWSA 2001 report)"},
+  {"claim_type":"current_activity","claim":"In 2010 there were 70.000 rope pumps installed in Nicaragua, covering over 30% of rural water supply.","source_type":"retrospective","url":"https://canonvannederland.nl/en/id/124281","locator":"timeline entry"}
+ ],
+ "scores":null
+},
+{
+ "id":"035",
+ "status":"Refuted",
+ "reason":"never lapsed: rural electrification and cheap fuel shrank the market sharply, but water-pumping windmills stayed in manufacture and ranch use.",
+ "summary":"A many-bladed windmill driving a water pump, developed in the US from 1854 for stock and household water. Electrification almost eliminated the market, but the machines are still made and used on remote ranches and small farms. No lapsed idea to reassess was identified.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"multiblade windmill water pumping history decline rural electrification Aermotor still manufactured 2025","coverage":"WebSearch standard: National Park Service article, encyclopedia, extension and history pages","limitations":"Only search for this lead; the shared search budget ran out before a second. Aermotor's own site returned HTTP 403, so current manufacture rests on an encyclopedia article."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"In 1854 Daniel Halliday invented the American multiblade windmill using wooden blades.","source_type":"retrospective","url":"https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/agricultural-land-and-environment/water/livestock-watering/590305-4_wind_energy.pdf","locator":"p. 1 (BC factsheet, January 2006)"},
+  {"claim_type":"performance","claim":"The factsheet sizes multiblade mills at 20% overall efficiency (usual range 10-30%) and says winds under 12 kph are generally not practical for water pumping.","source_type":"retrospective","url":"https://www2.gov.bc.ca/assets/gov/farming-natural-resources-and-industry/agriculture-and-seafood/agricultural-land-and-environment/water/livestock-watering/590305-4_wind_energy.pdf","locator":"p. 2"},
+  {"claim_type":"interruption","claim":"After the 1935 Rural Electrification Act farms could use electric pumps, and falling demand almost eliminated the windmill market.","source_type":"retrospective","url":"https://www.nps.gov/articles/windmills.htm","locator":"Decline of Windmill Manufacturing section"},
+  {"claim_type":"current_activity","claim":"Today, water pumping windmills continue to be used on rural ranches and small-scale farms.","source_type":"retrospective","url":"https://www.nps.gov/articles/windmills.htm","locator":"end of article"},
+  {"claim_type":"current_activity","claim":"Aermotor, a maker of wind-powered water pumps, operates from a 40,000-square-foot facility in San Angelo, Texas.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Aermotor_Windmill_Company","locator":"lead and history sections"}
+ ],
+ "scores":null
+},
+{
+ "id":"036",
+ "status":"Rediscovered",
+ "reason":"The Atacama plant ran for some decades and disappeared, and solar distillation is now studied and used again, including newer evaporator designs.",
+ "summary":"Charles Wilson built a glass-covered solar distillation plant at Las Salinas in 1872 to make drinking water from mineralised water. Sources conflict on its output, and none opened says why it closed. Solar distillation has since become an active research field.",
+ "open_question":"What collector area and daily yield did Harding's 1883 account record for Las Salinas itself, and is the yield per square metre physically consistent with a single-effect basin still at that site?",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"Las Salinas Chile 1872 solar still Charles Wilson 4700 square meters output per day abandoned pipeline Harding 1883","coverage":"WebSearch standard: Arellano-Escudero papers, repository PDFs, encyclopedia","limitations":"Only search for this lead; the shared search budget ran out before a second. Three core.ac.uk PDFs returned HTTP 403, possibly including the paper on why the plant was discarded. Harding 1883 not read. Plant area not confirmed in any opened file."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"Las Salinas, designed and built by the Swedish engineer Carlos (Charles) Wilson, was installed in the Atacama in 1872; a windmill raised mineralised water from a 40 m well into shallow glass-covered tanks.","source_type":"retrospective","url":"https://www.minciencia.gob.cl/uploads/pdf_encrustados/LibroIngenioChileno_digital-.pdf","locator":"PDF p. 69"},
+  {"claim_type":"history","claim":"Two more solar plants were built before 1907; the book says that together they came to produce about 20,000 litres of distilled water a day and ran for some decades (unclear whether Las Salinas is counted).","source_type":"retrospective","url":"https://www.minciencia.gob.cl/uploads/pdf_encrustados/LibroIngenioChileno_digital-.pdf","locator":"PDF p. 69"},
+  {"claim_type":"interruption","claim":"A 2017 site visit found no trace of the glass panels or timber structures, which would have stood there for some decades in the late 19th and early 20th centuries.","source_type":"primary","url":"https://upcommons.upc.edu/server/api/core/bitstreams/8be86361-1bf0-472e-98c8-12e031d64a58/content","locator":"Roca-Rosell, Quaderns d'Historia de l'Enginyeria XVI, 2018, visit narrative"},
+  {"claim_type":"performance","claim":"The plant had a maximum daily production capacity of almost 20,000 litres for human and animal consumption; Josiah Harding systematised the only information known about it.","source_type":"retrospective","url":"https://dialnet.unirioja.es/descarga/articulo/9416712.pdf","locator":"Arellano Escudero, Historia 396, 2014, p. 12"},
+  {"claim_type":"contrary","claim":"The plant operated continuously for 40 years and distilled an average of 22.7 m3 of water a day, using effluent from mining operations as feed.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Solar_desalination","locator":"History section"},
+  {"claim_type":"contrary","claim":"A 22.7 m3 daily average cannot be reconciled with a maximum of almost 20 m3 for the same plant, and the sources also differ on the feed water, so the performance record needs checking against Harding.","source_type":"inference","url":"https://dialnet.unirioja.es/descarga/articulo/9416712.pdf","locator":"reviewer comparison of the three sources above"},
+  {"claim_type":"cause","claim":"General, not specific to Las Salinas: with inexpensive water delivery and abundant low-cost energy, solar distillation has been viewed as cost-prohibitive and impractical.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Solar_desalination","locator":"History section"},
+  {"claim_type":"current_activity","claim":"Solar stills are employed in many small desalination and distillation plants, direct methods reach 4-5 L/m2/day, and newer photothermal and passive designs are being studied.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Solar_desalination","locator":"Methods sections"}
+ ],
+ "scores":null
+},
+{
+ "id":"037",
+ "status":"Rediscovered",
+ "reason":"Freeze desalination stayed at pilot and laboratory scale, and researchers are now pursuing the obvious reassessment using cold from LNG regasification.",
+ "summary":"Seawater is partly frozen and the ice separated, washed and melted; the US built a demonstration plant for it near Wilmington, North Carolina, in the 1960s. A 2022 review reports no working plants beyond research units, with ice washing a persistent cost. LNG cold has renewed research interest.",
+ "open_question":"Can a pilot freeze unit driven by LNG cold produce potable water from seawater continuously without using 40-50% of the ice mass as wash water?",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"freeze desalination pilot plants Office of Saline Water 1960s why abandoned ice washing reverse osmosis","coverage":"WebSearch standard: magazine history, OTA report, Minerals Yearbooks, federal records guides","limitations":"No opened source says why the freezing pilot stopped. OTA report returned HTTP 403, yearbook pages refused this client, one magazine returned HTTP 429. The catalog page returned HTTP 403; its identity (Nebbia and Menozzi, Desalination, 1968) was checked through Crossref."},
+  {"query":"LNG cold energy freeze desalination review 2025 pilot plant","coverage":"WebSearch standard: reviews and modelling studies","limitations":"No LNG-driven pilot plant result appeared; the main review opened covers 2011-2021."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"Badger's company was chosen to design and engineer a freezing demonstration plant near Wilmington, North Carolina, one of the federal saline water demonstration plants.","source_type":"retrospective","url":"https://www.sciencehistory.org/stories/magazine/nor-any-drop-to-drink/","locator":"article text"},
+  {"claim_type":"cause","claim":"Programme context, not specific to freezing: after rain returned, Congress had little reason to keep subsidising demonstration plant water (stated for the Freeport evaporation plant).","source_type":"retrospective","url":"https://www.sciencehistory.org/stories/magazine/nor-any-drop-to-drink/","locator":"article text"},
+  {"claim_type":"cause","claim":"After suspension freezing, washing needs fresh water equal to 40-50 wt% of the ice obtained; the review concludes that plants using washing are not economically feasible and that no working plants are installed besides research plants.","source_type":"retrospective","url":"https://www.nature.com/articles/s41545-022-00158-1","locator":"post-treatment discussion (Najim, npj Clean Water, 2022)"},
+  {"claim_type":"changed_constraint","claim":"LNG regasification wastes a large amount of cold energy, about 830 kJ/kg, which can be used for freeze desalination.","source_type":"retrospective","url":"https://www.nature.com/articles/s41545-022-00158-1","locator":"LNG section"},
+  {"claim_type":"current_activity","claim":"Several experimental and modelling studies combine freeze desalination with LNG cold, including hybrids with membrane distillation; most freeze desalination work is still at desktop scale, with only a few pilot studies.","source_type":"retrospective","url":"https://www.nature.com/articles/s41545-022-00158-1","locator":"LNG cold energy and future prospects sections"},
+  {"claim_type":"contrary","claim":"The review cautions that the common way of reporting energy use for LNG-cold freeze desalination may be erroneous, so claims of beating reverse osmosis need care.","source_type":"retrospective","url":"https://www.nature.com/articles/s41545-022-00158-1","locator":"energy and cost section"}
+ ],
+ "scores":null
+},
+{
+ "id":"038",
+ "status":"Refuted",
+ "reason":"never lapsed: the vapour-compression process fitted to Second World War-era submarines and ships is still sold for marine offshore use.",
+ "summary":"A still that compresses its own vapour to reuse the heat, making fresh water on vessels without a steam supply. It was fitted to US submarines and other ships around the Second World War, and units of the same type are sold today for offshore platforms. No lapsed idea to reassess was identified.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"weak",
+ "searches":[
+  {"query":"vapor compression distillation shipboard fresh water history Kleinschmidt still World War II submarines","coverage":"WebSearch standard: encyclopedia pages, period marine engineering items","limitations":"Original trial reports not read; a Royal Navy article returned an empty response. The catalog page (a land-based 1,500 ton/day nuclear plant unit) returned HTTP 403; title checked through Crossref."},
+  {"query":"mechanical vapor compression desalination marine offshore commercial units 2025 manufacturer cruise ships","coverage":"WebSearch standard: vendor and trade pages","limitations":"Current figures are vendor marketing; market share by process not established."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"R.V. Kleinschmidt developed a compression still at Arthur D. Little; E. B. Badger and Sons made them for the US Navy, for submarines, destroyer escorts and tank landing ships.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Distilling_ship","locator":"article text"},
+  {"claim_type":"performance","claim":"A newly cleaned still produced about 200 gallons of fresh water per gallon of diesel, falling to about 100 after 700 hours of operation because of scale.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Distilling_ship","locator":"article text"},
+  {"claim_type":"history","claim":"Vapour-compression distillers were installed on US submarines shortly before World War 2 and are used where no adequate steam supply is available.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Evaporator_(marine)","locator":"Vapour-compression distillers section"},
+  {"claim_type":"current_activity","claim":"Alfa Laval sells the ORCA Offshore vacuum vapor compression freshwater generator (20-120 m3/24h) and reports more than 400 units delivered worldwide over more than 30 years (vendor figures).","source_type":"primary","url":"https://www.alfalaval.com/products/process-solutions/fresh-water-generation/mechanical-vapour-compression/orca-mechanical-vapour-compressor/","locator":"product page"}
+ ],
+ "scores":null
+},
+{
+ "id":"039",
+ "status":"Refuted",
+ "reason":"never lapsed: multiple-effect humidification is a modern development, published by ZAE Bayern authors in 1999, and humidification-dehumidification is still actively researched.",
+ "summary":"A low-temperature still that evaporates salt water into air and condenses it separately while recovering heat, meant for small off-grid supply. A multiple-effect version from the University of Munich was optimised by ZAE Bayern, and the wider technique is still studied. Cost and energy efficiency remain the open issues.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"multiple-effect humidification dehumidification desalination history development ZAE Bayern commercial systems review","coverage":"WebSearch standard: theses, reviews, a project abstract","limitations":"No dated commercial deployment record; fate of commercial MEH products not checked. The MIT review returned HTTP 429. The catalog page (Ben Amara et al., Desalination, 2004) returned HTTP 403; identity checked through Crossref."},
+  {"query":"humidification dehumidification desalination 2025 review research progress pilot gained output ratio","coverage":"WebSearch standard: 2024-2025 reviews","limitations":"No pilot-plant gain output ratio data appeared."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"ZAE Bayern and T.A.S. GmbH optimised an MEH distillation method originally developed at the University of Munich, for 0.5-2 m3/d stand-alone use driven by solar energy or diesel generator waste heat.","source_type":"primary","url":"https://sel.me.wisc.edu/trnsys/validation/abstracts/desalination/5.htm","locator":"abstract only (Muller-Holst, Engelhardt and Scholkopf, Desalination, July 1999)"},
+  {"claim_type":"current_activity","claim":"A 2011 TU Munich doctoral thesis studied a solar humidification-dehumidification system with phase change material packing.","source_type":"primary","url":"https://www.epc.ed.tum.de/fileadmin/w00cgc/td/Forschung/Dissertationen/Hassabou11.pdf","locator":"title page and abstract"},
+  {"claim_type":"current_activity","claim":"A 2025 review finds humidification-dehumidification a viable approach for decentralized small-scale freshwater production as regards economics and gain output ratio, but in need of significant refinement.","source_type":"retrospective","url":"https://www.techscience.com/fhmt/v23n3/62755/html","locator":"abstract only (Hussein, Ramiar and Amori, Frontiers in Heat and Mass Transfer)"}
+ ],
+ "scores":null
+},
+{
+ "id":"040",
+ "status":"Refuted",
+ "reason":"never lapsed: electrodialysis has been a commercial brackish groundwater process for decades and is still being developed, including solar-powered versions.",
+ "summary":"An electric field draws salts out of brackish water through ion-exchange membranes. It has long been used commercially, lost ground to reverse osmosis, and is still being developed, including solar-powered reversal units field-tested in India. No lapsed idea to reassess was identified.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"electrodialysis reversal brackish water history Ionics first plants 1950s still widely used capacity","coverage":"WebSearch standard: reviews, a Bureau of Reclamation report, patents, a water utility manual preview","limitations":"No current installed capacity figure; one review PDF returned HTTP 403."},
+  {"query":"solar-powered electrodialysis brackish groundwater 2025 pilot MIT village scale","coverage":"WebSearch standard: MIT field trial papers, 2014-2020","limitations":"No 2025 village-scale result appeared."}
+ ],
+ "evidence":[
+  {"claim_type":"performance","claim":"A three-week Honolulu field study upgraded brackish water to potable quality with rejection of ionized salts above 80 percent and no pretreatment; production averaged about 420 gpd.","source_type":"primary","url":"https://manoa.hawaii.edu/wrrc/wrrc-publication/electrodialysis-for-desalting-hawaiian-brackish-ground-water-a-field-study/index.php","locator":"abstract only (Lau and Chou, July 1970)"},
+  {"claim_type":"history","claim":"In 1984 electrodialysis and reverse osmosis were the most economical commercial processes for desalting brackish water, although reverse osmosis had become more popular.","source_type":"retrospective","url":"https://www.usbr.gov/tsc/techreferences/rec/REC-ERC-84-24.pdf","locator":"introduction (REC-ERC-84-24)"},
+  {"claim_type":"current_activity","claim":"Electrodialysis has been a commercial technology for decades, primarily for groundwater desalination.","source_type":"retrospective","url":"https://pmc.ncbi.nlm.nih.gov/articles/PMC8147136","locator":"section 1, introduction (Xu et al., Membranes, 2021)"},
+  {"claim_type":"current_activity","claim":"A 6 m3/day photovoltaic electrodialysis reversal prototype field-tested in Chelluru, India, had estimated capital and lifetime costs 34% and 45% lower than a conventionally designed system.","source_type":"primary","url":"https://www.gear.mit.edu/s/2020-Desalination_PV.pdf","locator":"abstract and introduction (He et al., Desalination 476, 2020)"}
+ ],
+ "scores":null
+}
+]}

@@ -1,0 +1,195 @@
+{"batch":"01","leads":[
+{
+ "id":"001",
+ "status":"Screened",
+ "reason":"History holds (a 1960 county survey plus 1950s field measurements), but no source read says the Carter County spreaders lapsed or why, or that a constraint has changed. Current work was not searched.",
+ "summary":"Earth dikes diverted flood runoff onto dry rangeland; a 1960 survey reports 638 miles of dikes and ditches on 52,853 acres in the local conservation district. Two 1950s studies in southeastern and eastern Montana measured large forage gains, and also noted unwetted lower dikes, silting and salt risk. Whether the county's systems still work is open.",
+ "open_question":"Of the water-spreading dikes built in Carter County by 1960, what share is still intact in public lidar or imagery, and do intact cells show higher growing-season greenness than adjacent unspread ground?",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[
+  {"query":"water spreading dikes range vegetation forage yield eastern Montana study 1960s Journal of Range Management floodwater spreaders evaluation","coverage":"WebSearch standard: 10 links with a generated summary","limitations":"The only search that ran in this batch. It surfaced Miller, McQueen, Branson, Shown and Buller, 'An Evaluation of Range Floodwater Spreaders' (J. Range Manage.), which was not read; it may explain where spreaders failed and should be read first."},
+  {"query":"Miller McQueen Branson 1969 \"An evaluation of range floodwater spreaders\" repository.arizona.edu spreaders failed salinity soil permeability","coverage":"none: refused because the shared WebSearch budget was used up","limitations":"No search for the present condition of the dikes, later evaluations or patents."}
+ ],
+ "evidence":[
+  {"claim_type":"history","claim":"The 1960 county water survey states that since the Box Elder Soil Conservation District was organised, 'Water spreading facilities have been developed on 52,853 acres which includes 638 miles of dikes and ditches.'","source_type":"primary","url":"https://dnrc.mt.gov/_docs/water/Survey-Books/CarterWRS_1960.pdf","locator":"printed p.19 (PDF p.26), page image read"},
+  {"claim_type":"history","claim":"The survey quotes a May 1959 BLM report: 'The Little Missouri River Basin is a pioneer area in the development of water spreading', with dikes spreading water diverted by a dam and canal onto bottom land.","source_type":"primary","url":"https://dnrc.mt.gov/_docs/water/Survey-Books/CarterWRS_1960.pdf","locator":"printed p.14 (PDF p.21), page image read; re-check of E001: holds (a record from the time, so primary rather than retrospective)"},
+  {"claim_type":"contrary","claim":"The quoted BLM report warns that soils heavily salted within seepage depth of the applied water 'may concentrate these salts on the surface and destroy the value of the development.'","source_type":"primary","url":"https://dnrc.mt.gov/_docs/water/Survey-Books/CarterWRS_1960.pdf","locator":"printed p.14 (PDF p.21)"},
+  {"claim_type":"performance","claim":"On a spreader about 5 miles west of Alzada (about 275 acres spread from about 1,060 acres of drainage), average oven-dry yield in 1952-55 was 988 pounds per acre against 374 on the controls, '2.6 times greater'.","source_type":"primary","url":"https://repository.arizona.edu/server/api/core/bitstreams/963219bc-9b74-48d4-b46e-c2e4b6d0d6fb/content","locator":"Branson 1956, J. Range Manage. 9(4):187-191, full article"},
+  {"claim_type":"performance","claim":"Construction cost $9.96 per acre (1949-1950, including seeding the dikes); maintenance varied 'from almost nothing on some spreaders to $6.55 (1950 through 1955) per acre on the water spreader of this study'.","source_type":"primary","url":"https://repository.arizona.edu/server/api/core/bitstreams/963219bc-9b74-48d4-b46e-c2e4b6d0d6fb/content","locator":"Branson 1956, pp.188-189"},
+  {"claim_type":"contrary","claim":"Flood water 'did not reach the lower dikes during any of the years of study', although the lower part still benefited to some extent from held snow, rain and slope runoff.","source_type":"primary","url":"https://repository.arizona.edu/server/api/core/bitstreams/963219bc-9b74-48d4-b46e-c2e4b6d0d6fb/content","locator":"Branson 1956, Forage Production section"},
+  {"claim_type":"performance","claim":"On the Sadie Flat system about 6 miles west of Miles City (not in Carter County), built 1951, production from 1955 to 1959 on western wheatgrass sites rose on average 62 percent with flooding and 189 percent with temporary ponding; on the blue grama area it rose 353 percent with flooding.","source_type":"primary","url":"https://repository.arizona.edu/handle/10150/649583","locator":"Houston 1960, J. Range Manage. 13(6):289-293, full article"},
+  {"claim_type":"contrary","claim":"Of 1,200 acres probably 900 or less got extra water in most years; the author puts a realistic overall gain at 'something on the order of 150-200 percent', and says silting on erosive soils 'may reduce the effective duration of the systems'.","source_type":"primary","url":"https://repository.arizona.edu/handle/10150/649583","locator":"Houston 1960, Discussion, p.292"},
+  {"claim_type":"performance","claim":"Cost to date was $2.35 per acre, or $0.29 per acre per year, against a possible gross return of $2.25 to $3.00 per acre per year.","source_type":"primary","url":"https://repository.arizona.edu/handle/10150/649583","locator":"Houston 1960, Costs and Returns"}
+ ],
+ "scores":{"impact":2,"change":null,"gap":null,"evidence":4,"feasibility":3,"affordability":3,"access":3,"transfer":3,"confidence":"low","justification":"The survey and two field studies are public and read, but the measurements come from two sites (one outside Carter County), the present state of the dikes is unknown, and later work was barely searched."}
+},
+{
+ "id":"002",
+ "status":"Rediscovered",
+ "reason":"The prism-glass industry lost to electric light and glass block by the early 1930s, and microstructured prismatic window films now pursue the obvious reassessment of the same optics.",
+ "summary":"Prism tiles in storefront transoms redirected daylight deeper into shops and were widely used until the 1920s. The industry ended in the 1930s; Berkeley Lab has since measured and simulated prismatic films that do the same job. The narrow awning-plus-transom question is not answered by anything read, and it was not searched.",
+ "open_question":"In storefronts where the awning sat above the prism transom, how much rear-of-shop daylight did the lowered awning remove, compared with ordinary glass under the same awning?",
+ "revisit_trigger":"",
+ "catalog_link":"weak",
+ "searches":[{"query":"(not run)","coverage":"none: shared WebSearch budget used up; sources opened directly by URL","limitations":"No search for awning-transom studies, patents or current products. The catalog page (CAMEO 'Luxfer prism glass') returned 403 and was not opened, so 'weak' rests on the sibling CAMEO entry, which says nothing about awnings or Alberta."}],
+ "evidence":[
+  {"claim_type":"history","claim":"Prismatic glass was 'a highly successful building material in the United States between the turn of the century and the 1920s'.","source_type":"retrospective","url":"https://online.ucpress.edu/jsah/article-abstract/54/1/24/58696/The-Century-s-Triumph-in-Lighting-The-Luxfer-Prism","locator":"Neumann 1995, JSAH 54(1):24-53, abstract only"},
+  {"claim_type":"cause","claim":"'In the early 1930s prismatic glass finally lost the competition with electrical lighting and new structural daylighting devices such as hollow glass blocks.'","source_type":"retrospective","url":"https://online.ucpress.edu/jsah/article-abstract/54/1/24/58696/The-Century-s-Triumph-in-Lighting-The-Luxfer-Prism","locator":"Neumann 1995, abstract only"},
+  {"claim_type":"cause","claim":"Luxfer produced prism glass commercially from 1896, often for the upper third of storefronts; electric lighting and hollow glass blocks removed the need and 'it was no longer manufactured after 1936'.","source_type":"retrospective","url":"https://cameo.mfa.org/wiki/Prismatic_glass","locator":"full entry; it cites Neumann, so it is not independent"},
+  {"claim_type":"cause","claim":"The page says the benefit of prism glass and transoms 'declined as electric lighting improved in efficiency and affordability, particularly with the mid-century introduction of fluorescent lighting', and that where awnings were removed stores were often 'too brightly lit, hot and stuffy'.","source_type":"retrospective","url":"https://albertashistoricplaces.com/2015/01/29/high-tech-windows-circa-1910/","locator":"uncited blog post, 2015; re-check of E002: holds as a statement of what the page says, not as the cause of the industry's decline"},
+  {"claim_type":"contrary","claim":"'Some storefronts with traditional glass transoms had the awning placed below the transom, others, had the awning installed above the transom.'","source_type":"retrospective","url":"https://www.nps.gov/orgs/1739/upload/preservation-brief-44-awnings.pdf","locator":"NPS Preservation Brief 44, p.12"},
+  {"claim_type":"contrary","claim":"Fabric awnings lost ground after World War II to modernist architecture, air conditioning and aluminum awnings.","source_type":"retrospective","url":"https://www.nps.gov/orgs/1739/upload/preservation-brief-44-awnings.pdf","locator":"history section"},
+  {"claim_type":"contrary","claim":"On these dates the postwar loss of awnings came after prism glass had already lost its market, so it could explain why particular transoms were covered but not why the industry ended.","source_type":"inference","url":"https://www.nps.gov/orgs/1739/upload/preservation-brief-44-awnings.pdf","locator":"reviewer's reasoning from the Neumann and NPS rows"},
+  {"claim_type":"changed_constraint","claim":"A roll-to-roll-manufacturable prismatic film on south clerestory windows significantly raised rear-of-room illuminance against a venetian-blind reference on clear days from equinox to winter solstice, and slightly under cloud; perceptible glare was reduced to imperceptible with an added diffusing film.","source_type":"primary","url":"https://eta-publications.lbl.gov/publications/empirical-assessment-prismatic","locator":"Thanachareonkit et al. 2013, abstract only; full-scale testbed furnished as a private office; re-check of E003 and of the daylighting.md pilot note: hold"},
+  {"claim_type":"current_activity","claim":"Simulations gave 39-43% lighting energy savings in a 12 m deep south-facing zone compared with the same zone with no lighting controls, glare for seated views toward the window, and a projected simple payback of 2-6 years at mature market costs.","source_type":"primary","url":"https://eta-publications.lbl.gov/publications/daylight-performance-microstructured","locator":"McNeil et al. 2017, Building and Environment 113, abstract only; simulation"}
+ ],
+ "scores":null
+},
+{
+ "id":"003",
+ "status":"Refuted",
+ "reason":"never lapsed: qanats remain in use in Iran and under active study and restoration; the eleven World Heritage qanats are described as still active water carriers.",
+ "summary":"Qanats are gravity-fed underground channels that carry groundwater to settlements and fields. Many have been damaged and groundwater has declined since the 1980s, but they remain in use and local governments pursue restoration.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[{"query":"(not run)","coverage":"none: shared WebSearch budget used up; sources opened directly by URL","limitations":"No search for contrary evidence or other current work."}],
+ "evidence":[
+  {"claim_type":"current_activity","claim":"'The eleven qanats forming this property are still active water carriers' and 'continue to provide the essential resource water sustaining Iranian settlements and gardens'.","source_type":"retrospective","url":"https://whc.unesco.org/en/list/1506/","locator":"property description; inscribed 2016"},
+  {"claim_type":"current_activity","claim":"The article reports that 'the number of QWSs in Iran is 32,698, annually extracting more than 8 billion cubic meters of groundwater, about 15% of the total discharge', citing a 2004 source.","source_type":"retrospective","url":"https://www.sciencedirect.com/science/article/pii/S2352801X23000887","locator":"section snippet only; second-hand figure"},
+  {"claim_type":"interruption","claim":"'Since the 1980s, so much damage to the QWSs and the decline in the groundwater level has become apparent owing to human activities and global climate change', and restoration is pursued by local governments.","source_type":"retrospective","url":"https://www.sciencedirect.com/science/article/pii/S2352801X23000887","locator":"introduction snippet only"},
+  {"claim_type":"current_activity","claim":"A 2023 GIS-based study found qanat performance worst on resiliency and intermediate on reliability, and proposed a framework for keeping them sustainable.","source_type":"primary","url":"https://www.sciencedirect.com/science/article/pii/S2352801X23000887","locator":"Groundwater for Sustainable Development 23:100988, abstract only"}
+ ],
+ "scores":null
+},
+{
+ "id":"004",
+ "status":"Rediscovered",
+ "reason":"Tarun Bharat Sangh has been reviving johads since the mid-1980s, so the obvious reassessment is under way; the stronger claim that johads were the traditional, drought-beating method is disputed.",
+ "summary":"Johads are small earthen bunds that hold monsoon runoff and recharge groundwater in Rajasthan. An NGO has promoted them for decades and reports thousands of structures. A 2011 study found weak historical evidence for the tradition story and doubted that the structures drought-proof villages.",
+ "open_question":"Through multi-year drought, do villages with johads keep groundwater levels or irrigated area better than matched villages without them, once pumping is accounted for?",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[{"query":"(not run)","coverage":"none: shared WebSearch budget used up; sources opened directly by URL","limitations":"No search for later hydrological studies, so the open question may already be answered. No measured original performance was read."}],
+ "evidence":[
+  {"claim_type":"history","claim":"Tarun Bharat Sangh (TBS) has been active in promoting johads and related structures since the mid-1980s.","source_type":"retrospective","url":"https://www.uni-hohenheim.de/fileadmin/einrichtungen/490c/Art4-3-5.pdf","locator":"Gupta 2011, Water Alternatives 4(3):347-364, pp.353-360; fieldwork 2003-2004"},
+  {"claim_type":"contrary","claim":"The author writes that 'we do not find evidence in the archival records and official documents that small earthen bunds were traditionally the preferred mode of rainwater harvesting and irrigation, or that they provided an effective solution to water crises in periods of drought.'","source_type":"retrospective","url":"https://www.uni-hohenheim.de/fileadmin/einrichtungen/490c/Art4-3-5.pdf","locator":"p.353"},
+  {"claim_type":"cause","claim":"The author suggests, as a possibility only, that farmers with better resources began to neglect johads in favour of concrete anicuts and tube wells.","source_type":"retrospective","url":"https://www.uni-hohenheim.de/fileadmin/einrichtungen/490c/Art4-3-5.pdf","locator":"p.357"},
+  {"claim_type":"contrary","claim":"The paper cites Ray and Bijarnia (2006) that in Bhaonta, after TBS harvesting work, 'the consumption of groundwater far exceeded its recharge in the late 1990s'.","source_type":"retrospective","url":"https://www.uni-hohenheim.de/fileadmin/einrichtungen/490c/Art4-3-5.pdf","locator":"p.360; second-hand"},
+  {"claim_type":"current_activity","claim":"TBS reports '90 billion liters of water harvested every year through 13800 rainwater harvesting structures'.","source_type":"primary","url":"https://tarunbharatsangh.in/","locator":"home page; self-reported and unaudited"}
+ ],
+ "scores":null
+},
+{
+ "id":"005",
+ "status":"Refuted",
+ "reason":"never lapsed: khadin runoff farming is described as practised since the 15th century and still in use in Jaisalmer district.",
+ "summary":"A khadin is an earth bund that ponds runoff so that crops can grow on the stored soil moisture. It is a continuing farming system with low reported productivity; the newest source read on its extent is from 2004.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[{"query":"(not run)","coverage":"none: shared WebSearch budget used up; sources opened directly by URL","limitations":"No source later than 2004 on current extent."}],
+ "evidence":[
+  {"claim_type":"history","claim":"'Khadin cultivation is a typical land use system of runoff farming followed since 15th century in 100–200mm rainfall zone in Jaisalmer district of western Rajasthan.'","source_type":"retrospective","url":"https://www.sciencedirect.com/science/article/abs/pii/S0140196303001058","locator":"Prasad et al. 2004, J. Arid Environments 58(1):87-96, abstract"},
+  {"claim_type":"current_activity","claim":"'Out of 38,40,100ha area of Jaisalmer, khadins occupy about 28,400ha. More than 500 khadins are located in different depressions', citing a 1992 appraisal.","source_type":"retrospective","url":"https://www.sciencedirect.com/science/article/abs/pii/S0140196303001058","locator":"section snippet only"},
+  {"claim_type":"contrary","claim":"The abstract states that 'the productivity from khadin cultivation remains low due to many factors.'","source_type":"retrospective","url":"https://www.sciencedirect.com/science/article/abs/pii/S0140196303001058","locator":"abstract"},
+  {"claim_type":"history","claim":"'In the \"Khadin\" system of India, floodwater is impounded behind earth bunds, and crops then planted into the residual moisture when the water infiltrates.'","source_type":"retrospective","url":"https://www.fao.org/4/u3160e/u3160e03.htm","locator":"Critchley and Siegert 1991, floodwater farming passage"}
+ ],
+ "scores":null
+},
+{
+ "id":"006",
+ "status":"Rediscovered",
+ "reason":"Amunas are being restored and measured now: a peer-reviewed study was published in 2019 and an NGO project has been restoring channels since 2022.",
+ "summary":"Amunas are pre-Inca channels that divert wet-season stream water into hillslopes so that springs flow later. Channel seals had failed; restoration and monitoring are under way, and modelling suggests useful dry-season gains for Lima.",
+ "open_question":"What fraction of the water infiltrated by restored amunas returns as measurable dry-season flow at the springs over several years?",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[{"query":"(not run)","coverage":"none: shared WebSearch budget used up; sources opened directly by URL","limitations":"No search for later studies, so the open question may already be addressed."}],
+ "evidence":[
+  {"claim_type":"performance","claim":"In a 1,400-year-old system, 'Infiltrated water is retained for an average of 45 d before resurfacing'.","source_type":"primary","url":"https://www.nature.com/articles/s41893-019-0307-1","locator":"Ochoa-Tocachi et al. 2019, abstract only"},
+  {"claim_type":"performance","claim":"Upscaling to Lima's source areas 'can potentially delay 99 × 10^6 m3 yr−1 of streamflow and increase dry-season flows by 7.5% on average'; such technologies 'have gained renewed attention'.","source_type":"primary","url":"https://www.nature.com/articles/s41893-019-0307-1","locator":"abstract only; an estimate, not a measurement"},
+  {"claim_type":"cause","claim":"'Over time, whatever form of grout used to make the diversion channel impervious failed', so diverted water soaked away near the head and returned to the stream.","source_type":"retrospective","url":"https://www.forest-trends.org/wp-content/uploads/imported/assessing-green-interventions-for-the-water-supply-of-lima-peru-pdf.pdf","locator":"Gammie and De Bievre 2015, amuna restoration section"},
+  {"claim_type":"changed_constraint","claim":"Re-grouting channels with cement restores conveyance; amuna restoration was estimated at $85,750 per m3/s of added baseflow, about one tenth the unit cost of the next option.","source_type":"retrospective","url":"https://www.forest-trends.org/wp-content/uploads/imported/assessing-green-interventions-for-the-water-supply-of-lima-peru-pdf.pdf","locator":"pp.11-12; modelled, and assumes all water reaching infiltration ditches recharges groundwater"},
+  {"claim_type":"current_activity","claim":"A project begun in 2022 is restoring 27 km of amunas in four Huarochirí communities; on 20 km monitored from December 2022 to May 2023, 2.45 million m3 infiltrated (118000 m3 per km), staying underground up to 66 days or in some cases 158.","source_type":"primary","url":"https://www.nature.org/es-us/sobre-tnc/donde-trabajamos/tnc-en-latinoamerica/peru/las-amunas-solucion-naturaleza-recupera-sabiduria-ancestral-desafios-hidricos/","locator":"page dated March 22, 2024; self-reported; its total divided by 20 km does not equal its per-km figure"},
+  {"claim_type":"current_activity","claim":"Up to 32% of the water supplying San Pedro de Casta comes from amunas.","source_type":"primary","url":"https://www.nature.org/es-us/sobre-tnc/donde-trabajamos/tnc-en-latinoamerica/peru/las-amunas-solucion-naturaleza-recupera-sabiduria-ancestral-desafios-hidricos/","locator":"same page; self-reported"}
+ ],
+ "scores":null
+},
+{
+ "id":"007",
+ "status":"Screened",
+ "reason":"Measured gains hold, but no source read says why anidolic ceilings stayed a research system or that their documented barriers have been removed. Current work was not searched.",
+ "summary":"An anidolic ceiling uses non-imaging mirrors to collect sky light at the facade and duct it above a false ceiling to the back of a room. Lausanne test modules measured much brighter rear-room daylight and 31% less lighting electricity, but needed a full-width collector and a duct filling the ceiling void. Whether newer reflectors allow a much smaller duct is open.",
+ "open_question":"With reflector film of about 99.6% specular reflectance in place of 0.9 anodised aluminium, how much shallower can the anidolic duct be while keeping the measured rear-of-room daylight factor (ray-tracing desk study)?",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[{"query":"(not run)","coverage":"none: shared WebSearch budget used up; sources opened directly by URL","limitations":"No search for later anidolic work, products or patents, so the open question may already be answered."}],
+ "evidence":[
+  {"claim_type":"performance","claim":"In identical 6.6 m deep mock-up offices monitored February to June, the anidolic room 'used 31% less electricity for lighting' than the reference; the figure assumes perfect daylight-responsive dimming.","source_type":"primary","url":"https://eta-publications.lbl.gov/sites/default/files/daylight-in-buildings.pdf","locator":"IEA SHC Task 21 source book, LBNL-47493, July 2000, section 4.12.6, pp.4-88 to 4-89"},
+  {"claim_type":"performance","claim":"Under overcast sky the daylight factor at 5 m was more than double the reference room's, and the back-half average improved by a factor 1.7 to more than 4%.","source_type":"primary","url":"https://eta-publications.lbl.gov/sites/default/files/daylight-in-buildings.pdf","locator":"section 4.12.8A, p.4-90"},
+  {"claim_type":"performance","claim":"In tests with 33 subjects, a subject made on average 38% fewer document reading errors in the anidolic room.","source_type":"primary","url":"https://eta-publications.lbl.gov/sites/default/files/daylight-in-buildings.pdf","locator":"pp.4-90 to 4-91"},
+  {"claim_type":"history","claim":"A module system built in 1996 showed no significant degradation over three years; the only examples of use listed are the DEMONA test modules and the LESO building, both in Lausanne.","source_type":"primary","url":"https://eta-publications.lbl.gov/sites/default/files/daylight-in-buildings.pdf","locator":"sections 4.12.7-4.12.8"},
+  {"claim_type":"contrary","claim":"Listed barriers: the collector must typically span the full facade width and the duct 'completely occupy the void above the suspended ceiling'; concentration of sky light 'is limited to a factor of 2 or 3'; first costs exceed those of a conventional window.","source_type":"retrospective","url":"https://eta-publications.lbl.gov/sites/default/files/daylight-in-buildings.pdf","locator":"sections 4.12.1, 4.12.2 and 4.12.6; the book does not say these stopped adoption"},
+  {"claim_type":"changed_constraint","claim":"Commercial light guides use materials with a specular reflectance 'of the order of 99.6%'; the anidolic prototype used anodised aluminium at 0.9.","source_type":"retrospective","url":"https://journals.sagepub.com/doi/10.1177/1477153514526081","locator":"Carter 2014 review, full page; 0.9 figure from source book section 4.12.1"},
+  {"claim_type":"changed_constraint","claim":"Lower reflection losses could let a smaller collector and duct deliver the same flux, but better mirrors do not lift the 2 to 3 concentration limit for diffuse sky light.","source_type":"inference","url":"https://eta-publications.lbl.gov/sites/default/files/daylight-in-buildings.pdf","locator":"reviewer's reasoning; no source read says this"},
+  {"claim_type":"current_activity","claim":"A 2007 simulation across CIE standard skies concluded the improvement from anidolic ceilings is 'most significant in Singapore' and recommended further investigation into energy savings.","source_type":"primary","url":"https://www.sciencedirect.com/science/article/abs/pii/S0038092X06001058","locator":"Wittkopf, Solar Energy 81(2), abstract and conclusion snippet; simulation only"}
+ ],
+ "scores":{"impact":2,"change":2,"gap":null,"evidence":4,"feasibility":3,"affordability":2,"access":3,"transfer":2,"confidence":"low","justification":"Original measurements were read, but the change score rests on the reviewer's reasoning about reflectors and no later anidolic work was searched."}
+},
+{
+ "id":"008",
+ "status":"Refuted",
+ "reason":"never lapsed: tubular daylight guidance is described as a mature technology, made in large numbers and on sale today.",
+ "summary":"Mirrored tubes carry daylight from a roof or wall into interior rooms. A 2014 review calls them mature and widely installed, while noting that windows or roof-lights give comparable light far more cheaply where they can be used.",
+ "open_question":"",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[{"query":"(not run)","coverage":"none: shared WebSearch budget used up; sources opened directly by URL","limitations":"No further search; not needed to reject the premise."}],
+ "evidence":[
+  {"claim_type":"current_activity","claim":"'TDGS were introduced some 20 years ago and thus now may be considered a mature technology. They are now manufactured in large numbers worldwide'.","source_type":"retrospective","url":"https://journals.sagepub.com/doi/10.1177/1477153514526081","locator":"Carter 2014, LRT Digest 2, executive summary"},
+  {"claim_type":"current_activity","claim":"Passive zenithal systems are 'the most commercially successful type of daylight guidance being installed in many parts of the world'.","source_type":"retrospective","url":"https://cie.co.at/publications/tubular-daylight-guidance-systems","locator":"CIE 173:2006 abstract page (superseded by CIE 173:2012)"},
+  {"claim_type":"current_activity","claim":"Solatube currently offers tubular daylighting devices with tubes extending up to 100 feet.","source_type":"primary","url":"https://solatube.com/","locator":"vendor home page"},
+  {"claim_type":"contrary","claim":"Windows and conventional roof-lights can deliver comparable daylight 'at approximately 20% of the cost of a TDGS system', though guides can reach deep-plan areas that those cannot.","source_type":"retrospective","url":"https://journals.sagepub.com/doi/10.1177/1477153514526081","locator":"economics discussion"}
+ ],
+ "scores":null
+},
+{
+ "id":"009",
+ "status":"Refuted",
+ "reason":"never lapsed: light shelves are a mainstream daylighting device under continuing study.",
+ "summary":"A light shelf is a horizontal reflector at a window that shades the area near the glass and bounces daylight onto the ceiling. It remains popular; reviewers note modest energy savings from traditional shelves and, as of 2018, no cost-optimal analysis.",
+ "open_question":"Over its life, does an external light shelf in an occupied room save enough lighting energy to repay its installed cost? (Named as missing in a 2018 review; not searched since.)",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[{"query":"(not run)","coverage":"none: shared WebSearch budget used up; sources opened directly by URL","limitations":"No search for cost studies after 2018."}],
+ "evidence":[
+  {"claim_type":"performance","claim":"Berkeley Lab designed a light shelf, a light pipe and a skylight to raise daylight at 4.6-9.1 m (15-30 ft) from the window; simulations built on laboratory measurements showed increased daylight levels.","source_type":"primary","url":"https://eta-publications.lbl.gov/publications/design-and-evaluation-three-advanced","locator":"Beltran et al. 1994, LBL-34458, abstract only (the PDF is a scan without text)"},
+  {"claim_type":"history","claim":"'Light shelves are a classical device in the daylighting toolbox', and 'are not standard, off-the-shelf products'.","source_type":"retrospective","url":"https://eta-publications.lbl.gov/sites/default/files/daylight-in-buildings.pdf","locator":"IEA source book 2000, section 4.3"},
+  {"claim_type":"contrary","claim":"The source book states that 'most traditional light shelves do not, in general, produce high levels of illuminance deep inside a space, so energy savings are modest.'","source_type":"retrospective","url":"https://eta-publications.lbl.gov/sites/default/files/daylight-in-buildings.pdf","locator":"section 4.3.6"},
+  {"claim_type":"current_activity","claim":"Light shelves are 'among the most popular system design solutions when it comes to daylight exploitation'; the review examines forty papers over 34 years.","source_type":"retrospective","url":"https://www.mdpi.com/2071-1050/10/1/71","locator":"Kontadakis et al., Sustainability 2018, 10, 71"},
+  {"claim_type":"contrary","claim":"The review finds 'there is no paper which investigates the cost optimal analysis for the light shelves', and puts conventional external flat shelves at approximately ~100 $ per m2.","source_type":"retrospective","url":"https://www.mdpi.com/2071-1050/10/1/71","locator":"review discussion"}
+ ],
+ "scores":null
+},
+{
+ "id":"010",
+ "status":"Rediscovered",
+ "reason":"Heliostat daylighting stayed marginal, and sun-tracking daylight systems are on sale or installed now.",
+ "summary":"Tracking mirrors send a beam of sunlight into a building; a 1976 NBS report describes four on the Hyatt Regency Chicago lighting a lobby 360 ft below the roof line. It works only in sun and has remained a specialty, with later installations and suppliers.",
+ "open_question":"How much annual lighting energy does an installed heliostat daylighting system save, measured net of tracking power, cleaning and backup lighting?",
+ "revisit_trigger":"",
+ "catalog_link":"ok",
+ "searches":[{"query":"(not run)","coverage":"none: shared WebSearch budget used up; sources opened directly by URL","limitations":"No search for monitored performance studies or patents."}],
+ "evidence":[
+  {"claim_type":"performance","claim":"At the Hyatt Regency Chicago, four roof heliostats used 4' diameter mirrors giving a 7' diameter pool of light in the lobby, 360' below the roof line; on clear days the pool 'will be 1,000 - 2,000 ft. candles', with a Xenon spotlight for night and cloudy days.","source_type":"primary","url":"https://www.govinfo.gov/content/pkg/GOVPUB-C13-04801721b46c1a2ab551cda3a858cc42/pdf/GOVPUB-C13-04801721b46c1a2ab551cda3a858cc42.pdf","locator":"Holton, NBSIR 76-1098 (1976), section 3.1; design and operator figures, not a monitored study"},
+  {"claim_type":"contrary","claim":"The method is 'Useful only with sunlight'; operators said intensity is 'quite affected by haziness and air pollution', and it also depends on the cleanliness of the roof skylight.","source_type":"primary","url":"https://www.govinfo.gov/content/pkg/GOVPUB-C13-04801721b46c1a2ab551cda3a858cc42/pdf/GOVPUB-C13-04801721b46c1a2ab551cda3a858cc42.pdf","locator":"section 3.1"},
+  {"claim_type":"cause","claim":"The preface notes that 'in an economy of inexpensive electric energy, artificial illumination has often been less costly than equivalent daylighting' (said of daylighting in general, not of heliostats).","source_type":"primary","url":"https://www.govinfo.gov/content/pkg/GOVPUB-C13-04801721b46c1a2ab551cda3a858cc42/pdf/GOVPUB-C13-04801721b46c1a2ab551cda3a858cc42.pdf","locator":"preface"},
+  {"claim_type":"current_activity","claim":"The 2000 IEA source book lists heliostat suppliers, including Bomin Solar and La Forêt Engineering (Himawari).","source_type":"retrospective","url":"https://eta-publications.lbl.gov/sites/default/files/daylight-in-buildings.pdf","locator":"supplier appendix"},
+  {"claim_type":"current_activity","claim":"Genzyme Center in Cambridge, Massachusetts, uses roof heliostats to direct sunlight into its 12-story atrium.","source_type":"retrospective","url":"https://en.wikipedia.org/wiki/Heliostat","locator":"encyclopedia article citing a facility interview"},
+  {"claim_type":"current_activity","claim":"Himawari, a sun-tracking collector that carries light through quartz optical fibre (not a mirror heliostat), is still marketed.","source_type":"primary","url":"https://www.himawari-net.co.jp/about/","locator":"vendor page in Japanese; the site's home page carries news dated 2026/12/11"}
+ ],
+ "scores":null
+}
+]}
