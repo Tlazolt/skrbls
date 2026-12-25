@@ -1,6 +1,6 @@
-# Lead inclusion rubric v0.1 · 2026-12-23
+# Lead inclusion rubric v0.2 · 2026-12-24
 
-This rubric decides what enters the catalog and how a lead is found and vetted before anyone spends a shallow pass on it. It was written independently of [shallow-pass.md](shallow-pass.md), which governs what happens after a lead is in. Where the two disagree, the difference is listed at the end and left for a decision.
+This rubric decides what enters the catalog and how a lead is found and vetted before anyone spends a shallow pass on it. It was written independently of [shallow-pass.md](shallow-pass.md), which governs what happens after a lead is in. The differences between the two are listed at the end with how each was settled.
 
 ## Target
 
@@ -80,7 +80,7 @@ Each gate is pass, fail or unchecked. A pass needs a source that was opened.
 | G6 | Is it specific: a named result, people or programme, and a decade? | Send back to be narrowed |
 | G7 | Is it in scope for safety (below)? | Reject and do not develop |
 
-**Grades.** A: G1 to G6 pass with sources, and the stop signal is S1 or S2. B: G1 to G3 pass, something else is unchecked or the stop signal is bibliometric only. C: an idea from memory or a list with no anchor yet. Grade C entries go to a seed list and are not counted as leads or given a shallow pass until they reach B.
+**Grades.** A: G1 to G6 pass with sources, and the stop signal is S1 or S2. B: G1 to G3 pass, something else is unchecked or the stop signal is bibliometric only. C: an idea from memory or a list with no anchor yet. Grade C entries go to the seed list, [mining/seeds.csv](../mining/seeds.csv), and are not counted as leads or given a shallow pass until they reach B.
 
 **Safety scope (G7).** Leave out any lead whose revival would mainly provide a means of mass harm: weapons work, enhancement of pathogens, toxic agent production. Old weapons programmes are a rich source of terminated research, so this needs saying. Spin-off results from such programmes with ordinary civil use are in scope.
 
@@ -159,12 +159,17 @@ Used for the [round 1 audit](../reports/round-01-audit.md) and reusable for late
 | Budget met | The lead had the minimum number of searches. If not, the shortfall is stated |
 | Spot check | For a sample, the reviewer opens the URL and confirms the claim is there |
 
-## Differences from shallow-pass v0.2
+## Differences from the shallow pass, and how they were settled
 
-These are open. Neither file has been changed to settle them.
+Raised against shallow-pass v0.2. Settled on 2026-12-24 in shallow-pass v0.4 unless marked open.
 
-1. **Scope.** The shallow-pass brief describes "older technologies that lapsed". This rubric requires a research line with an anchor source. Under this rubric, most round 1 leads would have stopped at G1 or G4.
-2. **Rediscovered is too wide.** It now covers both "fully taken up, nothing left" and "others are working near it and a named question is still open". The second kind is the most useful output of round 1 and is not scored or ranked. Suggest splitting into `Rediscovered` (closed) and `Active-gap` (others active, a specific sourced gap remains), and scoring the second.
-3. **Cause codes.** The shallow pass records cause as free text. The codes above would let rounds be compared and would direct effort to F, P, I and N.
-4. **Intake check.** The shallow pass spends its full budget on leads that a ten-minute continuity check would have closed.
-5. **Scoring impact.** Impact is scored before anyone knows whether the idea works. Suggest scoring it only for leads that reach Promising, and ranking Screened leads on change, gap and evidence alone.
+1. **Scope.** Settled. From round 2 a lead must pass the gates here before it gets a shallow pass. Round 1 leads predate this, and most would have stopped at G1 or G4.
+2. **Rediscovered is too wide.** Settled without a new status. A Rediscovered lead that names an open question is scored, so it can be ranked. A separate `Active-gap` status would need the import and check scripts changed and can follow if the scored set grows.
+3. **Cause codes.** Settled. A `cause` evidence row starts with the code and `stated` or `inferred`.
+4. **Intake check.** Settled. The continuity check under G4 runs at intake.
+5. **Scoring impact.** Open. Impact is scored before anyone knows whether the idea works. The suggestion is to score it only for Promising leads and rank the rest on change, gap and evidence. Round 1 has two complete score sets, too few to judge, so decide after round 2.
+
+## Changes
+
+- v0.2: seed list named, differences from the shallow pass settled or marked open.
+- v0.1: first version.

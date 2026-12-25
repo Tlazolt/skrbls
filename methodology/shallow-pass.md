@@ -1,11 +1,11 @@
-# Shallow pass rubric v0.3 · 2026-12-23
+# Shallow pass rubric v0.4 · 2026-12-24
 
 The shallow pass decides which leads deserve a closer look. It does not validate any discovery. It adds to [screening.md](screening.md) and replaces two of its rules for this round: leads are worked in parallel batches instead of rotating field order, and a search budget replaces the 20-minute box.
 
 ## Questions for each lead
 
 1. What was built or demonstrated, where and when, and what performance was measured?
-2. Did it lapse? When, and what does a source say about why?
+2. Did it lapse? When, and what does a source say about why? Start the `cause` claim with the cause code from [inclusion.md](inclusion.md#stop-causes-and-what-to-check-for-each) and `stated` or `inferred`, for example `F stated: ...`.
 3. Has that constraint changed?
 4. Who works on it now? Research, products, restoration programmes, patents if they surface.
 5. What is the narrowest open question that could be tested?
@@ -57,7 +57,7 @@ Confidence is `low`, `medium` or `high`, with a one-sentence justification.
 
 ## Known limits
 
-One reviewer per lead and no independent review. No systematic patent search, no non-English archives, no paywalled full text.
+One reviewer per lead. Round 1 had an audit after the fact and no second reading of sources beyond a sample. No systematic patent search, no non-English archives, no paywalled full text.
 
 ## Submitting a batch
 
@@ -69,5 +69,6 @@ One reviewer per lead and no independent review. No systematic patent search, no
 
 ## Changes
 
+- v0.4: cause codes on `cause` rows, settling the differences listed in inclusion.md. Applied from round 2.
 - v0.3: per-batch search allowance and the provisional rule, scoring for Rediscovered leads with an open question, the submission steps. Changed after round 1 and applied from round 2.
 - v0.2: first version, used for round 1.

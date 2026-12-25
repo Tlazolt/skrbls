@@ -1,6 +1,6 @@
 # Mapping the literature for dropped research · design v0.1 · 2026-12-23
 
-**Status: a design, not a built system.** Nothing here has been run beyond the small counts reported under "What was measured today".
+**Status: a design, not a built system.** Updated 2026-12-24: the first two steps under "Suggested order of work" have each had a pilot, on [abandonment phrases](../reports/phrase-mining-pilot-01.md) and [terminated NASA programmes](../reports/ntrs-terminated-pilot-01.md). Nothing else here has been run beyond the counts under "What was measured today", which means 2026-12-23.
 
 ## The question
 
@@ -22,7 +22,7 @@ Counts marked * were measured today from the OpenAlex API. Other figures come fr
 
 | Source | What it holds | Access |
 |---|---|---|
-| [OpenAlex](https://developers.openalex.org/api-reference/authentication) | 301,410,013 works*. 156,121,143 with abstract*. About 71.8 million with searchable full text. 13,538,667 dissertations*. 93,020 flagged retracted*. Citation links, topics, authors, institutions, funders | Bulk snapshot is free. API is paid per call with a small free daily allowance. A free key needs the user's email, so the user must request it |
+| [OpenAlex](https://developers.openalex.org/api-reference/authentication) | 301,410,013 works*. 156,121,143 with abstract*. About 71.8 million with searchable full text. 13,538,667 dissertations*. 93,020 flagged retracted*. Citation links, topics, authors, institutions, funders | Bulk snapshot is free. API is paid per call with a small free daily allowance. A free key needs an email address, so only the owner requests one. The repository now holds a key as an Actions secret |
 | [Semantic Scholar datasets](https://api.semanticscholar.org/datasets/v1/release/latest) | Paper graph, abstracts, citation contexts with intent labels, ready-made SPECTER2 embeddings for about 120 million papers, parsed full text for open-access papers ([S2ORC](https://github.com/allenai/s2orc), 12.7 million or more) | Free with an API key. S2ORC by request |
 | [CORE](https://core.ac.uk/services/dataset) | Open-access papers and repository deposits. Its pages give between 40 and 46 million full texts held directly | Older bulk datasets free on registration. Recent ones licensed |
 | PubMed Central open-access subset, arXiv, bioRxiv and medRxiv | Full text for biomedicine, physics, mathematics, computing | Free bulk access |
@@ -158,7 +158,7 @@ Steps 1 to 3 need no large download and could run this week. Step 4 needs the sn
 
 ## Decisions for the user
 
-- Whether to request an OpenAlex API key. It is free and needs an email address.
+- Done: an OpenAlex key is held as a repository secret and used by the phrase-mining workflow.
 - Whether to download the snapshot locally or use a cloud warehouse.
 - Whether any licensed full-text access is available.
 - Which field to use for the history test.

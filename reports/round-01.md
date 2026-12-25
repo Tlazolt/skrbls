@@ -35,16 +35,19 @@ These are not recommendations. Each needs the missing searches before anyone rel
 | 036 Las Salinas solar still | Two sources give output figures that cannot both be right. | An 1883 account and a 2016-17 article on the closure were found and not read. |
 | 016 Einstein-Szilard refrigerator | Reported efficiency is far below the theoretical figure. | Prototypes after 2008 were not checked. |
 
+The audit adds three Rediscovered leads whose open question is whether an old figure or judgement was right: 071 and 072 (the cost assessment that ended the UK wave programme in 1982) and 012 (sources disagree tenfold on nightly ice yield). Under rubric v0.4 these are scored in round 2.
+
 ## Limits of this round
 
 - **Search budget.** A session allows 200 web searches per turn, shared by all agents. It ran out. Leads 002-010, 015, 034, 035, 036, 057, 060, 065, 068 and 086-089 have fewer than two logged searches and are provisional. Batch 01 ran a single search for its ten leads.
 - **One reviewer per lead.** The audit and the two changed statuses are the only second reading.
 - **Evidence checking.** [evidence-check.csv](evidence-check.csv) records a mechanical test on all 682 evidence rows: was the cited page fetched, and do the figures quoted in the claim appear on it. Figures were found for 392 rows. 210 rows quote no figures and 13 are inferences, so the test does not apply to them. 20 pages could not be fetched. 47 rows had figures missing, mostly on paywalled or script-rendered pages. Three of the 47 were followed up by hand: one was confirmed (E0338, where the page spells the number out), and two could not be fetched at all. The test cannot tell whether a source supports a claim.
 - **Sources.** Many rows rest on encyclopedia pages or abstracts. Each row's `locator` says how much was read. No patent search, no non-English archives, no paywalled full text.
-- **Scores.** Only six leads carry scores, and two have a complete set. The ranking is not meaningful yet.
+- **Scores.** Only seven leads carry scores, and two have a complete set. The ranking is not meaningful yet.
 
 ## Next
 
 1. Top up the provisional leads, at most 50 leads per turn.
-2. Build round 2 from stop records, under the inclusion rubric.
+2. Build round 2 from stop records, under the inclusion rubric. Two pilots have started this: [phrase mining](phrase-mining-pilot-01.md) and [NASA terminated programmes](ntrs-terminated-pilot-01.md). Their six candidates are in [mining/seeds.csv](../mining/seeds.csv) and none is a lead yet.
 3. Read the sources already identified for 001 and 036.
+4. Score 012, 071 and 072.
