@@ -8,6 +8,7 @@ skrbls looks for research that was dropped early for a reason that may no longer
 2. [methodology/shallow-pass.md](methodology/shallow-pass.md): how an included lead is investigated, given a status and scored.
 3. [methodology/literature-mapping.md](methodology/literature-mapping.md): the design for finding leads across the whole published record.
 4. [reports/round-01.md](reports/round-01.md) and [reports/round-01-audit.md](reports/round-01-audit.md): what round 1 found and where it fell short.
+5. [reports/phrase-mining-pilot-01.md](reports/phrase-mining-pilot-01.md) and [reports/ntrs-terminated-pilot-01.md](reports/ntrs-terminated-pilot-01.md): the first two searches that start from records of stopping.
 
 ## Where things live
 
@@ -19,6 +20,7 @@ skrbls looks for research that was dropped early for a reason that may no longer
 | `data/scores.csv`, `data/searches.csv` | Scores and the search log. |
 | `submissions/round-NN/` | Raw batch files as agents wrote them. Never edited after import. |
 | `scripts/` | `import-batch.ps1`, `check.ps1`, `check-evidence.ps1`. PowerShell 5.1, no other runtime needed. |
+| `mining/` | Lead discovery from records of stopping: phrase and query lists, raw run output under `runs/`, and `seeds.csv` for candidates not yet in the catalog. `mine-phrases.ps1` runs in GitHub Actions with the OpenAlex key (change `mining/run-request.txt` to start it). `mine-ntrs.ps1` runs locally with no key. |
 
 ## Rules
 
