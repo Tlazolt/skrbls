@@ -1,0 +1,636 @@
+{
+  "batch": "14",
+  "leads": [
+    {
+      "id": "001",
+      "status": "Refuted",
+      "reason": "never lapsed: water spreading stayed a standard federal range practice. The US Geological Survey evaluated the Bureau of Land Management's spreaders in 1961-64 (published 1969), and the conservation service keeps a Waterspreading standard (Code 640) that it proposed to revise in June 2026. The new searches found no source that reports a lapse; the present condition of the Carter County dikes is still undocumented.",
+      "summary": "Earth dikes diverted flood runoff onto dry rangeland; a 1960 survey reports 638 miles of dikes and ditches on 52,853 acres in the local conservation district. The practice was evaluated across the western states in the 1960s, is still a federal conservation practice standard, and small water-spreading structures are being built and evaluated in Montana now. What is not known is how many of the 1950s Carter County systems still work.",
+      "open_question": "Of the water-spreading dikes built in Carter County by 1960, what share is still intact in public lidar or imagery? An inventory of this kind was published for an Arizona watershed in 2018; none was found for Montana.",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0004", "E0005", "E0006", "E0007", "E0008", "E0009", "E0010", "E0011", "E0012"],
+      "searches": [
+        {
+          "query": "\"An Evaluation of Range Floodwater Spreaders\" Miller McQueen Branson Shown Buller Journal of Range Management",
+          "coverage": "Found the paper (J. Range Manage. 22(4), 1969) and its repository record; full text then opened through the University of Arizona repository.",
+          "limitations": "The journal's own download link is behind a bot check; the repository copy is OCR text with some garbled figures."
+        },
+        {
+          "query": "waterspreading rangeland Montana dikes still functioning OR abandoned OR breached NRCS \"water spreading\" practice current status review",
+          "coverage": "Current Montana work on small water-spreading structures (Montana State University, 2022 trade-press article), restoration theses, agency pages.",
+          "limitations": "No status review of the 1950s dike systems surfaced. That does not show none exists."
+        },
+        {
+          "query": "NRCS conservation practice standard \"Waterspreading\" code 640 rangeland dikes Montana",
+          "coverage": "National practice standard Waterspreading (Code 640), 2020 version, and the June 2026 Federal Register notice proposing its revision.",
+          "limitations": "The 2020 standard PDF returned 403 and was not read. The Montana state version was not found. A standard on the books does not measure how often the practice is applied."
+        },
+        {
+          "query": "rangeland \"water spreading\" OR \"waterspreading\" systems fell into disrepair OR abandoned OR \"no longer maintained\" BLM spreader dikes history Great Plains evaluation",
+          "coverage": "A 2018 inventory of breached spreader berms in an Arizona watershed; older Journal of Range Management papers; a review of rangeland water harvesting (not opened).",
+          "limitations": "Nothing on abandonment in Montana or the Great Plains. The Cambridge review and a Jornada report could not be opened."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "history",
+          "claim": "The Geological Survey's evaluation of range floodwater spreaders began in 1961 and was 'extended and intensified in 1964 at the request of, and with financing from, the Bureau of Land Management'; most of the spreaders that bureau had built were included. The paper was received 13 July 1968 and published in 1969, so the 1960 citation in the earlier note is wrong.",
+          "source_type": "primary",
+          "url": "https://repository.arizona.edu/server/api/core/bitstreams/83f7f291-fc16-457b-ad45-cfab86ae8e6e/content",
+          "locator": "Miller, McQueen, Branson, Shown and Buller, J. Range Manage. 22(4):246-257 (handle 10150/649854); p.246 and footnote; full text read as OCR"
+        },
+        {
+          "claim_type": "performance",
+          "claim": "Forage was established and produced only on sites that received at least one flooding per year. Yields greater than 1,000 lb/acre came from all soil profiles able to retain between 14 and 40 cm of water, and the authors advise restricting spreaders to soils deep enough to store at least 12 cm, about 4 inches.",
+          "source_type": "primary",
+          "url": "https://repository.arizona.edu/server/api/core/bitstreams/83f7f291-fc16-457b-ad45-cfab86ae8e6e/content",
+          "locator": "Miller et al. 1969, Highlight (p.246) and closing section (p.257)"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "Inadequate flooding was recorded on 33% of the sample sites with coarse soils and 11% of those with medium-textured soils, and on none of the 22 fine-textured sites. 43% of the fine-textured B2 horizons were saline, though the authors judged that salinity would restrict yields only somewhat.",
+          "source_type": "primary",
+          "url": "https://repository.arizona.edu/server/api/core/bitstreams/83f7f291-fc16-457b-ad45-cfab86ae8e6e/content",
+          "locator": "Miller et al. 1969, soil and Flooding sections (pp.255-256); the 33% and 11% are read from damaged OCR ('33'7,' and '11 7.') and need a check against the page image"
+        },
+        {
+          "claim_type": "interruption",
+          "claim": "The 1969 evaluation describes under-flooded and over-flooded sites but does not say that any spreader system had been abandoned. No source read in either round reports that the Carter County systems, or the practice, lapsed.",
+          "source_type": "inference",
+          "url": "",
+          "locator": "Reviewer reading of Miller et al. 1969 and of this round's four searches"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "On 5 June 2026 the Natural Resources Conservation Service gave notice of proposed revisions to national conservation practice standards including Waterspreading (Code 640); its dike criteria are to refer to the Dike and Levee standard (Code 356) and wetland considerations are added. Comments were due by July 6, 2026.",
+          "source_type": "primary",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-05/html/2026-11327.htm",
+          "locator": "Federal Register vol. 91 no. 108, pp. 34211-34214: list of standards and the Code 640 paragraph"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "The national practice standard for Waterspreading (Code 640) in force is dated September 2020.",
+          "source_type": "primary",
+          "url": "https://www.nrcs.usda.gov/sites/default/files/2022-10/Waterspreading_640_CPS_9_2020.pdf",
+          "locator": "search snippet only; the PDF returned 403"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A Montana State University range ecologist is evaluating water retention on 'over 200 small water-spreading structures on public and private lands in southwestern Montana'. Two years in, with normal or below normal moisture, he had not yet seen longer wet periods or more plants.",
+          "source_type": "retrospective",
+          "url": "https://www.farmprogress.com/water/slow-water-structures-improve-plant-growth",
+          "locator": "Farm Progress, 10 June 2022, full article; small check dams in sagebrush country, not the large dike systems of the 1950s"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "Where structures were abandoned after cattle were removed from a semiarid watershed in the southwestern USA, an inventory from aerial imagery and lidar found that 18% of 218 shorter water spreader berms had been breached and 17% had lateral scour.",
+          "source_type": "primary",
+          "url": "https://pubs.usgs.gov/publication/70194490",
+          "locator": "Nichols, Magirl, Sayre and Shaw 2018 (doi 10.1002/esp.4287), abstract only; Arizona, not Montana"
+        }
+      ],
+      "scores": null
+    },
+    {
+      "id": "012",
+      "status": "Rediscovered",
+      "reason": "The ice houses went out of use when mechanical refrigeration spread in the 1960s, and their physics has since been modelled by several groups (Max Fordham with UCL in 2017, and earlier analyses that paper reviews). The new searches traced each ice build-up figure to its basis: one is a traveller's account, two are unsourced descriptions and two are models, and none is a measurement.",
+      "summary": "Shallow basins shaded by walls made ice on winter nights, and insulated pits or domes kept it into summer. The practice ended with electric and kerosene refrigeration and has been revisited by modellers. The figures for nightly ice differ about tenfold because none was measured: a nineteenth-century eyewitness gives an inch or two a night, a 2017 model gives at most 12 mm a day, and the encyclopedia and newspaper figures cite no source.",
+      "open_question": "On a clear sub-zero night at a Yazd-like site, how many millimetres of ice does a wall-shaded basin holding 5-10 cm of water make: near the modelled maximum of 12 mm, or near the 'inch or two' of the Shiraz account? One instrumented winter at a restored pond would settle it.",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0070", "E0071", "E0072", "E0073", "E0074", "E0075", "E0076"],
+      "searches": [
+        {
+          "query": "yakhchal ice pond ice thickness per night measured OR experiment nocturnal radiative freezing shallow basin cm per night study",
+          "coverage": "The PLEA 2017 paper behind the Max Fordham page (opened in full through the UCL repository) and popular descriptions.",
+          "limitations": "No measured nightly ice growth surfaced."
+        },
+        {
+          "query": "Wills 1891 Persia ice making Shiraz \"another inch or two of ice\" pond night OR Chardin Isfahan ice making account thickness per night",
+          "coverage": "The Project Gutenberg text of Wills, where the passage quoted by the 2017 paper was found and read.",
+          "limitations": "Chardin and other seventeenth-century accounts were not found. English-language sources only."
+        },
+        {
+          "query": "yakhchal OR \"ice pond\" Iran ice production rate study 2019..2025 experiment OR measurement OR simulation radiative cooling ice yield mm per night Zare Davoodmoosavian",
+          "coverage": "Only the 2017 paper and encyclopedia pages again.",
+          "limitations": "The 2015 Iranian analysis cited by the 2017 paper was not found, nor any study after 2017. Persian-language journals are not covered by this search."
+        },
+        {
+          "query": "replica yakhchal ice pond experiment measured ice thickness overnight radiative cooling shallow water tray desert night \"ice thickness\" mm field measurement",
+          "coverage": "Modern radiative-cooling papers on freezing water films, 2023-2025.",
+          "limitations": "No replica or field measurement of an ice pond found; snippets only, not used as evidence."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "performance",
+          "claim": "The 2017 model assumes a 416m2 pond filled each evening with 100mm of water and Yazd typical-year climate data from 1961 to 2004. 'The maximum predicted ice yield is 12mm/day. The total predicted yield is 49m3/yr, equivalent to a total thickness of 120mm'. An empirical ice-growth formula gives 70mm for the same data.",
+          "source_type": "primary",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10087896/1/PLEA%202017%20paper%20Pochee%20Gunstone%20Wilton.pdf",
+          "locator": "Pochee, Gunstone and Wilton, PLEA 2017, sections on the pond model, its results and the Ashton model; full paper read; modelled, not measured"
+        },
+        {
+          "claim_type": "performance",
+          "claim": "For the coldest week the model gives typical night-time average pond heat losses of 60W/m2 by sky radiation, 20W/m2 by evaporation and 1W/m2 by convection, with 8W/m2 gained from the ground. The authors say the model probably over-predicts ice formation because evaporation is assumed always active.",
+          "source_type": "primary",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10087896/1/PLEA%202017%20paper%20Pochee%20Gunstone%20Wilton.pdf",
+          "locator": "PLEA 2017, Discussion, Insights and Conclusions, Ice Production"
+        },
+        {
+          "claim_type": "performance",
+          "claim": "A nineteenth-century English resident of Persia described an ice pond some six miles from the town, on the Ispahan road (Shiraz, according to the 2017 paper that quotes him): 'A few inches of still clear water is collected in the pond, by morning it is frozen; at night the water is again admitted, and another inch or two of ice made. When three to six inches thick, the ice is broken and collected for storage'.",
+          "source_type": "primary",
+          "url": "https://m.gutenberg.org/files/72128/72128-0.txt",
+          "locator": "C. J. Wills, In the Land of the Lion and Sun (1891 edition, Project Gutenberg ebook 72128), passage on the Muschir's 'yakhjal'; passage read, an eyewitness estimate and not a measurement"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "An earlier physics-based estimate by Jorgensen gave an ice yield of 100cm/yr for the Abarqu pond in Yazd district. The 2017 authors reviewed it and judge it 'a gross over prediction of ice yield', because it overestimates both the ice formation rate and the time Yazd spends below zero.",
+          "source_type": "retrospective",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10087896/1/PLEA%202017%20paper%20Pochee%20Gunstone%20Wilton.pdf",
+          "locator": "PLEA 2017, Introduction; Jorgensen's own work was not opened"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The encyclopedia entry gives its figures ('a thin layer of water, about 5-10 cm', built up to 'about 50 cm') with no citation at that passage; its bibliography lists Jorgensen's 2012 book and 2010 dissertation and Beazley and Harverson. The figure is a depth of water poured, not a thickness of ice made.",
+          "source_type": "retrospective",
+          "url": "https://www.iranicaonline.org/articles/yakcal",
+          "locator": "Encyclopaedia Iranica, 'Yakhchal', section 'Use and typology' and bibliography; re-read this session"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The newspaper figure ('only a few millimeters deep', repeated 'until the ice reached a thickness of 30 to 40 centimeters') comes from an unsigned 2026 travel feature on the Kosar ice house at Gonabad and names no source.",
+          "source_type": "retrospective",
+          "url": "https://www.tehrantimes.com/news/523505/Before-refrigerators-Iran-had-Yakhchals-Where-did-summer-ice",
+          "locator": "Tehran Times, 6 February 2026, full article re-read"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The modelled heat losses net to about 73 W/m2. Over an 11-hour night that is about 2.9 MJ/m2, enough to freeze roughly 9 mm of water. An inch or two of new ice per night would need about three to six times that heat loss, and a 5-10 cm layer could not freeze through in one night. So the accounts and the model cannot both be right for the same site, and only a measurement will tell.",
+          "source_type": "inference",
+          "url": "",
+          "locator": "Reviewer arithmetic from the PLEA 2017 heat-loss figures (60+20+1-8 W/m2, latent heat 334 kJ/kg), compared with Wills and Iranica"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "The 2017 paper names one other recent analysis, by Zare and Davoodmoosavian (2015), which derived an expression for the thickness of pond ice from climatic conditions. It reports no field measurement of ice growth, and calls the historical quantities 'anecdotal evidence'.",
+          "source_type": "retrospective",
+          "url": "https://discovery.ucl.ac.uk/id/eprint/10087896/1/PLEA%202017%20paper%20Pochee%20Gunstone%20Wilton.pdf",
+          "locator": "PLEA 2017, Introduction; the 2015 paper was not found or opened"
+        }
+      ],
+      "scores": {
+        "impact": 1,
+        "change": 0,
+        "gap": 2,
+        "evidence": 2,
+        "feasibility": 2,
+        "affordability": 3,
+        "access": 3,
+        "transfer": 2,
+        "confidence": "medium",
+        "justification": "Every yield figure was traced to a model, an eyewitness or an unsourced description, so the gap is real, but cheap refrigeration still removes the need and the value is mainly for passive-cooling design."
+      }
+    },
+    {
+      "id": "016",
+      "status": "Rediscovered",
+      "reason": "Never commercialised after the 1930 patent, the cycle has been rebuilt and measured since 2008 by an Oxford and Universiti Sains Malaysia group (thesis 2011, conference paper 2016, journal paper 2020). The new searches found these prototypes and showed that the 0.17 figure recorded in round 1 is a model result, not a measurement.",
+      "summary": "A single-pressure absorption refrigerator using butane, ammonia and water, driven only by heat. The rebuilt prototype measured a coefficient of performance of 0.04 in 2011 and 0.25 by 2016, but only while cooling to 8-14 degrees C; the 0.17 and 0.58 figures are a modelled cycle and its reversible limit at freezer conditions. No measured efficiency at freezing temperatures was found, and nothing after 2020.",
+      "open_question": "Can a built Einstein-cycle unit hold its evaporator below 0 degrees C with the condenser near 40 degrees C and report a measured coefficient of performance? The only measured value (0.25) was at 8-14 degrees C, and the one prototype reported below zero (-2 degrees C with a 21 degrees C condenser) published no efficiency.",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0096", "E0097", "E0098", "E0099", "E0100", "E0101"],
+      "searches": [
+        {
+          "query": "Einstein refrigerator prototype measured COP experimental results Oxford McCulloch OR \"Einstein cycle\" single-pressure absorption experiment 2010..2024",
+          "coverage": "The 2016 conference paper by Chan and McCulloch with measured results; dissertation abstracts.",
+          "limitations": "Abstract only for the 2016 paper; the Oxford page for it returned 404."
+        },
+        {
+          "query": "Einstein-Szilard refrigerator 2020 2022 2024 study simulation OR prototype \"single pressure absorption\" bubble pump COP improvement",
+          "coverage": "The 2011 Oxford thesis record and a 2020 open-access journal paper from the same author, both opened.",
+          "limitations": "Nothing after 2020 surfaced."
+        },
+        {
+          "query": "Einstein refrigerator absorption cycle 2023 2024 2025 paper butane ammonia water \"Einstein\" refrigeration experimental OR numerical COP",
+          "coverage": "Only the 1999 analysis and unrelated absorption-cycle papers.",
+          "limitations": "No 2023-2025 work on this cycle found; that does not show none exists. Chinese-language papers named by the 2020 paper were not searched. No patent search."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "performance",
+          "claim": "A doctoral thesis at Oxford rebuilt and tested a prototype combining the Einstein and Delano designs, in five experimental setups. 'The highest cooling capacity and coefficient of performance (COP) obtained are 5 W and 0.04 respectively.'",
+          "source_type": "primary",
+          "url": "https://ora.ox.ac.uk/objects/uuid:f10706c5-6952-4c50-9aef-065f1627a19b",
+          "locator": "K. Chan, 'Measurement and analysis of bubble pump and Einstein-Szilard single pressure absorption refrigeration system', University of Oxford, 2011; abstract only"
+        },
+        {
+          "claim_type": "performance",
+          "claim": "A later prototype reached temperatures between 8 and 14 degrees C. With five pairs of heat inputs between 53 W and 111 W, 'The highest COP is 0.25 when the heat inputs to generator is 53 W and to bubble pump is 89 W. The ideal cooling capacity and COP are 40 W and 0.28, respectively.'",
+          "source_type": "primary",
+          "url": "https://ashraem.confex.com/ashraem/w16/webprogram/Paper18694.html",
+          "locator": "Chan and McCulloch, 'The Einstein-Szilard Refrigerator: An Experimental Exploration' (OR-16-019), 2016 ASHRAE Winter Conference; abstract only"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The 0.17 figure is theoretical: for a 4 bar system with evaporator, condenser and generator at -7, 43 and 102 degrees C, Delano's model gave a COP of 0.17. His prototype took 150-250 W at the generator and 50-70 W at the bubble pump and reached an evaporator temperature of -2 degrees C with the condenser held at 21 degrees C by tap water, but 'no further results, information, or publications' followed.",
+          "source_type": "retrospective",
+          "url": "https://semarakilmu.com.my/journals/index.php/fluid_mechanics_thermal_sciences/article/download/6933/3535/37169",
+          "locator": "Chan and Lim, J. Adv. Res. Fluid Mech. Therm. Sci. 75(3):54-62, 2020, Introduction; Delano's thesis not opened"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A 2020 paper from Universiti Sains Malaysia built empirical models of system pressure, generator temperature and butane partial pressure and checked them against five experimental settings. It says the literature on this system is scarce and that the pressures and temperatures assumed in earlier theoretical studies 'have never been verified by experimental result'.",
+          "source_type": "primary",
+          "url": "https://semarakilmu.com.my/journals/index.php/fluid_mechanics_thermal_sciences/article/download/6933/3535/37169",
+          "locator": "Chan and Lim 2020, abstract, introduction and conclusions; full paper read"
+        },
+        {
+          "claim_type": "history",
+          "claim": "The same paper records that almost no work was done on the system for nearly five decades after its invention, that a 1980 Johns Hopkins study put the theoretical COP between 0.20 and 0.25, and that a Shanghai group published seven Chinese papers mentioning a prototype without experimental results being found.",
+          "source_type": "retrospective",
+          "url": "https://semarakilmu.com.my/journals/index.php/fluid_mechanics_thermal_sciences/article/download/6933/3535/37169",
+          "locator": "Chan and Lim 2020, Introduction"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The measured 0.25 and the modelled 0.17 are not comparable: the first is for cooling to 8-14 degrees C, the second for an evaporator at -7 degrees C. The measured value is close to the 0.28 ideal for its own setup, so the low efficiency looks inherent to the cycle at these temperatures and not only a matter of build losses. Whether it holds at freezing temperatures is untested.",
+          "source_type": "inference",
+          "url": "",
+          "locator": "Reviewer comparison of the 2016 abstract with the 2020 paper's account of Delano's model and the earlier evidence row on the reversible limit of 0.58"
+        }
+      ],
+      "scores": {
+        "impact": 1,
+        "change": 1,
+        "gap": 2,
+        "evidence": 3,
+        "feasibility": 2,
+        "affordability": 2,
+        "access": 3,
+        "transfer": 1,
+        "confidence": "medium",
+        "justification": "Measured prototype figures exist and a 2020 paper says experimental work is scarce, but the cycle's efficiency stays low and heat-driven refrigerators without moving parts are already on the market in another design."
+      }
+    },
+    {
+      "id": "071",
+      "status": "Rediscovered",
+      "reason": "UK support ended in 1982-83 on cost grounds, and the duck has been reassessed since: by the Department's own reviews of 1992 and 1999 and by duck-shaped devices tested in China (2019) and in tanks (2025-26). The new searches found the reviews that examine the costing: they put the cost of the 1983 design down mainly to a predicted availability of 16.2%, not to one capital item, while Parliament's 1988 inquiry recorded an unresolved conflict of evidence about the consultants' 1983 report.",
+      "summary": "Salter's duck was a nodding wave energy converter developed in Edinburgh from 1974 under the UK wave programme, which was closed on cost grounds that the researchers disputed. A 1992 government review, as summarised in 1999, costed the 1983 design at 57 p/kWh because repairs would cut the spine's power cable, and a redesigned 1998 duck at 5.3 p/kWh on paper. What the consultants' 1983 report assumed, and why its conclusions were said to have been reversed, was not settled by anything read.",
+      "open_question": "Which availability and cable-failure assumptions in the consultants' 1983 Duck report separate its cost from the Edinburgh team's, and do they match the 16.2% availability that the 1992 review computed for the same design? The report and the Lords evidence (HL Paper 88, 1988, pp. 190-206) were not found online.",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0390", "E0391", "E0392", "E0393", "E0394", "E0395", "E0396", "E0397", "E0398", "E0399", "E0400", "E0401", "E0402"],
+      "searches": [
+        {
+          "query": "Salter duck wave energy 1982 Rendel Palmer Tritton capital cost assessment errors retrospective review Thorpe ETSU cost breakdown",
+          "coverage": "Hansard answers of 1989, the consultants' 1977 preliminary report and a 1980 mass-production cost appraisal in the Edinburgh archive. Shared with 072.",
+          "limitations": "The consultants' 1983 Duck report itself did not surface. Two aggregator copies returned 403; the archive originals were opened instead."
+        },
+        {
+          "query": "Salter \"Wave energy: Nostalgic Ramblings, future hopes and heretical suggestions\" duck cost consultants cable failure rate reliability 1982 programme",
+          "coverage": "A 1992 newspaper account and archive reports from the Edinburgh team.",
+          "limitations": "Salter's own 2016 retrospective could not be opened: the publisher's site returned 503 to curl and to the scraper all session."
+        },
+        {
+          "query": "Salter memorandum Select Committee Science and Technology 2001 wave tidal energy \"first UK wave programme\" consultants cost cable reliability duck",
+          "coverage": "Hansard written answers of 1989-1990 and a 1992 Lords exchange on the reassessment.",
+          "limitations": "The 2001 memorandum was not found; publications.parliament.uk returned 403."
+        },
+        {
+          "query": "ETSU R-72 Thorpe 1992 \"review of wave energy\" Edinburgh Duck cost of electricity p/kWh reassessment compared with 1983 consultants estimate",
+          "coverage": "The 1999 follow-up review (ETSU-R120), opened in full, which summarises the 1992 review's costing of the 1983 and 1991 duck designs.",
+          "limitations": "The 1992 review (ETSU R-72) itself is not online in what was found; its figures are taken from the 1999 summary by the same author."
+        },
+        {
+          "query": "House of Lords 1988 \"Alternative Energy Sources\" HL Paper 88 Gordon Senior evidence Rendel Palmer Tritton Duck report conclusions changed Salter wave energy cost",
+          "coverage": "The Lords debate of 1 December 1988 on the committee's report and the Commons answer of 3 November 1988, both opened.",
+          "limitations": "HL Paper 88 and its printed evidence were not found online; the debate quotes them at second hand."
+        },
+        {
+          "query": "Salter duck wave energy converter 2023 OR 2024 OR 2025 study experimental OR sea trial nodding duck power take-off new results",
+          "coverage": "Duck-shaped converter studies from 2025 and 2026 (tank tests and numerical work).",
+          "limitations": "No sea trial after the 2019 Chinese test surfaced. US-only web search."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "cause",
+          "claim": "E stated: asked in 1988 to review wave power policy after Salter's evidence to the Lords, the minister replied that 'All our recent reviews have indicated that research into large-scale offshore wave power would not be cost effective.'",
+          "source_type": "primary",
+          "url": "https://api.parliament.uk/historic-hansard/written-answers/1988/may/10/wave-power",
+          "locator": "HC Deb 10 May 1988 vol 133 cc75-6W, full answer"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "For the 1983 design of a 2 GW duck scheme off South Uist, the 1992 review put capital cost at £ 6.3 B, or £ 7 M per Duck, with the device's mechanical and electrical equipment and its civil structure as the major items, and annual operation and maintenance at £ 197 M. Availability was 16.2%, and 'The resulting generating costs were 57 p/kWh at 8% discount rate and 83 p/kWh at 15% discount rate.' The costs were agreed with the Edinburgh team.",
+          "source_type": "retrospective",
+          "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/Thorpe_et_al_1999.pdf",
+          "locator": "T. W. Thorpe, 'A Brief Review of Wave Energy', ETSU-R120, 1999, section 5.2.1 and Table 5.1 (report pp.76-78); summarises the 1992 review, which was not opened"
+        },
+        {
+          "claim_type": "changed_constraint",
+          "claim": "Design changes agreed for a '1991 Duck' raised predicted availability from 16.2% to 52.9%, most of it from a redundant power take-off at both ends of each spine string, and cut annual operation and maintenance from £197 M to £76 M. 'The resulting generating costs were reduced significantly to 17 p/kWh at 8% discount rate and 26 p/kWh at 15% discount rate.'",
+          "source_type": "retrospective",
+          "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/Thorpe_et_al_1999.pdf",
+          "locator": "ETSU-R120, sections 5.3.1-5.3.2 (report pp.78-80)"
+        },
+        {
+          "claim_type": "changed_constraint",
+          "claim": "For the redesigned '1998 Duck' the same method gave a capital cost of about £2.4 B for 2 GW (334 Ducks) and generating costs of 5.3 p/kWh and 8 p/kWh at 8% and 15% discount rate, on the assumption that all the identified problems are solved without additional cost. The review says it could not independently verify some of the data.",
+          "source_type": "retrospective",
+          "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/Thorpe_et_al_1999.pdf",
+          "locator": "ETSU-R120, Executive Summary and sections 5.6.1 and 5.6.4"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "Asked why his Department's estimate was greater than one calculated by the engineering firm Whessoe, the minister said a component cost from such a firm leaves out 'system design, installation, commissioning, quality assurance and project management'. He also said submarine cable failure data (0.3-1.0 per 100 km per year) were not directly used, and that availability losses for transmission of 6 per cent. for fixed devices and 9 per cent. for floating devices were assumed.",
+          "source_type": "primary",
+          "url": "https://api.parliament.uk/historic-hansard/written-answers/1989/jan/20/wave-power",
+          "locator": "HC Deb 20 January 1989 vol 145 cc341-4W, full set of answers"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "In the same answers the minister declined to reassess the technical quality of the 1982 advice: 'no useful purpose would be served by reviewing the decision procedure then used.'",
+          "source_type": "primary",
+          "url": "https://api.parliament.uk/historic-hansard/written-answers/1989/jan/20/wave-power",
+          "locator": "HC Deb 20 January 1989 vol 145 c343W"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The Lords committee found 'a serious conflict of evidence' between the Department and its consultants on one side and Salter on the other, which a member said 'boils down to the way that offshore wave energy costs were estimated against those for wind energy'. The consultants said the disputed costing method was not used until after the advisory council's decision; a consultant who had worked with them said it was in use at the time and 'provided grave distortions'. The committee also learned that a technical recommendation had been directly reversed and its author blocked from seeing how, and it called for an independent review.",
+          "source_type": "primary",
+          "url": "https://api.parliament.uk/historic-hansard/lords/1988/dec/01/alternative-energy-sources-ecc-report",
+          "locator": "HL Deb 01 December 1988 vol 502 cc411-54, speeches opening the debate and at cc429-430; the debate reports the committee's evidence (HL Paper 88, pp. 200 and 204), which was not opened"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "A statistician who worked with the Edinburgh project told the committee that the costing had replaced detailed costings with 'generic' ones that cost devices 'at so much per ton of metal, concrete or electronics', and had averaged the cheapest (4 pence) and dearest (12 pence) designs into one figure for wave power.",
+          "source_type": "primary",
+          "url": "https://api.parliament.uk/historic-hansard/lords/1988/dec/01/alternative-energy-sources-ecc-report",
+          "locator": "HL Deb 01 December 1988 vol 502 cc429-430, letter from D. Mollison read into the record; a participant's view"
+        },
+        {
+          "claim_type": "history",
+          "claim": "The consultants' report on the duck was submitted to the Department in 1983. The minister said their conclusions 'were reached independently' and that the Department was aware of the dissenting consultant's views.",
+          "source_type": "primary",
+          "url": "https://api.parliament.uk/historic-hansard/written-answers/1988/nov/03/wave-power",
+          "locator": "HC Deb 03 November 1988 vol 139 cc708-9W, full answer"
+        },
+        {
+          "claim_type": "history",
+          "claim": "The wave programme of 1974 to 1983 'cost approximately £15.5 million', of which support for the Salter duck, including follow-on work, was £1.8 million. In 1990 the Department was updating its wave studies, with a report to cover the assessment of Salter's device.",
+          "source_type": "primary",
+          "url": "https://api.parliament.uk/historic-hansard/written-answers/1990/nov/12/salters-duck",
+          "locator": "HC Deb 12 November 1990 vol 180 c78W, full answer"
+        },
+        {
+          "claim_type": "history",
+          "claim": "In January 1992 the government confirmed it was reassessing wave energy including the Salter Duck, and rejected the suspicion that the duck had been discriminated against: 'Then, as now, we refute that.'",
+          "source_type": "primary",
+          "url": "https://api.parliament.uk/historic-hansard/lords/1992/jan/22/wave-energy",
+          "locator": "HL Deb 22 January 1992 vol 534 cc841-3, full exchange"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The catalog page is a 2022 case study by an author who declares an interest. It reports a consultant's 1982 figure of around 5.5 pence per kW-h and a Department engineer's of around 3 pence, and quotes a 1992 newspaper that opponents produced figures 'overestimating capital costs by a factor of ten, massively underestimating the reliability of undersea cables, and claiming that in mass production each Duck would cost about the same as one prototype'. It quotes the dissenting consultant's Lords evidence that 'the key conclusions had indeed been changed and even reversed'.",
+          "source_type": "retrospective",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK589356/?report=printable",
+          "locator": "R. Iphofen, 'The UK Wave Power Project: Salter's Duck', ch. 8 in Ethics, Integrity and Policymaking (Springer, 2022), sections 8.1-8.3; read through a scraper because the page sits behind a captcha. The factor of ten rests on Green Left Weekly, 1992, also opened"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The three accounts do not point to the same cost items. The newspaper account names capital cost, cable reliability and mass-production learning; the minister named system costs added to component prices; the 1992 review, which the team agreed, found availability the decisive term and costed the 1983 design far above any figure in the dispute. None of them sets the consultants' 1983 line items beside the team's.",
+          "source_type": "inference",
+          "url": "",
+          "locator": "Reviewer comparison of the 1989 answers, the 1988 debate, ETSU-R120 and the 2022 case study"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A 2025 study combined computational and experimental work on a duck-shaped converter with mooring and power take-off, proposed for the edge of floating wind farms, and reports it can cut the platforms' wave-induced motion by more than 70%.",
+          "source_type": "primary",
+          "url": "https://strathprints.strath.ac.uk/93879/",
+          "locator": "Tao et al. 2025, repository record, abstract only"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A paper in Applied Ocean Research (January 2026) reports wave-tank tests of a floating attenuator built from rafted Salter's Ducks.",
+          "source_type": "primary",
+          "url": "https://doaj.org/article/fbdb8e230714492ba6df36b351e01bed",
+          "locator": "search snippet only; the record returned 403"
+        }
+      ],
+      "scores": {
+        "impact": 2,
+        "change": 1,
+        "gap": 2,
+        "evidence": 3,
+        "feasibility": 3,
+        "affordability": 3,
+        "access": 3,
+        "transfer": 2,
+        "confidence": "medium",
+        "justification": "The later reviews and the parliamentary record are public and give figures, and a desk comparison would settle the open point, but the key 1983 report was not found and wave power as a whole is still costly."
+      }
+    },
+    {
+      "id": "072",
+      "status": "Rediscovered",
+      "reason": "Funding for the raft was halted in 1980 as the programme narrowed, and hinged-raft converters have been pursued since: a hinged-barge prototype off Ireland in 1996 and the M4, launched off Western Australia in November 2024. The new searches found the consultants' November 1979 report on the raft and a 1980 mass-production cost appraisal, which show where the raft's cost estimates diverged.",
+      "summary": "Cockerell's raft, designed from 1974, was a string of hinged pontoons that drove hydraulic pumps as waves flexed the joints. In 1979 its team costed it at about 10 p/kWh, which the government's consultants called optimistic because it assumed factory-scale production with methods not yet existing; funding stopped the next year. Hinged rafts are an active line of work, and the old tank results have not been compared with modern models.",
+      "open_question": "How much of the gap between the team's roughly 10 p/kWh (1979) and the consultants' view comes from the steel fabrication cost per tonne assumed for mass production, which the consultants said was well below world prices? The 1979 team report, the consultants' 1978 and 1979 reports and the 1980 appraisal are all digitised.",
+      "revisit_trigger": "",
+      "catalog_link": "weak",
+      "prior_evidence": ["E0403", "E0404", "E0405", "E0406", "E0407", "E0408", "E0409", "E0410"],
+      "searches": [
+        {
+          "query": "Cockerell raft Wavepower Ltd Solent one-tenth scale trials 1978 1979 measured power output results efficiency report",
+          "coverage": "Edinburgh archive records for the consultants' 1979 interim report on the raft (opened, first 30 pages) and the team's 1979 report on steel rafts (record only).",
+          "limitations": "No measured Solent results: the 1979 report says they were not yet available to the consultants. The August 1978 report with tank efficiencies was not found. Cost searches were shared with 071."
+        },
+        {
+          "query": "M4 wave energy converter Albany Western Australia deployment 2025 results power measured hinged raft attenuator sea trial outcome",
+          "coverage": "The Albany launch announcement (opened) and a 2025 conference paper on the drivetrain reporting sea-trial power.",
+          "limitations": "The sea-trial figures are from a search snippet; the repository pages returned 403. No source ties the M4 to Cockerell's design."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "performance",
+          "claim": "In November 1979 the government's consultants reported: 'The Team has costed its device design to give a cost in the region of 10 p/KW hr. For the reasons given above, this is considered to be an optimistic estimate.' The reasons were that costing assumed large-scale capital-intensive production using equipment and techniques 'which are conceivable but not yet existing', and left out areas low in material content but potentially very high in labour costs.",
+          "source_type": "primary",
+          "url": "https://era.ed.ac.uk/server/api/core/bitstreams/036f1ab6-345f-4193-a6bf-75112330867c/content",
+          "locator": "Wave Energy Steering Committee, 'Consultants Interim Report: Cockerell Raft (Draft)', November 1979 (Edinburgh Research Archive handle 1842/37352), Summary and Conclusions, pp.5-6; first 30 PDF pages read as OCR, with obvious OCR slips in the quotation corrected ('co :: ted', 'tr.', 'optinistic')"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The consultants found that the shipbuilder's cost numbers for steel rafts 'are well below the current prices at which the cheapest fabricated steel is available for purchase on the world market', and that counting scrap value as a direct offset to initial cost 'is not valid'.",
+          "source_type": "primary",
+          "url": "https://era.ed.ac.uk/server/api/core/bitstreams/036f1ab6-345f-4193-a6bf-75112330867c/content",
+          "locator": "Consultants Interim Report: Cockerell Raft, 1979, section 2.4.7.7 and item 8 (pp.23-26)"
+        },
+        {
+          "claim_type": "history",
+          "claim": "Model tests at 1/100 and 1/50 scale in 1977 assessed hinge and mooring forces, power and efficiencies and were reviewed in the consultants' August 1978 report. The 1/10 scale tests in the Solent measured hinge and mooring forces to check scaling, and their results were 'not yet available to the Consultants' in November 1979.",
+          "source_type": "primary",
+          "url": "https://era.ed.ac.uk/server/api/core/bitstreams/036f1ab6-345f-4193-a6bf-75112330867c/content",
+          "locator": "Consultants Interim Report: Cockerell Raft, 1979, Part I section 1.3"
+        },
+        {
+          "claim_type": "interruption",
+          "claim": "During 1979 the raft team 'has not had access to a suitable tank', so its work was confined to desk studies, and the consultants described the device as 'still in a very fluid state of development' with three alternative raft designs and three power take-offs under consideration.",
+          "source_type": "primary",
+          "url": "https://era.ed.ac.uk/server/api/core/bitstreams/036f1ab6-345f-4193-a6bf-75112330867c/content",
+          "locator": "Consultants Interim Report: Cockerell Raft, 1979, Summary and Conclusions, p.5"
+        },
+        {
+          "claim_type": "cause",
+          "claim": "E inferred: a year before funding was halted, the consultants judged the raft's cost estimate optimistic and its design unsettled. No source read states the reason the raft was among the projects dropped in 1980.",
+          "source_type": "inference",
+          "url": "",
+          "locator": "Reviewer reading of the 1979 consultants' report together with the earlier evidence row on the 1980 cut from nine projects to four"
+        },
+        {
+          "claim_type": "performance",
+          "claim": "A 1980 appraisal of mass production, commissioned because the support unit doubted that 'the Quantity Surveyor approach to costing was appropriate', put raft manufacturing cost at 353-386 £ per tonne in steel and 113-124 in concrete, or 706-772 and 588-645 £ per kW for the structure alone. It called some £370 per tonne for a steel raft a significant saving over current one-off fabrication costs, and said some £120 per tonne for a concrete raft 'does not represent a significant saving over current insitu construction costs'.",
+          "source_type": "primary",
+          "url": "https://era.ed.ac.uk/server/api/core/bitstreams/6bff13d7-3468-461a-ba17-be457ebadfca/content",
+          "locator": "P-E Consulting Group, 'Appraisal of Mass Production Costs for Wave Energy Devices', Department of Energy/ETSU, 1980 (handle 1842/37345), Introduction and summary paragraphs 2.15-2.20; first 30 pages read as OCR; a footnote says some figures were later altered"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A hinged three-pontoon device, the McCabe Wave Pump, had a 40 m long prototype deployed off Kilbaha, County Clare, in August 1996. The 1999 government review calculated its availability as 90% and its capital cost as just over £ 1,000,000 per device in a scheme of 10 units.",
+          "source_type": "retrospective",
+          "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/Thorpe_et_al_1999.pdf",
+          "locator": "T. W. Thorpe, ETSU-R120, 1999, section 6.2; the review does not mention the Cockerell raft"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "The M4, a multi-float converter that takes power from hinges between floats, was launched at Albany, Western Australia, as a quarter-scale model meant to absorb 1-10kW, with all deployment data to be open-access.",
+          "source_type": "primary",
+          "url": "https://www.manchester.ac.uk/about/news/the-university-of-manchesters-m4-wave-energy-converter-successfully-launched-in-australia/",
+          "locator": "University of Manchester news release, full page"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A 2025 conference paper on the M4 drivetrain reports that the device survived a six-month deployment and generated up to an average of approximately 2 kW over 20 min, with a peak of over 20 kW.",
+          "source_type": "primary",
+          "url": "https://research.manchester.ac.uk/en/publications/wave-energy-converter-power-take-off-for-the-albany-m4-dry-test-a/",
+          "locator": "search snippet only; the page returned 403"
+        }
+      ],
+      "scores": {
+        "impact": 2,
+        "change": 1,
+        "gap": 2,
+        "evidence": 2,
+        "feasibility": 4,
+        "affordability": 3,
+        "access": 4,
+        "transfer": 2,
+        "confidence": "medium",
+        "justification": "The original reports are digitised and a desk comparison of the cost assumptions is feasible, but the measured tank efficiencies were not read and the cost barrier for wave power has not been shown to be gone."
+      }
+    },
+    {
+      "id": "100",
+      "status": "Dormant",
+      "reason": "Reviews document why it stalled: field results were mixed, and there is still no convincing long-term evidence or shared design guidance. The new searches found work after 2015 (a five-year French survey, a three-year Florida project, laboratory and numerical studies in 2019-2021 and a 2020 paper on the Danish field tests), and none of it removes that obstacle or analyses what distinguishes the sites that gained sand.",
+      "summary": "Buried drains, often pumped, lower the beach water table so that swash leaves more sand; field systems date from the early 1980s and more than 30 have been installed. Some sites gained sand and others showed nothing, so the method was never widely adopted. A 2022 review tabulates the sites with their sand size and tides but leaves open which conditions favoured the good results.",
+      "open_question": "Across published field installations that have control reaches, is net sand-volume gain associated with grain size, tidal range, wave energy or drain discharge per metre? The 2022 review's site table gives a starting list.",
+      "revisit_trigger": "An independently monitored multi-year field trial with control reaches showing net sand gain through storms, or a validated design rule that predicts which beaches respond.",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0586", "E0587", "E0588", "E0589", "E0590", "E0591", "E0592", "E0593"],
+      "searches": [
+        {
+          "query": "beach drainage system field experiment results 2018..2025 shoreline monitoring \"beach drainage\" OR \"beach dewatering\"",
+          "coverage": "Field trials from about 2005-2009 (UK, Italy, Netherlands, Japan, Florida, Denmark).",
+          "limitations": "Nothing dated 2018-2025 surfaced."
+        },
+        {
+          "query": "\"pressure equalizing modules\" OR \"beach drainage system\" OR \"beach dewatering\" 2019 2021 2023 field monitoring evaluation effectiveness sandy beach",
+          "coverage": "Evaluations of passive vertical drains in Denmark, the Netherlands and Florida; a Delft thesis record was opened.",
+          "limitations": "Mostly reports from before 2012. Danish-language parliamentary reports were listed but not read."
+        },
+        {
+          "query": "\"beach drainage\" 2020 OR 2021 OR 2022 OR 2023 OR 2024 swash zone groundwater drain experiment OR numerical shoreline stabilization new study",
+          "coverage": "An encyclopedia page on beach drainage (opened) and an EU project record; the 2022 review was re-opened and its reference list read for work after 2015.",
+          "limitations": "The search itself returned nothing after 2020; the post-2015 items come from the 2022 review's references and were not opened individually."
+        },
+        {
+          "query": "\"beach drainage\" Fredsøe 2020 \"Passive Vertical Beach Drainage\" Journal of Coastal Research field test conclusion OR \"beach drainage system\" 2023 2024 2025 Fischione Celli Di Risio",
+          "coverage": "The citation and repository record of the 2020 paper on the Danish field tests.",
+          "limitations": "The 2020 paper's full text was not accessible (403). No work from 2023-2025 surfaced; that does not show none exists. No patent or vendor search."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "cause",
+          "claim": "N stated: 'More than 30 beach drainage systems have been installed in Denmark, USA, UK, Japan, Spain, Sweden, France, Italy and Malaysia.' Stabilisation and accretion occurred in a number of cases and no significant positive effect in several others. 'Due to these mixed results, beach drainage has not been widely implemented since its introduction in the 1980ies. Convincing evidence from long-term real-scale applications and clear guidelines for the successful implementation of beach drainage systems are still lacking'.",
+          "source_type": "retrospective",
+          "url": "https://www.marinespecies.org/traits/wiki/Beach_drainage",
+          "locator": "Coastal Wiki, 'Beach drainage', section 'Practical experience with beach drainage'; page undated, cites a 2020 paper"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "Of the passive system of vertical drain pipes: 'Several field trials were performed with this system. However, no convincing results have been reported with regard to enhanced beach accretion or reduced beach erosion.'",
+          "source_type": "retrospective",
+          "url": "https://www.marinespecies.org/traits/wiki/Beach_drainage",
+          "locator": "Coastal Wiki, 'Beach drainage', section on vertical drainage pipes; cites Fredsoe 2020, J. Coast. Res. 101: 311-317"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "Work published after 2015 and listed by the 2022 review: a five-year survey of a drained macrotidal beach at Quend-Plage, northern France (2016); results of a 3-year project with passive modules at Hillsboro Beach, Florida (2018); laboratory and three-dimensional numerical studies of drained-beach groundwater by an Italian group (2019, 2020, 2021); and a paper on the Danish field tests with passive vertical drainage (2020).",
+          "source_type": "retrospective",
+          "url": "https://www.mdpi.com/2077-1312/10/2/145/htm",
+          "locator": "Fischione et al., J. Mar. Sci. Eng. 10(2):145, 2022, reference list; the listed papers were not opened"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The 2022 review says field results 'are variable and depend on local situations', that authors drew opposite conclusions even for the same site monitored at different periods, and that pipe hydraulics, slope, length, installation and aeration 'seem to be neglected'. It ends that keeping on studying should include 'investigating what brought to misleading results or, on the contrary, what favored their goodness'.",
+          "source_type": "retrospective",
+          "url": "https://www.mdpi.com/2077-1312/10/2/145/htm",
+          "locator": "Fischione et al. 2022, discussion before section 7 and Concluding Remarks; re-read this session"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The review's table of field installations lists sand size, tidal range and drain layout site by site, but the review does not test which of these go with sand gain. No source found does.",
+          "source_type": "inference",
+          "url": "",
+          "locator": "Reviewer reading of the field-campaign table and conclusions of Fischione et al. 2022; a search miss, not proof that no such analysis exists"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "At Egmond in the Netherlands, where 2.0 m vertical drain tubes were tested from the end of 2006, fieldwork in August-September 2009 measured groundwater near the tubes and found that 'some hypotheses are unlikely, and some are still questionable' about how they could affect the beach.",
+          "source_type": "primary",
+          "url": "https://repository.tudelft.nl/record/uuid:f3a3b451-0f98-4d50-ab0c-f50747118f33",
+          "locator": "'The influence of an Ecobeach PEM on beach development', TU Delft repository record, abstract only; a student thesis, cited as the author's own initial study"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "The 2020 Journal of Coastal Research paper on passive vertical beach drainage is described by its repository record as focused on the large field test in Denmark in 2005-2008.",
+          "source_type": "primary",
+          "url": "https://orbit.dtu.dk/en/publications/field-tests-with-passive-vertical-beach-drainage/",
+          "locator": "search snippet only; the record returned 403"
+        }
+      ],
+      "scores": {
+        "impact": 2,
+        "change": 1,
+        "gap": 3,
+        "evidence": 2,
+        "feasibility": 3,
+        "affordability": 3,
+        "access": 2,
+        "transfer": 3,
+        "confidence": "medium",
+        "justification": "Two recent reviews say convincing field evidence and design guidance are still lacking, and a cross-site desk analysis is feasible, but much of the field data sits in grey reports and the mixed results are the obstacle itself."
+      }
+    }
+  ]
+}

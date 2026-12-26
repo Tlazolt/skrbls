@@ -19,7 +19,7 @@ Recommend a new test only when evidence supports a changed obstacle, the search 
 
 ## Discovery round 1
 
-Start with [AGENTS.md](AGENTS.md). Round 1 put 100 leads through a shallow pass and none came out Promising: see the [round report](reports/round-01.md) and the [audit](reports/round-01-audit.md). New leads follow the [inclusion rubric](methodology/inclusion.md), investigations follow the [shallow-pass rubric](methodology/shallow-pass.md), and the [literature-mapping design](methodology/literature-mapping.md) covers searching the whole published record.
+Start with [AGENTS.md](AGENTS.md). Round 1 put 100 leads through a shallow pass and none came out Promising: see the [round report](reports/round-01.md), which also ranks the open questions it left, and the [audit](reports/round-01-audit.md). Open work is tracked in the [issues](https://github.com/Tlazolt/skrbls/issues). New leads follow the [inclusion rubric](methodology/inclusion.md), investigations follow the [shallow-pass rubric](methodology/shallow-pass.md), and the [literature-mapping design](methodology/literature-mapping.md) covers searching the whole published record.
 
 Round 2 is being built from records of work stopping. Two pilots have run, on [abandonment wording in full text](reports/phrase-mining-pilot-01.md) and on [terminated NASA programmes](reports/ntrs-terminated-pilot-01.md). Candidates wait in [mining/seeds.csv](mining/seeds.csv) until they pass the inclusion gates.
 
