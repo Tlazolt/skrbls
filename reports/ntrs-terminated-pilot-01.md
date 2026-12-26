@@ -4,7 +4,7 @@ First test of channel B in [inclusion.md](../methodology/inclusion.md): find res
 
 ## Result
 
-Channel B is much cleaner and higher-yield than channel A. Across 21 termination and funding-cut queries, NTRS returned 337 unique records (242 with downloadable plain-text full text), all retrieved with 100% recall and no API key required. Triaging all 337 abstracts and reading the full text of 18 specific terminated-research reports surfaced **11 substantive non-famous research stops** plus **1 historical peer-review stoppage control** (Arrhenius 1983 on O-16 chemical isotope fractionation). After continuity checks, 8 of the 11 proved active or overtaken, and **3 passed to the seed list at grade B** (`S004`, `S005`, `S006`).
+Channel B gave better-documented stops than channel A in this pilot, though the two were not run on a like-for-like sample. Across 21 termination and funding-cut queries, NTRS returned 337 unique records (242 with downloadable plain-text full text). Every match for every query was fetched, and no API key was needed. Triaging all 337 abstracts and reading the full text of 18 specific terminated-research reports surfaced **11 substantive non-famous research stops** plus **1 historical peer-review stoppage control** (Arrhenius 1983 on O-16 chemical isotope fractionation). After continuity checks, 8 of the 11 proved active or overtaken, and **3 passed to the seed list at grade B** (`S004`, `S005`, `S006`).
 
 ## What was run
 
@@ -89,5 +89,7 @@ Three grade B candidates were appended to [mining/seeds.csv](../mining/seeds.csv
 
 - NTRS `q=` searches metadata and abstracts, not full text. Terminated contractor reports whose abstracts do not mention termination were missed.
 - Continuity checks relied on web search (plus one OpenAlex query) because OpenAlex anonymous search was temporarily rate-limited. Citation counts (`cited_by`) for the three seeds should be verified with the OpenAlex key before promoting any of them to `data/leads.csv`.
-- One reader graded the 337 abstracts and 18 full texts; no second reader has checked them yet.
+- One reader graded the 337 abstracts and 18 full texts. On 2026-12-24 a second reader opened the three seed reports and found the result and the stop as stated for each (details in the `note` column of `mining/seeds.csv`). The other 15 rows and all continuity checks have had one reader.
+- The continuity searches were not logged in `data/searches.csv`, and the modern work named in the table (for example the 2024 and 2025 reflector papers) carries no citation. Treat each "Rediscovered" disposition as the reader's judgement until the search and a source are recorded.
+- `S005` is on hold for a scope decision: its nearest present-day use is sensing on hypersonic vehicles, which borders the weapons exclusion in [AGENTS.md](../AGENTS.md).
 - For `S005` (MRIS), classified hypersonic flight tests would not appear in open literature.
