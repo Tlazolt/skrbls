@@ -8,6 +8,8 @@ Round 1 is closed: 100 leads, none Promising, 92 of them disqualified by how the
 
 The open question the project has not yet answered about itself: **can the discovery mechanism reliably find a worthwhile candidate at all?** Until that is shown, candidate volume is not the bottleneck.
 
+Since 2026-12-26 the catalog also measures how strong the evidence under each stop cause is ([evidence-tiers.md](methodology/evidence-tiers.md)). The first reading: 58 leads rest on later accounts, and **no cause is verified**. Eight leads have a cause documented in a source from the time and need only a second reader to open one source each — the cheapest unclaimed work in the repository. Rank it where the owner thinks it belongs.
+
 ## Priorities, highest first
 
 1. **Develop the two eligible grade B seeds** (S004, S006). They are the only candidates that came from records of stopping and passed second-reader checks. Take them through the inclusion gates and, if they pass, a shallow pass. S005 stays on HOLD until [#3](https://github.com/Tlazolt/skrbls/issues/3) is decided by the owner.

@@ -46,6 +46,17 @@ Priorities and open work: [ROADMAP.md](ROADMAP.md) and the [issues](https://gith
 - 866 evidence rows; 4 checked by a second reader, 862 unchecked.
 - 301 searches logged in [data/searches.csv](data/searches.csv).
 
+## Why the work stopped
+
+Tiers derived by `scripts/tier-causes.ps1` into [data/cause_tiers.csv](data/cause_tiers.csv); rubric in [evidence-tiers.md](methodology/evidence-tiers.md). 66 leads have a stop to explain. **0 causes are verified** -- documented in a source from the time and checked by a second reader. 8 are documented and waiting on that check.
+
+| Tier | Leads |
+|---|---:|
+| secondary_reported | 58 |
+| not_established | 32 |
+| primary_documented | 9 |
+| inferred | 1 |
+
 ## Mining runs
 
 - mining/runs/2026-12-23

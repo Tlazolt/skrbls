@@ -30,6 +30,14 @@ $top = $ranked | Sort-Object Score -Descending | Select-Object -First 5
 $checked = @($evidence | Where-Object { $_.check -and $_.check -ne 'unchecked' }).Count
 $runs = Get-ChildItem mining/runs -Directory | Sort-Object Name | ForEach-Object { $_.Name }
 
+# Cause tiers, derived by scripts/tier-causes.ps1. Only primary_documented that
+# a second reader has checked counts as verified; see methodology/evidence-tiers.md.
+$tiers = @()
+if (Test-Path data/cause_tiers.csv) { $tiers = @(Import-Csv data/cause_tiers.csv) }
+$tierScope = @($tiers | Where-Object status -ne 'Refuted')
+$tierCandidates = @($tierScope | Where-Object cause_tier -eq 'primary_documented')
+$tierVerified = @($tierCandidates | Where-Object second_reader_checked -eq 'yes')
+
 $sb = New-Object System.Text.StringBuilder
 [void]$sb.AppendLine('# Dashboard')
 [void]$sb.AppendLine()
@@ -69,6 +77,16 @@ foreach ($s in $seeds) {
 [void]$sb.AppendLine("- $($evidence.Count) evidence rows; $checked checked by a second reader, $($evidence.Count - $checked) unchecked.")
 [void]$sb.AppendLine("- $($searches.Count) searches logged in [data/searches.csv](data/searches.csv).")
 [void]$sb.AppendLine()
+if ($tiers.Count) {
+    [void]$sb.AppendLine('## Why the work stopped')
+    [void]$sb.AppendLine()
+    [void]$sb.AppendLine("Tiers derived by ``scripts/tier-causes.ps1`` into [data/cause_tiers.csv](data/cause_tiers.csv); rubric in [evidence-tiers.md](methodology/evidence-tiers.md). $($tierScope.Count) leads have a stop to explain. **$($tierVerified.Count) causes are verified** -- documented in a source from the time and checked by a second reader. $($tierCandidates.Count) are documented and waiting on that check.")
+    [void]$sb.AppendLine()
+    [void]$sb.AppendLine('| Tier | Leads |')
+    [void]$sb.AppendLine('|---|---:|')
+    foreach ($g in ($tiers | Group-Object cause_tier | Sort-Object Count -Descending)) { [void]$sb.AppendLine("| $($g.Name) | $($g.Count) |") }
+    [void]$sb.AppendLine()
+}
 [void]$sb.AppendLine('## Mining runs')
 [void]$sb.AppendLine()
 foreach ($r in $runs) { [void]$sb.AppendLine("- mining/runs/$r") }
