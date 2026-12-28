@@ -1,0 +1,281 @@
+{
+  "batch": "15",
+  "leads": [
+    {
+      "id": "072",
+      "status": "Rediscovered",
+      "reason": "Funding for the raft was halted around 1980 and hinged-raft converters have been pursued since. A desk study of the 1978-1980 costings found that the assumed steel rate explains little: each 100 pounds a tonne moves the consultants' 8.9 p/kWh by about 1.2, and an independent 1980 appraisal put mass-produced rafts only 20-31% above the rate used.",
+      "summary": "Cockerell's raft, designed from 1974, was a string of hinged pontoons that drove hydraulic pumps as waves flexed the joints. By 1979 its estimated energy cost had fallen sharply, mostly through a new pump and hinge that were not yet proven, and partly through a mass-produced steel hull. Funding stopped the next year. Hinged rafts are an active line of work, and the old tank and Solent results have not been compared with modern models.",
+      "open_question": "Do records of the 1978 tank tests and the Solent one-tenth scale trials give measured capture efficiencies and hinge forces that can be compared with modern hinged-raft models?",
+      "revisit_trigger": "",
+      "catalog_link": "weak",
+      "prior_evidence": ["E0403", "E0404", "E0405", "E0406", "E0407", "E0408", "E0409", "E0410", "E0851", "E0852", "E0853", "E0854", "E0855", "E0856", "E0857", "E0858", "E0859"],
+      "searches": [
+        {
+          "query": "Edinburgh Research Archive search: Cockerell raft; Wavepower raft; consultants raft wave energy; wave energy consultants report 1978",
+          "coverage": "Found the team's steel-raft paper (1842/37430), the 1979 raft report (37352), the 1978 second report volumes 2 and 3 (37361-37364) and the 1980 appraisal (37345). Their PDFs have text layers.",
+          "limitations": "OCR text with many slips. The 1842/37378 interim volume (145 MB) was not downloaded."
+        },
+        {
+          "query": "Cockerell raft 1979 costing steel raft mass production pence per kWh retrospective analysis wave energy cost estimates reassessment",
+          "coverage": "Returned the same archive records and no later reanalysis of the raft costing.",
+          "limitations": "One search. It does not show that no reanalysis exists."
+        },
+        {
+          "query": "Edinburgh Research Archive record 1842/37349, consultants' 1981 assessment (pointed to by the coordinator)",
+          "coverage": "Downloaded and word-searched. Device sheets cover cylinder, bag, water columns, Duck and Clam, not the raft.",
+          "limitations": "Only contents, opening sections and search hits were read."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "performance",
+          "claim": "The consultants' 1979 costing of the high-pressure raft system, based on the Device Team's costs and their own productivity, was 930 rafts at 3,749,000 pounds each and 0.45 GW mean output, giving '= 8.9 p/kWh'; the hull was 1,434,000 of that, based on '295/tonne steel from Appledore'.",
+          "source_type": "primary",
+          "url": "https://era.ed.ac.uk/server/api/core/bitstreams/036f1ab6-345f-4193-a6bf-75112330867c/content",
+          "locator": "Consultants Interim Report: Cockerell Raft, November 1979, table 8.0/1 and section 2.9; OCR text layer"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The consultants wrote that, apart from the special approach to pricing the steelwork, 'the Device Team has taken a rather optimistic approach and that a figure perhaps 25% higher is more realistic'.",
+          "source_type": "primary",
+          "url": "https://era.ed.ac.uk/server/api/core/bitstreams/036f1ab6-345f-4193-a6bf-75112330867c/content",
+          "locator": "Consultants Interim Report: Cockerell Raft, 1979, section 2.8; OCR text layer"
+        },
+        {
+          "claim_type": "history",
+          "claim": "The consultants attributed the fall in estimated power cost since their 1978 report to a new primary pump (of the order of 10p/kWh), a line hinge whose design 'has yet to be demonstrated' (5-7 p/kWh), a steel redesign for mass production (4-5 pence/kWh) and their transmission method (about 1 p/kWh).",
+          "source_type": "primary",
+          "url": "https://era.ed.ac.uk/server/api/core/bitstreams/036f1ab6-345f-4193-a6bf-75112330867c/content",
+          "locator": "Consultants Interim Report: Cockerell Raft, 1979, Summary and Conclusions, pp.5-7; OCR text layer, the 10p figure is garbled in OCR"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "Replying to the consultants' challenge that the man hours per ton looked very low, the team's side kept that the net steelwork cost per tonne 'is very unlikely to be greater than' 350 pounds on a commercial basis 'and quite possibly less than' 250 on a national basis, and said 'The study by APA has erred on the side of optimism without losing touch with the reality known to the experienced naval architects and shipbuilding engineers employed on the project.'",
+          "source_type": "primary",
+          "url": "https://era.ed.ac.uk/server/api/core/bitstreams/fc002657-e832-4e21-961a-2cb3b10bf085/content",
+          "locator": "Wavepower Limited, Cockerell LP Rafts in Steel, comments of 24 October 1979 and reply; whole OCR text layer"
+        },
+        {
+          "claim_type": "changed_constraint",
+          "claim": "The 1980 appraisal contrasts a mass production cost of around 370 pounds per tonne for a steel raft with '600+ per tonne by traditional methods', assuming under 10 man hours per tonne and 16 per cent interest.",
+          "source_type": "primary",
+          "url": "https://era.ed.ac.uk/server/api/core/bitstreams/6bff13d7-3468-461a-ba17-be457ebadfca/content",
+          "locator": "P-E Consulting Group appraisal, 1980, summary, commercial section and conclusions; OCR text layer"
+        },
+        {
+          "claim_type": "history",
+          "claim": "The consultants' March 1982 assessment of the 1981 designs has device sheets for the Bristol Cylinder, Lancaster Flexible Bag, several oscillating water columns, Edinburgh Duck and Lanchester Clam, and none for a raft.",
+          "source_type": "primary",
+          "url": "https://era.ed.ac.uk/server/api/core/bitstreams/f150556b-e5fa-45d8-9d37-d5a4e0f9e102/content",
+          "locator": "Consultants' 1981 Assessment, preliminary information, March 1982, index and word search; OCR text layer"
+        },
+        {
+          "claim_type": "cause",
+          "claim": "E inferred: with all else at the 1979 figures, the hull rate moves the energy cost by about 1.2 p/kWh per 100 pounds a tonne (8.4 at 250, 8.9 at 295, 9.6-10.0 at 353-386, 12.5 at 600), so the steel assumption alone does not explain why the raft looked uncompetitive. Method in reports/desk-batch-15.md.",
+          "source_type": "inference",
+          "url": "",
+          "locator": "reviewer's calculation from the consultants' 1979 table 8.0/1 and section 2.9 and the 1980 appraisal; price years and interest rates differ"
+        }
+      ],
+      "scores": {
+        "impact": 2,
+        "change": 1,
+        "gap": 2,
+        "evidence": 3,
+        "feasibility": 4,
+        "affordability": 1,
+        "access": 4,
+        "transfer": 2,
+        "confidence": "medium",
+        "justification": "The costing arithmetic was reproduced from the primary report, but the source text is OCR, the 1978 tank results were not read and no modern comparison has been made."
+      }
+    },
+    {
+      "id": "007",
+      "status": "Rediscovered",
+      "reason": "Others are pursuing shallow film-lined ceiling ducts, fed by sunlight. A desk estimate now suggests the anidolic overcast-sky case at 0.3 m with 98% surfaces would keep roughly the original flux (0.92-1.07), but it is not a room simulation and the 2010 parametric article is still unread.",
+      "summary": "An anidolic ceiling uses non-imaging mirrors to collect diffuse sky light at the facade and duct it above a false ceiling to the back of a room. The original duct was almost 0.5 m high with 0.9 reflectance aluminium, and no financially competitive product appeared. A rough estimate indicates that 98% film could let a 0.3 m duct deliver about the same overcast-sky light; no source read has traced or built that.",
+      "open_question": "Does a full ray trace or scale model of an anidolic ceiling with a 0.3 m duct, rescaled collector and 98% surfaces reach a mean daylight factor of 4% at 3.7-6.4 m under a CIE overcast sky?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0041", "E0042", "E0043", "E0044", "E0045", "E0046", "E0047", "E0048", "E0715", "E0716", "E0717", "E0718", "E0719", "E0720", "E0721", "E0722", "E0723", "E0724", "E0725"],
+      "searches": [
+        {
+          "query": "Linhart Wittkopf Scartezzini Performance of anidolic daylighting systems in tropical climates parametric studies for identification of main influencing factors pdf",
+          "coverage": "Publisher page and repository record of the 2010 article. No open full text.",
+          "limitations": "The article itself remains unread."
+        },
+        {
+          "query": "Friedrich Linhart EPFL PhD thesis 2010 anidolic daylighting electric lighting energy efficient office infoscience pdf",
+          "coverage": "Found EPFL thesis 4634, whose chapter 10 ray-traces the anidolic ceiling with 90% and 98% coatings. Downloaded and read that chapter.",
+          "limitations": "The thesis varies coatings, not duct height."
+        },
+        {
+          "query": "anidolic integrated ceiling duct height collector dimensions Courret Scartezzini Francioli Meyer 1998 anidolic ceilings Energy and Buildings overcast daylight factor",
+          "coverage": "Found the 1998 Energy and Buildings article and the 1997 technical file in the EPFL repository; both opened.",
+          "limitations": "The 1998 text is OCR and its figures were not viewed."
+        },
+        {
+          "query": "anidolic ceiling shallow duct reduced height high reflectance film ray-tracing overcast daylight factor simulation compact anidolic system",
+          "coverage": "Laboratory pages and earlier anidolic work. No reduced-height anidolic study surfaced.",
+          "limitations": "A miss does not show that none exists. Theses other than Linhart's were not searched."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "performance",
+          "claim": "The original anidolic ceiling duct 'takes up almost 0.5 m in height', with a straight part 2.91 m long lined with anodised aluminium of reflectance 0.9; under a CIE overcast sky the mean daylight factor from 3.7 to 6.4 m was calculated at 4.4% against 2.2% in the reference room, and monitored at 4.0% against a calculated 4.4%.",
+          "source_type": "primary",
+          "url": "https://infoscience.epfl.ch/server/api/core/bitstreams/3b2cbe37-90e2-4485-971e-5fa33982d945/content",
+          "locator": "Courret et al. 1998, Energy and Buildings 28:79-99, sections 2 and 4.1; OCR text layer"
+        },
+        {
+          "claim_type": "performance",
+          "claim": "The same study gives efficiencies of 78% for the entry glazing, 72% for the collector, 68% for the light duct and 84% for the exit glazing, 32% overall, and says lowering surface reflectance from 0.9 to 0.8 reduces efficiency by 45%.",
+          "source_type": "primary",
+          "url": "https://infoscience.epfl.ch/server/api/core/bitstreams/3b2cbe37-90e2-4485-971e-5fa33982d945/content",
+          "locator": "Courret et al. 1998, sections 2.3.3 and 2.3.5; OCR text layer"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The authors wrote that, given typical overcast sky luminance, 'it is meaningless to reduce the light-duct thickness' to under about one decimetre (the text layer reads 'I decametre', taken as an OCR or typographic error).",
+          "source_type": "primary",
+          "url": "https://infoscience.epfl.ch/server/api/core/bitstreams/3b2cbe37-90e2-4485-971e-5fa33982d945/content",
+          "locator": "Courret et al. 1998, section 2.1.1; OCR text layer"
+        },
+        {
+          "claim_type": "changed_constraint",
+          "claim": "A 2010 ray trace of the anidolic ceiling under a representative Singapore sky gave 32.5% efficiency with 90% coatings and 49% with 98% coatings throughout; coating only the collector, duct or distributor improved efficiency by 15.4%, 22.2% and 6.5%. Duct height was not varied in this chapter.",
+          "source_type": "primary",
+          "url": "https://infoscience.epfl.ch/server/api/core/bitstreams/d5709251-f8bc-4e05-b71e-c7703692be8c/content",
+          "locator": "Linhart, EPFL thesis 4634, 2010, chapter 10, pp.188-200"
+        },
+        {
+          "claim_type": "changed_constraint",
+          "claim": "A Monte Carlo of a 2.91 m straight specular duct puts the flux at 0.30 m and 98% at 0.75-0.87 of that at 0.48 m and 90% from the duct and scaled aperture, and 0.92-1.07 after the thesis gains for collector and distributor coatings; the calculated rear daylight factor would then be about 4.0-4.7% against 4.4%. This is not a room simulation.",
+          "source_type": "inference",
+          "url": "",
+          "locator": "reports/desk-batch-15-duct.ps1 and reports/desk-batch-15.md; collector assumed to scale with duct height, 0.48 m inferred from thesis table 10.6"
+        }
+      ],
+      "scores": {
+        "impact": 2,
+        "change": 2,
+        "gap": 2,
+        "evidence": 4,
+        "feasibility": 4,
+        "affordability": 2,
+        "access": 3,
+        "transfer": 2,
+        "confidence": "medium",
+        "justification": "The original figures were read in the primary article and the estimate agrees with a later ray trace at full height, but the shallow-duct value is a simplified flux model and the 2010 article is unread."
+      }
+    },
+    {
+      "id": "100",
+      "status": "Dormant",
+      "reason": "The obstacle still holds. A desk comparison of trials with a comparison beach found only six, at most one with an undisputed gain (monitored by the system's developer), two disputed between developer-side and separate analysts, and no comparable discharge figures, so no dependence on grain size, tide or waves can be tested.",
+      "revisit_trigger": "An independent reanalysis of the Egmond survey transects, or an independently monitored multi-year trial with control reaches showing net sand gain through storms.",
+      "summary": "Buried drains, often pumped, lower the beach water table so that swash leaves more sand; field systems date from the early 1980s and more than 30 have been installed. Results were mixed and the method was never widely adopted. Few trials have a real comparison beach, and in two of those the parties disagree about what the same data show.",
+      "open_question": "Does an independent reanalysis of the Egmond (2007-2011) survey transects, test against reference sections, find any effect of the vertical drains?",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0586", "E0587", "E0588", "E0589", "E0590", "E0591", "E0592", "E0593", "E0860", "E0861", "E0862", "E0863", "E0864", "E0865", "E0866"],
+      "searches": [
+        {
+          "query": "beach drainage system dewatering installations compilation grain size tidal range wave energy success analysis review table field sites Vicinanza Ciavola shoreline response drain discharge",
+          "coverage": "The 2022 review (table 2 read from the repository PDF) and no cross-site analysis.",
+          "limitations": "A miss does not show that no analysis exists."
+        },
+        {
+          "query": "Bain 2016 beach drainage Quend-Plage macrotidal five years monitoring sand volume control area results d50 tidal range",
+          "coverage": "Found and read the open article.",
+          "limitations": "Volume series are given as figures."
+        },
+        {
+          "query": "Egmond Ecobeach PEM field test 2007-2011 evaluation reference sections sand volume no effect Deltares report pressure equalising modules d50 tidal range",
+          "coverage": "The contractor's conference abstract and a meeting note disputing the Deltares draft, both opened.",
+          "limitations": "The Deltares report itself was not opened."
+        },
+        {
+          "query": "Walstra Briere PEM passive beach drainage 4-year field experiment Egmond abstract no influence on beach volume Coastal Engineering 2014",
+          "coverage": "Repository record only.",
+          "limitations": "The article was not read; its result is taken from the 2022 review."
+        },
+        {
+          "query": "PEM passive drainage Skodbjerge Denmark evaluation criticism reference area sand volume results no effect Kystdirektoratet report",
+          "coverage": "Found the 2008 expert statement in the Danish parliament's papers (opened) and the developer's objections (search summary only).",
+          "limitations": "Other parliamentary papers were not opened; the developer disputes the statement."
+        },
+        {
+          "query": "Curtis Davis 1998 field evaluation dewatering system Nantucket technical report WES/CPAR/CHL-98-1 control profiles volume change conclusions grain size tidal range pdf",
+          "coverage": "Did not surface the report.",
+          "limitations": "The Nantucket trial is left out of the comparison table."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "contrary",
+          "claim": "The two experts appointed to the Skodbjerg passive-drain trial (2005-2008) concluded that the pipes' drainage was at best about half a per mille of the beach's natural drainage, that there was no clear relation between accretion or erosion in areas with and without pipes, and that the system is not effective enough to be a coast protection method.",
+          "source_type": "primary",
+          "url": "https://www.ft.dk/samling/20072/almdel/TRU/bilag/399/574627.pdf",
+          "locator": "Fredsoe and Burcharth, concluding statement, 23 May 2008, whole one-page document, in Danish"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "A note on the draft Deltares final report of 2011 on the Egmond trial records its reasoning that test and reference sections behaved alike and so there was 'geen significante invloed' of the drain system, and sets out why the contractor BAM and Rijkswaterstaat questioned that analysis.",
+          "source_type": "primary",
+          "url": "https://kloptdatwel.nl/wp-content/uploads/3-vragen-nav-concept-eindrapport-Ecobeach-Deltares-25-8-2011.pdf",
+          "locator": "Dutch note, introduction and section 6; OCR text layer; hosted on a third-party site"
+        },
+        {
+          "claim_type": "performance",
+          "claim": "The contractor's account of the 2007-2011 Egmond trial says 'A significant increase in beach volume has been found during the test period.'",
+          "source_type": "primary",
+          "url": "https://icce-ojs-tamu.tdl.org/icce/index.php/icce/article/view/7546",
+          "locator": "Reedijk, Zelfde and Pieterse (BAM Infraconsult), ICCE 34 poster, 2014, abstract only"
+        },
+        {
+          "claim_type": "performance",
+          "claim": "At Quend-Plage, a 900 m pumped drain on a beach with a mean spring tidal range of about 5.5 m saw the upper beach and foredune gain and the middle and lower flats lose over 2008-2013, a slightly negative sediment balance, drain sections lost to storms, and no significant change in the 150 m margins outside the drain.",
+          "source_type": "primary",
+          "url": "https://comptes-rendus.academie-sciences.fr/geoscience/item/10.1016/j.crte.2016.04.003.pdf",
+          "locator": "Bain et al. 2016, C. R. Geoscience 348:411-421, sections 2, 4 and 5"
+        },
+        {
+          "claim_type": "history",
+          "claim": "The 2022 review's table 2 lists field trials with site, sand, drain layout, waves and tide, with many cells blank; few entries give a wave height or a measured drain discharge.",
+          "source_type": "retrospective",
+          "url": "https://art.torvergata.it/retrieve/8e209c92-872e-4221-bd37-66b0ca27b6ce/2022_fischione.pdf",
+          "locator": "Fischione et al. 2022, J. Mar. Sci. Eng. 10(2):145, section 4 and table 2"
+        },
+        {
+          "claim_type": "history",
+          "claim": "A 2004 thesis tabulates beach dewatering installations since 1981 with tidal range, slope, grain size and pump capacity, giving Thorsminde (1985) a d50 of 0.35 mm, and says monitoring of the Thorsminde demonstration was by the Danish Geotechnical Institute, which developed the system.",
+          "source_type": "retrospective",
+          "url": "https://open.metu.edu.tr/bitstream/handle/11511/14389/index.pdf",
+          "locator": "METU MSc thesis, 2004, literature review and table 2.2; text layer columns are hard to align"
+        },
+        {
+          "claim_type": "cause",
+          "claim": "N inferred: among six trials with a comparison area, only Thorsminde reports a clear undisputed gain, Skodbjerg and Egmond are disputed between developer-side and separate analysts, and discharge is not reported comparably, so the published record cannot show which conditions favour the method.",
+          "source_type": "inference",
+          "url": "",
+          "locator": "reviewer's table in reports/desk-batch-15.md; only trials whose comparison area a source read describes"
+        }
+      ],
+      "scores": {
+        "impact": 2,
+        "change": 1,
+        "gap": 3,
+        "evidence": 2,
+        "feasibility": 2,
+        "affordability": 3,
+        "access": 2,
+        "transfer": 3,
+        "confidence": "medium",
+        "justification": "The primary Danish and Dutch records were opened, but several trial reports are grey or paywalled and a reanalysis needs survey data not yet obtained."
+      }
+    }
+  ]
+}
