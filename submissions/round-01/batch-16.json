@@ -1,0 +1,257 @@
+{
+  "batch": "16",
+  "leads": [
+    {
+      "id": "001",
+      "status": "Refuted",
+      "reason": "never lapsed: water spreading stayed a standard federal range practice (earlier evidence, unchanged). The desk study of public lidar adds that at least two dike systems about 5 to 8 km west of Alzada were still standing as earthworks in 2018; one has at least a dozen short gaps. This is a sample of the county, not the inventory, and no vegetation comparison was made.",
+      "summary": "Earth dikes diverted flood runoff onto dry rangeland; a 1960 survey reports 638 miles of dikes and ditches on 52,853 acres in the local conservation district. Public 1 m lidar flown in 2018 shows dike systems still standing west of Alzada, with gaps in at least one. The practice is still a federal conservation standard. The county-wide share still intact has not been measured.",
+      "open_question": "Across Carter County, what length of the water-spreading dikes visible in the 2018 lidar is continuous, and do cells below continuous dikes differ in growing-season greenness from cells below gapped dikes and from unspread ground over several years of imagery? A first look shows public data are sufficient to start.",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0004", "E0005", "E0006", "E0007", "E0008", "E0009", "E0010", "E0011", "E0012", "E0814", "E0815", "E0816", "E0817", "E0818", "E0819", "E0820", "E0821"],
+      "searches": [
+        {
+          "query": "Montana lidar Carter County coverage 3DEP Montana State Library elevation",
+          "coverage": "Firecrawl search, then direct queries to the USGS 3DEP and NAIP image services and the 3DEP elevation index for a sample area west of Alzada.",
+          "limitations": "Only a sample area of about 12 by 7 km was viewed, and two parts of it at full resolution. Not a county inventory."
+        },
+        {
+          "query": "BLM water spreader Alzada Montana range improvement Branson Miller Albion study site Carter County dikes",
+          "coverage": "Firecrawl search; returned nothing relevant.",
+          "limitations": "No record giving the township or section of Branson's spreader was found. The 1960 county survey PDF has no text layer and its maps were not examined."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "history",
+          "claim": "Public 1 m elevation data for the ground about 8 km west of Alzada show a system of long earth dikes: six curved dikes and, south of them, four straight ones, all still traceable as raised banks. The 3DEP index gives the lidar collection as 30 May to 13 July 2018 (project MT_NRCS_MT_2018_D18, QL 2).",
+          "source_type": "primary",
+          "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-104.530,44.998,-104.500,45.020&bboxSR=4326&imageSR=26913&size=1600,1700&format=png&renderingRule=%7B%22rasterFunction%22%3A%22Hillshade%20Multidirectional%22%7D&f=image",
+          "locator": "hillshade images rendered from the 3DEP service and viewed; project and dates from the 3DEPElevationIndex identify response"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "At full resolution the same system shows at least a dozen short gaps cut through the dikes, in the curved set and in the straight set. The images do not show whether they are washouts, deliberate openings or later cuts, or whether the system still receives water.",
+          "source_type": "primary",
+          "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-104.5170,45.0085,-104.5110,45.0130&bboxSR=4326&imageSR=26913&size=1400,1500&format=png&renderingRule=%7B%22rasterFunction%22%3A%22Hillshade%20Gray%22%7D&f=image",
+          "locator": "two full-resolution hillshade tiles viewed by eye (north: this URL; south: bbox -104.5170,45.0048,-104.5095,45.0088); gaps counted by eye, not measured"
+        },
+        {
+          "claim_type": "history",
+          "claim": "A second set of long wavy dikes, on the flat south of the river and north of the highway near longitude -104.51, latitude 45.037, also shows in the 2018 elevation data.",
+          "source_type": "primary",
+          "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-104.530,45.028,-104.490,45.050&bboxSR=4326&imageSR=26913&size=1600,1250&format=png&renderingRule=%7B%22rasterFunction%22%3A%22Hillshade%20Multidirectional%22%7D&f=image",
+          "locator": "one hillshade image viewed; not examined at full resolution"
+        },
+        {
+          "claim_type": "history",
+          "claim": "The first system also shows in USDA aerial imagery taken on 12 June 2021 (0.6 m, four bands). By eye there is no clear greener band between the dikes compared with the surrounding flat; no vegetation index was computed and no control area was chosen.",
+          "source_type": "primary",
+          "url": "https://imagery.nationalmap.gov/arcgis/rest/services/USGSNAIPImagery/ImageServer/exportImage?bbox=-104.530,44.998,-104.500,45.020&bboxSR=4326&imageSR=26913&size=1600,1700&format=png&f=image",
+          "locator": "natural-colour image viewed by eye; date and resolution from the service catalogue record m_4510460_se_13_060_20210612"
+        },
+        {
+          "claim_type": "history",
+          "claim": "The first system may be the spreader Branson studied 'about 5 miles west of Alzada', since it lies at that distance, but this is not established: its dikes span roughly 50 hectares (about 125 acres) by eye against Branson's 275 acres, and Branson's figure is only of a spreader 'similar to that studied'.",
+          "source_type": "inference",
+          "url": "https://repository.arizona.edu/server/api/core/bitstreams/963219bc-9b74-48d4-b46e-c2e4b6d0d6fb/content",
+          "locator": "Branson 1956, Description of Area and Fig. 1 caption, text layer; extent estimated by the reviewer from the hillshade"
+        }
+      ]
+    },
+    {
+      "id": "036",
+      "status": "Rediscovered",
+      "reason": "Solar distillation is an active field again (earlier evidence). The history has moved: a 2021 article, read here, reports the stills still working for the railway in June 1887 and owned by it in 1886-87, and argues that the water pipeline that opened in 1892 made their upkeep pointless. No record of the closure itself was found, and a 2015 thesis says the usual explanations, the pipeline among them, are not supported.",
+      "summary": "Charles Wilson's glass-covered still at Las Salinas, built in 1872, had 51,200 sq. ft. of glass and at first gave upwards of 5000 gallons a day in summer. It was seen working in 1880 and reported in 1887 as supplying the railway's locomotives. A 2021 article links its end to the 1892 pipeline; a 2015 thesis holds that the cause and date are not established.",
+      "open_question": "Do the reports of the Antofagasta railway company and the Antofagasta newspapers from 1888 onward record the last use of the Las Salinas stills, and was it when the pipeline entered service in 1892? The later closing dates in the literature (1902 to 1914) have no dated record of operation behind them in anything read so far.",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0241", "E0242", "E0243", "E0244", "E0248", "E0762", "E0763", "E0764", "E0765", "E0766", "E0767", "E0768", "E0769", "E0770", "E0771", "E0772"],
+      "searches": [
+        {
+          "query": "Arellano Escudero Las Salinas destiladora solar Wilson cierre salitrera Sierra Gorda 1907 1908 dejó de funcionar",
+          "coverage": "Firecrawl search: the 2015 thesis, a university library page, a history of solar energy in Chile. The thesis was downloaded from the repository and searched by keyword, with section 2.5 and the chapter conclusions read.",
+          "limitations": "The thesis was not read in full."
+        },
+        {
+          "query": "\"Las Salinas\" destilación solar salitrera 1872-1907 descarte Arellano Escudero artículo 2016 OR 2018 OR 2020 cierre Oficina Lastenia Salinas agua potable cañería",
+          "coverage": "Firecrawl search; nothing new on the closure.",
+          "limitations": "No page opened from this query."
+        },
+        {
+          "query": "Arellano-Escudero Roca-Rosell \"solar desalination\" Atacama 19th century Las Salinas plant dismantled date history article 2019..2025",
+          "coverage": "Firecrawl search, research category: conference and repository papers by the same authors.",
+          "limitations": "No page opened from this query."
+        },
+        {
+          "query": "\"destilación solar\" Salinas Antofagasta 1890 OR 1895 OR 1900 viajero descripción Pampa Central Sierra Gorda destiladores de vidrio funcionando",
+          "coverage": "Firecrawl search: found Espejo Leupin's 2021 article on the Domeyko still, which also covers Las Salinas, and two web pages giving 1907.",
+          "limitations": "The newspapers and railway reports that the article cites were not opened. Espejo's 2018 site survey was not found or read."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "cause",
+          "claim": "E stated: a 2021 article says the water pipeline entered operation in 1892, mainly to supply Antofagasta, 'por lo que la mantención de la planta solar de Las Salinas se hizo inoficiosa después de esa fecha' (so that keeping up the Las Salinas solar plant became pointless after that date). It cites no record of the closure.",
+          "source_type": "retrospective",
+          "url": "https://www.academia.edu/93818267/La_planta_desaladora_solar_de_la_oficina_Domeyko_Historia_tecnolog%C3%ADa_y_la_colecci%C3%B3n_fotogr%C3%A1fica_in%C3%A9dita_de_Kurt_Horn",
+          "locator": "Espejo Leupin, Taltalia 14 (2021), pp. 108-109; scraped text, pages on Las Salinas read"
+        },
+        {
+          "claim_type": "history",
+          "claim": "The same article reports that El Industrial of 7 June 1887 described the Salinas solar apparatus as then supplying only the railway's locomotives and some stations, and that the railway's report for the second half of 1886 lists the 'Establecimiento de Salinas' as its property, valued at $21.056, with $25.433 in 1887.",
+          "source_type": "retrospective",
+          "url": "https://www.academia.edu/93818267/La_planta_desaladora_solar_de_la_oficina_Domeyko_Historia_tecnolog%C3%ADa_y_la_colecci%C3%B3n_fotogr%C3%A1fica_in%C3%A9dita_de_Kurt_Horn",
+          "locator": "Espejo Leupin 2021, p. 108; the newspaper and company reports were not opened"
+        },
+        {
+          "claim_type": "performance",
+          "claim": "The article says the railway reports put the value of water from the Las Salinas establishment at $3 to $3,5 per cubic metre, and that by official contract the future pipeline could not sell water above $1,4 per cubic metre. The first figure is a recorded value, which the author suggests may be taken as cost.",
+          "source_type": "retrospective",
+          "url": "https://www.academia.edu/93818267/La_planta_desaladora_solar_de_la_oficina_Domeyko_Historia_tecnolog%C3%ADa_y_la_colecci%C3%B3n_fotogr%C3%A1fica_in%C3%A9dita_de_Kurt_Horn",
+          "locator": "Espejo Leupin 2021, p. 109"
+        },
+        {
+          "claim_type": "history",
+          "claim": "The mining engineer Alejandro Bertrand recorded visiting the Salinas solar apparatus, then in use, on the afternoon of 31 January 1880, and seeing its windmills from the train on 28 January 1884.",
+          "source_type": "retrospective",
+          "url": "https://upcommons.upc.edu/server/api/core/bitstreams/9203bd88-3fc2-4a21-8079-53f6c195c43e/content",
+          "locator": "Arellano Escudero thesis (2015), section 2.7, pp. 219-220, quoting Bertrand 1885, pp. 18-19 and 27"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The 2015 thesis says its research 'ha logrado descartar' that any of the three usual causes (silver mines running out, the pipeline to Antofagasta, the railway) closed the plant, names exhaustion of the well water as an untested possibility, and concludes that dates and causes of closure still cannot be established. Its argument rests on operation documented up to 1883, so it does not address the pipeline that opened later.",
+          "source_type": "retrospective",
+          "url": "https://upcommons.upc.edu/server/api/core/bitstreams/9203bd88-3fc2-4a21-8079-53f6c195c43e/content",
+          "locator": "Arellano Escudero thesis, section 2.5 'Desaparición', pp. 205-206, and closing chapter p. 270; the last sentence of this claim is the reviewer's reading of p. 206"
+        }
+      ],
+      "scores": {
+        "impact": 1,
+        "change": null,
+        "gap": 2,
+        "evidence": 4,
+        "feasibility": 3,
+        "affordability": 3,
+        "access": 3,
+        "transfer": 1,
+        "confidence": "medium",
+        "justification": "The output figure rests on a contemporary account, and a 2021 article has moved the history on, leaving a narrow archival gap whose sources it names but which were not opened."
+      }
+    },
+    {
+      "id": "071",
+      "status": "Rediscovered",
+      "reason": "Duck-shaped devices are studied again (earlier evidence). The consultants' March 1982 preliminary assessment, now read, costed the Duck at 5.6 p/kWh, the lowest of ten designs, but only on a target availability of 80% that needed component failure rates 1/50 of those their reliability contractor supplied. The 1983 Duck report and the Lords evidence were not found, so why later figures were far higher is only partly explained.",
+      "summary": "Salter's duck was a nodding wave energy converter developed in Edinburgh from 1974 under the UK wave programme, which was run down from 1982 on cost grounds the researchers disputed. In March 1982 the programme's consultants put it cheapest of ten devices if it could be made far more reliable than their data implied; a 1992 government review costed the 1983 design at 57 p/kWh with 16.2% availability.",
+      "open_question": "What changed between the consultants' March 1982 preliminary figure for the Duck (5.6 p/kWh, 80% target availability) and their 1983 Duck report, and did the Edinburgh team's own 1981-82 reliability case support failure rates 1/50 of YARD's? National Archives file ET 4/1/046, cited by a 2010 thesis for the 1982 advisory council papers, is not online as far as was found.",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0390", "E0391", "E0392", "E0393", "E0394", "E0395", "E0396", "E0397", "E0398", "E0399", "E0400", "E0401", "E0402", "E0836", "E0837", "E0838", "E0839", "E0840", "E0841", "E0842", "E0843", "E0844", "E0845", "E0846", "E0847", "E0848", "E0849", "E0850"],
+      "searches": [
+        {
+          "query": "Rendel Palmer and Tritton 1983 wave energy Salter duck consultants report availability cable failure Edinburgh wave power archive",
+          "coverage": "Firecrawl search, then searches of the Edinburgh Research Archive's own interface, which lists consultants' reports of 1977-1981 and the March 1982 '1981 Assessment'. The March 1982 assessment and the January 1981 availability working paper were downloaded and read in the relevant parts.",
+          "limitations": "No 1983 Duck report appeared in the archive searches. That does not show the archive or another holds none."
+        },
+        {
+          "query": "HL Paper 88 \"Alternative Energy Sources\" 1988 Lords Committee minutes of evidence Senior Rendel Palmer Tritton Duck 1983 report archive",
+          "coverage": "Firecrawl search: the 1988 debate already on file and works citing the paper.",
+          "limitations": "HL Paper 88 itself was not found online."
+        },
+        {
+          "query": "National Archives Discovery Rendel Palmer Tritton wave energy 1983 report Duck Department of Energy file EG wave power ETSU \"2GW\" assessment of the Edinburgh duck",
+          "coverage": "Firecrawl search: led to a University of Glasgow thesis on the 1974-88 renewables programme.",
+          "limitations": "The National Archives catalogue itself was not searched."
+        },
+        {
+          "query": "\"A history of the UK renewable energy programme, 1974-88\" thesis University of Glasgow Wilson wave energy ACORD Salter",
+          "coverage": "Firecrawl search; thesis downloaded from Tethys and read around the 1982 decision and the costing disputes.",
+          "limitations": "Read in passages only."
+        },
+        {
+          "query": "Salter \"Looking back\" wave power consultants 1983 Duck report availability changed Gordon Senior non-return valve failure rate pdf",
+          "coverage": "Firecrawl search.",
+          "limitations": "No authorised open copy of Salter's 2008 chapter was found; an unauthorised copy was not opened."
+        },
+        {
+          "query": "David Ross \"Scuppering the Waves\" how they tried to repel clean energy duck £10,000 per tonne pdf",
+          "coverage": "Firecrawl search: publisher records for the 2002 article.",
+          "limitations": "The article was not opened; its figures are taken from the thesis that quotes it."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "performance",
+          "claim": "The consultants' March 1982 preliminary assessment gives the Edinburgh Duck a discounted energy cost of 5.6 p/kWh, lowest of ten designs (the others run from 6.7 to 18.0): construction facility 0.4, structure 1.8, mechanical and electrical 1.1, installation and moorings 0.3, transmission 0.7, maintenance 1.3. The total and most of its parts are marked '** = UNRELIABLE'.",
+          "source_type": "primary",
+          "url": "https://era.ed.ac.uk/server/api/core/bitstreams/f150556b-e5fa-45d8-9d37-d5a4e0f9e102/content",
+          "locator": "Rendel Palmer & Tritton, 'Consultants' 1981 Assessment: Preliminary Information', March 1982, Fig. 2; page image read"
+        },
+        {
+          "claim_type": "performance",
+          "claim": "For a 2 GW scheme of 956 Ducks the same assessment gives availability '80 (TARGET)', total capital £3068.1 M undiscounted (£3.21 M per device) and total maintenance £1521.5 M undiscounted.",
+          "source_type": "primary",
+          "url": "https://era.ed.ac.uk/server/api/core/bitstreams/f150556b-e5fa-45d8-9d37-d5a4e0f9e102/content",
+          "locator": "March 1982 assessment, section 5(iv), Leading Device Parameters and Cost Breakdown sheets; page images read"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "Using the failure rates supplied by the contractor Yard 'indicated that the Duck would not be operable', so the consultants assumed a reasonable availability and derived the rates needed: the average failure rates 'must be 1/50 of those set out by Yard'.",
+          "source_type": "primary",
+          "url": "https://era.ed.ac.uk/server/api/core/bitstreams/f150556b-e5fa-45d8-9d37-d5a4e0f9e102/content",
+          "locator": "March 1982 assessment, section 4(v), pages 4(v)/1-2; OCR text read"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The same consultants wrote that if the required reliability proved achievable 'the device would be a winner', and that 'there is not evidence enough to conclude at this time that the performance specified by the Duck team will not be available in the future'.",
+          "source_type": "primary",
+          "url": "https://era.ed.ac.uk/server/api/core/bitstreams/f150556b-e5fa-45d8-9d37-d5a4e0f9e102/content",
+          "locator": "March 1982 assessment, section 2, conclusion 8, pages 2/2-2/3; OCR text read"
+        },
+        {
+          "claim_type": "history",
+          "claim": "A consultants' working paper of January 1981 on availability estimated that about 20% of a system's energy output might be lost to repairs, 13% at the devices and 7% in the transmission system, on preliminary reliability data. The device failure rate it quotes (14 shutdown failures per device per year) is for 'a particular device' that the passage does not name.",
+          "source_type": "primary",
+          "url": "https://era.ed.ac.uk/server/api/core/bitstreams/d3378f46-35ba-4d6c-83e5-f8b66beafe38/content",
+          "locator": "Rendel Palmer & Tritton, 'The Availability Model', Working Paper 32 (WESC(81)GT 139), Summary and sections 2.1-2.3; OCR text read"
+        },
+        {
+          "claim_type": "cause",
+          "claim": "E stated: a 2010 thesis quotes the advisory council, meeting on 19 March 1982, as judging that it 'did not accept that wave power could become economically competitive against other electricity generating technologies expected to be available over the strategic review period (1981-2025)', on wave cost estimates then in the range 4 to 12 p/kWh.",
+          "source_type": "retrospective",
+          "url": "https://tethys.pnnl.gov/sites/default/files/publications/Wilson_2010.pdf",
+          "locator": "Wilson, University of Glasgow PhD thesis (2010), pp. 122-124, citing the minutes in TNA ET 4/1/046; the minutes were not opened"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The thesis repeats Ross's account that the Edinburgh team had quotations of £208 per tonne for the Duck's steel canister and concrete casing against the consultants' £10,000 per tonne, and that a non-return valve was assumed to fail 68 times as often in a wave device as in a wind turbine.",
+          "source_type": "retrospective",
+          "url": "https://tethys.pnnl.gov/sites/default/files/publications/Wilson_2010.pdf",
+          "locator": "Wilson thesis, p. 193, citing Ross, 'Scuppering the Waves', p. 15, which was not opened"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "On the consultants' own March 1982 figures the Duck was not too dear; its cost hung on reliability. Rescaling 5.6 p/kWh from 80% to the 16.2% availability of the 1992 review gives only about 28 p/kWh against the review's 57, so availability is not the only difference. The review's capital cost (£6.3 B) is also about twice the 1982 figure; designs and price bases were not reconciled.",
+          "source_type": "inference",
+          "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/Thorpe_et_al_1999.pdf",
+          "locator": "reviewer arithmetic on the March 1982 assessment and earlier row E0837"
+        }
+      ],
+      "scores": {
+        "impact": 2,
+        "change": 1,
+        "gap": 2,
+        "evidence": 3,
+        "feasibility": 3,
+        "affordability": 3,
+        "access": 3,
+        "transfer": 2,
+        "confidence": "medium",
+        "justification": "The consultants' 1982 breakdown is now public and read, which makes a desk reconciliation with the 1992 review possible, though the 1983 report is still missing and wave power as a whole is still costly."
+      }
+    }
+  ]
+}
