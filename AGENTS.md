@@ -19,7 +19,7 @@ skrbls looks for research that was dropped early for a reason that may no longer
 | `data/decisions.csv` | Status decisions, append-only. The latest row for a lead is its status. |
 | `data/scores.csv`, `data/searches.csv` | Scores and the search log. |
 | `submissions/round-NN/` | Raw batch files as agents wrote them. Never edited after import. |
-| `scripts/` | `import-batch.ps1`, `check.ps1`, `check-evidence.ps1`. PowerShell 5.1, no other runtime needed. |
+| `scripts/` | `import-batch.ps1`, `check.ps1`, `check-evidence.ps1`, `mine-phrases.ps1`, `mine-ntrs.ps1`. PowerShell 5.1, no other runtime needed. |
 | `mining/` | Lead discovery from records of stopping: phrase and query lists, raw run output under `runs/`, and `seeds.csv` for candidates not yet in the catalog. `mine-phrases.ps1` runs in GitHub Actions with the OpenAlex key (change `mining/run-request.txt` to start it). `mine-ntrs.ps1` runs locally with no key. |
 
 ## Rules
@@ -32,10 +32,14 @@ skrbls looks for research that was dropped early for a reason that may no longer
 - Student and thesis work belongs to named people. Cite it, respect licences and embargoes, and never describe it as failed.
 - A model's flag that a paper contains an error is a lead for a person to verify. Do not publish it as a finding.
 - Send no personal details to outside services. Do not sign up for an API key on someone's behalf.
+- Pushing a change to `mining/run-request.txt` starts a workflow that spends about 0.70 US dollars of the OpenAlex key's 1 dollar daily allowance. Change that file only when a run is wanted, and at most once a day.
+- Log every search, including continuity checks on seeds, in `data/searches.csv`. Name the source for any modern work you say exists.
 
 ## Doing work
 
+- New candidates: add them to `mining/seeds.csv` with a grade. A seed moves to `data/leads.csv` only at grade A or B, after a second reader has opened its anchor. A seed marked HOLD is not developed.
 - New leads: follow `inclusion.md`, then add rows to `data/leads.csv` in one commit per batch.
 - Shallow pass: write `submissions/round-NN/batch-XX.json`, then run the import and check scripts as `shallow-pass.md` describes.
+- Open work is in the repository's GitHub issues. Pick one up there and say so in a comment before starting.
 - Disagreeing with a decision: append a decision row under your own reviewer name and give the reason. Do not edit the earlier row.
 - Work on a branch and pull with rebase before pushing. Commit only the files you changed.

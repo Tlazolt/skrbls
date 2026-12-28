@@ -1,0 +1,439 @@
+{
+  "batch": "13",
+  "leads": [
+    {
+      "id": "060",
+      "status": "Refuted",
+      "reason": "never lapsed: regenerative braking is in measured daily use on the steep Kiruna-Narvik ore line and a 2018 review calls it common in today's electric rail systems. The new searches replaced the Wikipedia rows with a 2023 measured study, a trade article and a review, and found no period in which the practice was given up.",
+      "summary": "Electric railways on long grades have returned braking energy to the supply since the 1910s. On-board meters on LKAB ore trains recorded 2936 and 5112 kWh regenerated on two loaded Kiruna-Narvik runs in a 2023 study. What remains open is ordinary engineering that others are already working on: driver behaviour, and energy that DC systems cannot take back.",
+      "open_question": "",
+      "revisit_trigger": "",
+      "catalog_link": "weak",
+      "prior_evidence": ["E0385", "E0386"],
+      "searches": [
+        {
+          "query": "Iron Ore Line IORE locomotives regenerative braking energy fed back Kiruna Narvik percent",
+          "coverage": "Current use on one steep heavy-haul line; a 2013 trade article and a 2023 measured study were opened and read",
+          "limitations": "One line only. The Wikipedia figure in E0388 (trains use a fifth of what they regenerate between Riksgransen and Narvik) was not confirmed by either source"
+        },
+        {
+          "query": "regenerative braking electric railways review history rheostatic braking replaced regeneration DC lines receptivity reversible substations energy recovered",
+          "coverage": "General present-day status and the limits on DC systems; a 2018 review was opened",
+          "limitations": "No historical account of any period in which regeneration was dropped. The TRID record 'Indispensable electric brake' could not be fetched"
+        },
+        {
+          "query": "SBB regenerative braking energy fed back into catenary percent recuperation Gotthard mountain line locomotives",
+          "coverage": "Swiss mountain lines",
+          "limitations": "A statement that SBB trains have recuperated for more than 50 years appeared only in the search summary and was not on the federal page opened, so it is not used as evidence. No Gotthard figure found"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "performance",
+          "claim": "On-board energy meters on two loaded LKAB ore trains from Kiruna to Narvik recorded 9994 kWh gross and 2936 kWh regenerated for one run, and 8144 kWh gross and 5112 kWh regenerated for the other.",
+          "source_type": "primary",
+          "url": "https://castjournals.cast.org.cn/joweb/rs/EN/PDF/10.1108/RS-04-2023-0020",
+          "locator": "Table 2, p.248; Geiberger et al., Railway Sciences 2(2), 2023, full paper read"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "The LKAB ore trains are hauled by two IORE electric locomotives with a regenerative dynamic brake on a route with gradients up to 1.7% and long steep downhill sections; the authors recommend removing infrastructure limits so that regenerative braking can be used as much as possible on the descents.",
+          "source_type": "primary",
+          "url": "https://castjournals.cast.org.cn/joweb/rs/EN/PDF/10.1108/RS-04-2023-0020",
+          "locator": "sections 2.1 and 3.4"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "The IORE locomotives regenerate around 25% of energy consumed, and during the descent to Narvik the regenerated energy is sufficient to power empty trains back up to the national border.",
+          "source_type": "retrospective",
+          "url": "https://www.railengineer.co.uk/?p=25239",
+          "locator": "section 'Most powerful locomotives'; Rail Engineer, 3 September 2013, full article"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A review states that regenerative braking is common in today's electric rail systems and that most rail transit cars built nowadays can regenerate during deceleration.",
+          "source_type": "retrospective",
+          "url": "https://arxiv.org/pdf/1808.05938",
+          "locator": "introduction and section VIII; Khodaparastan, Mohamed and Brandauer, 2018 preprint, first 30 pages read"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "On DC transit systems a braking train often cannot inject its energy into the third rail when no other train is nearby, and the excess is dissipated as heat in onboard or wayside resistors; storage, timetable optimisation and reversible substations are the remedies reviewed.",
+          "source_type": "retrospective",
+          "url": "https://arxiv.org/pdf/1808.05938",
+          "locator": "introduction and conclusion"
+        }
+      ],
+      "scores": null
+    },
+    {
+      "id": "065",
+      "status": "Refuted",
+      "reason": "never lapsed: independent trade and academic sources, not only the manufacturer, show Voith Schneider propulsion in today's tug fleet. The new searches added a 2026 broker count, an industry encyclopedia entry and a 2021 paper, and found no interruption.",
+      "summary": "The Voith Schneider Propeller has vertical blades that give thrust and steering in one unit, and has been fitted to ships since 1928. It holds a small but steady place: 6% of one broker's tug sales listings in 2026 had it, against 22% with azimuth thrusters. A 2021 paper says its propeller efficiency is low and its manoeuvrability high, which explains the niche, not a lapse.",
+      "open_question": "",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0628", "E0629", "E0630", "E0631"],
+      "searches": [
+        {
+          "query": "Voith Schneider propeller versus azimuth stern drive tugs market share decline tractor tug fleet study",
+          "coverage": "Looked for independent market data; results were mostly manufacturer pages",
+          "limitations": "No fleet study or share figure found"
+        },
+        {
+          "query": "tug propulsion types fleet statistics azimuth stern drive percentage \"Voith\" tractor tugs number worldwide newbuildings independent",
+          "coverage": "Independent sources on tug propulsion: a 2026 trade report, an industry encyclopedia and a 2021 academic paper were opened",
+          "limitations": "The only figure is one broker's sales listings, which is not a fleet count and probably leans towards older tugs"
+        },
+        {
+          "query": "Voith Schneider propeller production history 1930s wartime postwar continuous number built minesweepers ferries tugs 1950s Voith Water Tractor",
+          "coverage": "Continuity of production from the 1930s to the 1950s",
+          "limitations": "Only Wikipedia and manufacturer pages surfaced; nothing sourced on wartime or post-war output, so continuity through the 1940s rests on the manufacturer's account"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "current_activity",
+          "claim": "Of the broker Marcon's tug sales listings, 61% were conventional twin-screw tugs, 22% had azimuth thrusters, 10% were single-screw tugs and 6% had Voith Schneider propulsion.",
+          "source_type": "retrospective",
+          "url": "https://www.rivieramm.com/news-content-hub/tugboat-towboat-sales-plummet-as-availability-dries-up-88357",
+          "locator": "full article, Riviera Maritime Media, 9 April 2026"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "An industry encyclopedia states that tugs with azimuthing propulsion, either Z-drive or cycloidal, have effectively displaced single or twin screw tugs, and describes the tractor tug as a concept developed by Voith-Schneider for cycloidal propellers.",
+          "source_type": "retrospective",
+          "url": "https://www.wartsila.com/encyclopedia/term/tugs",
+          "locator": "full entry (a competitor's encyclopedia)"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A 2021 paper states that today the big majority of modern ship-assist tugs are fitted with Z-drive or VSP propulsion.",
+          "source_type": "retrospective",
+          "url": "https://dergipark.org.tr/en/download/article-file/1892804",
+          "locator": "introduction, p.2 of the PDF; GiDB Dergi no. 20, 2021"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The same paper says general propeller efficiency is low and mechanical losses are high in vertical axis propellers, while their manoeuvrability is quite high.",
+          "source_type": "retrospective",
+          "url": "https://dergipark.org.tr/en/download/article-file/1892804",
+          "locator": "section 4, p.7 of the PDF"
+        }
+      ],
+      "scores": null
+    },
+    {
+      "id": "068",
+      "status": "Rediscovered",
+      "reason": "A 1974 NASA review records that the project was stopped on cost, $190 against a target of $125 per installed kW, which replaces the Wikipedia row for the cause. Multi-megawatt turbines are now viable, and the new searches show that its two-bladed downwind layout is also being pursued by others, so nothing is left unexamined.",
+      "summary": "The 1.25 MW Smith-Putnam turbine fed the Vermont grid from 1941 and was stopped after a blade failed in 1945, because further machines would have cost more than the utility could pay. Large wind turbines have since become economic. Its two-bladed downwind arrangement is under test again at 6 MW and in wind-tunnel models.",
+      "open_question": "",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0647", "E0648", "E0649", "E0650", "E0651", "E0652", "E0653", "E0655", "E0656"],
+      "searches": [
+        {
+          "query": "Putnam \"Power from the Wind\" 1948 Smith-Putnam conclusions cost per kilowatt S. Morgan Smith decision abandon",
+          "coverage": "Why the project stopped; two NASA-hosted papers from 1973-74 with the cost figures were opened",
+          "limitations": "Putnam's 1948 book itself was not found online and not read"
+        },
+        {
+          "query": "two-bladed downwind wind turbine revival offshore 2-B Energy SUMR Seawind teetered hinge research status",
+          "coverage": "Modern work on the two-bladed downwind layout; a 2014 magazine article and a 2025 conference poster were opened",
+          "limitations": "The NREL report on the SUMR demonstrator could not be downloaded"
+        },
+        {
+          "query": "2-B Energy 2B6 two-bladed downwind turbine Eemshaven prototype results 2024 2025 two-bladed offshore wind turbine status",
+          "coverage": "Present status of the 6 MW two-bladed downwind prototype",
+          "limitations": "Only the company's own undated page gives an output figure; no independent 2024-2026 report found"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "cause",
+          "claim": "E stated: the project was reviewed as a technical success that had not demonstrated favourable economics; additional machines in small quantities would have cost approximately $190 per installed kW against a 1945 target of $125, and the project was stopped and the machine dismantled.",
+          "source_type": "retrospective",
+          "url": "https://ntrs.nasa.gov/api/citations/19750005308/downloads/19750005308.pdf",
+          "locator": "PDF p.6; Vargo, NASA TM X-71634, 1974, full text read"
+        },
+        {
+          "claim_type": "performance",
+          "claim": "Total intermittent running time achieved was 1100 hours.",
+          "source_type": "retrospective",
+          "url": "https://ntrs.nasa.gov/api/citations/19750005308/downloads/19750005308.pdf",
+          "locator": "PDF p.6"
+        },
+        {
+          "claim_type": "history",
+          "claim": "A 1973 study updated Putnam's 1945 cost estimate for inflation alone to $700 per installed kilowatt in 1971, and found that the rotor accounted for 43 percent of the total cost.",
+          "source_type": "retrospective",
+          "url": "https://ntrs.nasa.gov/api/citations/19740008679/downloads/19740008679.pdf",
+          "locator": "p.180 summary and cost table; Wilson, Oregon State University, full paper read"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "In 2014 several wind companies were testing two-bladed downwind turbines, including a six-megawatt Ming Yang machine; the article says the design had been kept from the market by noise and by flexible blades striking the tower.",
+          "source_type": "retrospective",
+          "url": "https://www.technologyreview.com/2014/06/30/13044/two-bladed-wind-turbines-make-a-comeback/",
+          "locator": "full article, MIT Technology Review, 30 June 2014"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "2-B Energy states that its 6 MW downwind 2B6 turbine, rotor diameter 140.6 m, has generated over 100 GWh.",
+          "source_type": "primary",
+          "url": "https://2benergy.com/2-blades-turbine-for-offshore-floaters/",
+          "locator": "company page as served, undated, copyright 2018-2026"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A 2025 conference poster reports increased interest in two-bladed downwind rotors for offshore use and describes a 2 m wind-tunnel model built to test whether a teetering hub reduces loads.",
+          "source_type": "primary",
+          "url": "https://sintef.no/globalassets/project/eera-deepwind-2025/posters/experimental-testing_franz_muhle_design-of-a-two-bladed.pdf",
+          "locator": "whole poster; Muhle et al., TU Munich, EERA DeepWind 2025"
+        }
+      ],
+      "scores": null
+    },
+    {
+      "id": "086",
+      "status": "Refuted",
+      "reason": "never lapsed: a 2019 UK government-commissioned report says most UK glass furnaces are of the Siemens regenerative type and that the design has changed very little. The new searches replaced the Wikipedia rows for present-day use with that report and a Dutch agency report; only the open-hearth steel use has almost ended.",
+      "summary": "The Siemens furnace of the 1850s and 1860s stores exhaust heat in brick chambers and returns it to the combustion air. It is still the usual way to melt container and flat glass. Steelmaking moved to oxygen and electric furnaces, which made 99.7% of crude steel in 2025, so no capability was lost.",
+      "open_question": "",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0503", "E0504", "E0505"],
+      "searches": [
+        {
+          "query": "regenerative glass furnace share of glass production end-fired cross-fired regenerators most common 2020s review",
+          "coverage": "Present-day furnace types; a 2015 industry lecture was opened",
+          "limitations": "No share figure found; the EU reference document that surfaced is a superseded edition and was not used"
+        },
+        {
+          "query": "open hearth furnace share of world crude steel production worldsteel 2023 2024 percent remaining plants Ukraine closed",
+          "coverage": "How much steel is still made outside oxygen and electric furnaces; World Steel in Figures 2026 was opened",
+          "limitations": "The table has a column 'Other' and does not name open hearth, so the link to open hearth is an inference. No better source than Wikipedia was found for why open hearth was replaced"
+        },
+        {
+          "query": "glass melting decarbonisation review \"regenerative furnaces\" majority of container and flat glass furnaces Europe share hybrid electric oxy-fuel 2023 2024",
+          "coverage": "Present use and what may replace it; a 2019 UK report and a 2019 Dutch report were opened",
+          "limitations": "The JRC glass factsheet was unavailable (repository offline). No Europe-wide count of furnaces by type found"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "current_activity",
+          "claim": "In the UK most glass furnaces are of the Siemens regenerative type, either side-port or end-port, firing natural gas; the core design principles have changed very little because of the relatively high efficiency of the regenerative design.",
+          "source_type": "retrospective",
+          "url": "https://assets.publishing.service.gov.uk/media/5e4ab565ed915d4ff9e75175/Phase_2_-_Glass_Futures_-_Fuel_Switching_Tech_for_Glass_Sector.pdf",
+          "locator": "section 3.1, PDF p.11; Glass Futures for BEIS, November 2019"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "The Ardagh container glass plant at Dongen in the Netherlands runs 3 classic regenerative furnaces on natural gas with electric boosting, and the report uses an end-port regenerative furnace of 4 GJ per tonne of glass as its state-of-the-art reference.",
+          "source_type": "retrospective",
+          "url": "https://pbl.nl/downloads/pbl-2019-decarbonisation-options-for-the-dutch-container-and-tableware-glass-industry-3720pdf",
+          "locator": "PDF p.9 and footnote 26 on p.27; PBL and TNO, 12 December 2019, first 30 pages read"
+        },
+        {
+          "claim_type": "interruption",
+          "claim": "Of 1848.9 million tonnes of crude steel in 2025, 69.4% was made by the oxygen process, 30.3% in electric furnaces and 0.3% by other processes; Ukraine is the exception, with 43.4% of its 7.4 million tonnes listed as other.",
+          "source_type": "primary",
+          "url": "https://worldsteel.org/wp-content/uploads/World-Steel-in-Figures-2026.pdf",
+          "locator": "table 'Crude steel production by process 2025'"
+        },
+        {
+          "claim_type": "interruption",
+          "claim": "The 'other' column in the worldsteel table probably consists mainly of open-hearth steel, which would put the Siemens furnace's steelmaking use at about 0.3% of world output; the table itself does not name the process.",
+          "source_type": "inference",
+          "url": "",
+          "locator": ""
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "An EU innovation page describes a hybrid regenerative glass furnace with more than 40% electrical melting share and a capacity of 170 tons of glass per day.",
+          "source_type": "retrospective",
+          "url": "https://innovation-centre-for-industrial-transformation.ec.europa.eu/innovative-techniques/Hybrid-electric-and-fossilfuel-fired-regenerative-furnace",
+          "locator": "search snippet only"
+        }
+      ],
+      "scores": null
+    },
+    {
+      "id": "087",
+      "status": "Rediscovered",
+      "reason": "The missing cause is now sourced: a 1974 review says Gaugler's idea went unused for about 20 years because the heat transfer problems of the time could be solved by more conventional methods. Grover's independent reinvention for spacecraft power led to routine use, so the reassessment has long since happened.",
+      "summary": "Gaugler's 1942 General Motors patent shows a sealed tube with a capillary structure carrying heat out of a refrigerator compartment. Nobody needed it then. Grover reinvented it at Los Alamos in the early 1960s for spacecraft power systems, and heat pipes are now ordinary components.",
+      "open_question": "",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0509", "E0510", "E0512", "E0513", "E0514"],
+      "searches": [
+        {
+          "query": "Gaugler heat pipe patent General Motors \"not developed\" beyond patent stage other technology refrigeration problem Reay Kew",
+          "coverage": "Why the 1942 patent was not taken up; found Reay's 1974 review, whose abstract was then read",
+          "limitations": "Abstract only; the full paper is paywalled. A government report with a history section could not be reached (host did not resolve)"
+        },
+        {
+          "query": "heat pipe domestic refrigerator freezer compartment cold transfer application research Gaugler original purpose wick heat pipe refrigerator today",
+          "coverage": "Whether Gaugler's own application, heat transfer inside a refrigerator, is used or studied now; the patent text was opened",
+          "limitations": "Nothing found either way on heat pipes in household refrigerators; this shows nothing about whether such work exists"
+        },
+        {
+          "query": "heat pipe history Gaugler 1942 \"conventional\" methods unexploited twenty years Grover 1963 Los Alamos historical development review open access",
+          "coverage": "A second, independent account of the cause",
+          "limitations": "No second source opened: the book chapters that surfaced were blocked or paywalled, so the cause rests on one reviewer's statement made 30 years after the event"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "cause",
+          "claim": "C stated: because the heat transfer problems of that time could be solved by more conventional methods, Gaugler's ideas remained unexploited for approximately 20 years.",
+          "source_type": "retrospective",
+          "url": "https://www.cambridge.org/core/journals/aeronautical-journal/article/heat-pipe-its-development-and-its-aerospace-applications/6E6B351ACED781E5A2B63C82CF7A88D9",
+          "locator": "abstract only; Reay, The Aeronautical Journal 78(765), p.414, September 1974"
+        },
+        {
+          "claim_type": "changed_constraint",
+          "claim": "Grover, without knowledge of Gaugler's proposals, in effect re-invented the heat pipe in the early 1960s at Los Alamos while working on spacecraft power generation systems, a need the conventional methods did not meet.",
+          "source_type": "retrospective",
+          "url": "https://www.cambridge.org/core/journals/aeronautical-journal/article/heat-pipe-its-development-and-its-aerospace-applications/6E6B351ACED781E5A2B63C82CF7A88D9",
+          "locator": "abstract only; the last clause is the reviewer's reading"
+        },
+        {
+          "claim_type": "history",
+          "claim": "The patent's example is a sealed tube that carries heat from an insulated refrigerator compartment down to a pan of cracked ice beneath it, using a capillary structure, in one form sintered powdered iron, to raise the liquid without moving parts.",
+          "source_type": "primary",
+          "url": "https://patentimages.storage.googleapis.com/2b/dd/b3/5f4d19cee50bf8/US2350348.pdf",
+          "locator": "p.1 of the specification, US 2,350,348"
+        }
+      ],
+      "scores": null
+    },
+    {
+      "id": "088",
+      "status": "Refuted",
+      "reason": "never lapsed: a 2025 paper says run-around heat recovery has been available for over half a century, and Eurovent figures give it 4% of air handling units sold in Europe in 2020. The new searches also tested a 2011 claim that evaporative cooling of the exhaust air had been forgotten, and found it in a 2016 building and in the 2020 ASHRAE Handbook.",
+      "summary": "Two coils joined by a pumped liquid loop move heat between separate air streams. The system is a small, steady part of the market, chosen where the air streams must stay apart, and current research addresses its control. Wetting the exhaust air to raise summer recovery was called forgotten in 2011 but is documented and in use.",
+      "open_question": "",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0515", "E0516", "E0517", "E0518", "E0519"],
+      "searches": [
+        {
+          "query": "run-around coil heat recovery history origin first used 1970s energy crisis ASHRAE coil energy recovery loop",
+          "coverage": "Origin of the technique; a 2011 trade article was opened",
+          "limitations": "No inventor or first installation found. A 1974 Trane newsletter titled 'The Coil Run-Around Cycle' is known only from the search summary"
+        },
+        {
+          "query": "run-around coil indirect adiabatic evaporative cooling exhaust air heat recovery system manufacturers high efficiency 70% 80%",
+          "coverage": "Whether evaporative enhancement is in current practice; the ASHRAE Handbook chapter (2020, SI edition) was opened",
+          "limitations": "No certified effectiveness figures for the combined system"
+        },
+        {
+          "query": "run-around coil system indirect adiabatic cooling exhaust air humidification Konvekta high performance heat recovery annual efficiency",
+          "coverage": "A built example of the enhanced system and a 2025 open-access paper were opened",
+          "limitations": "One US project only; no count of how many installations use the enhancement"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "history",
+          "claim": "Run-around heat recovery has been available for over half a century as an option in ventilation systems, especially where space is limited or air cleanliness requirements are strict.",
+          "source_type": "retrospective",
+          "url": "https://research.chalmers.se/publication/547820/file/547820_Fulltext.pdf",
+          "locator": "abstract; Filipsson et al., Science and Technology for the Built Environment 31(9), 2025"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "According to Eurovent Market Intelligence as quoted by a manufacturer, units with run-around-coil heat recovery were only 4% of the total air handling units sold in Europe in 2020.",
+          "source_type": "retrospective",
+          "url": "https://www.systemair.com/en/blog/efficiency-performance/all-you-need-to-know-about-energy-recovery",
+          "locator": "run-around coil section; manufacturer blog, 6 July 2022, quoting Eurovent secondhand"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "A 2011 article calls the gain from evaporative cooling of exhaust air a long-established fact that seems largely forgotten by design engineers and building owners, and calculates that in Miami energy recovery increases by almost 300 percent at 80-percent saturation effectiveness.",
+          "source_type": "retrospective",
+          "url": "https://www.hpac.com/air-conditioning/article/20928394/evaporative-cooling-enhanced-runaround-coil-heat-recovery",
+          "locator": "full article; M. M. Shah, HPAC Engineering, January 2011; the figures are calculated, not measured"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A laboratory renovation at the College of Charleston combined a networked run-around coil loop with indirect adiabatic cooling of the exhaust air, which cut chilled-water tonnage by 16 percent compared with standard run-around-coil heat recovery.",
+          "source_type": "retrospective",
+          "url": "https://www.hpac.com/iaq-ventilation/article/20928277/unique-approach-to-highefficiency-laboratoryexhaust-energy-recovery",
+          "locator": "full article, HPAC Engineering, 5 April 2016; design figures from the project engineers"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "The 2020 ASHRAE Handbook states that indirect evaporative cooling has been used with heat pipe, runaround coil loop and flat-plate exchangers for summer cooling, and calls coil energy recovery loops highly flexible and well suited to renovation and industrial applications.",
+          "source_type": "retrospective",
+          "url": "https://www.ashrae.org/file%20library/technical%20resources/covid-19/si_s20_ch26.pdf",
+          "locator": "chapter 26, sections 'Coil Energy Recovery (Runaround) Loops' and 'Indirect Evaporative Air Cooling'"
+        }
+      ],
+      "scores": null
+    },
+    {
+      "id": "089",
+      "status": "Refuted",
+      "reason": "never lapsed: the rotary regenerator is standard in power-plant boilers and, as the heat wheel, had 32% of air handling units sold in Europe in 2020. The new searches added the ventilation use and current leakage research, which round 1 had not covered.",
+      "summary": "Ljungstrom's rotor carries a heat-storing matrix between hot exhaust and cold intake air, and has been installed since 1922. It is still a standard boiler component and the leading heat recovery device in Nordic ventilation. Air leakage past its seals is a known weakness with active research and commercial fixes.",
+      "open_question": "",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0520", "E0521", "E0522", "E0523"],
+      "searches": [
+        {
+          "query": "rotary heat exchanger ventilation heat recovery wheel market share Europe air handling units Munters history Ljungström",
+          "coverage": "Use of rotary wheels in building ventilation",
+          "limitations": "Returned only market-report sales pages with conflicting percentages; none was opened or used"
+        },
+        {
+          "query": "Ljungström rotary air preheater leakage sealing research 2023 2024 coal power plant study",
+          "coverage": "Current research and practice on the power-plant preheater; a 2024 paper and a 2014 trade article were opened",
+          "limitations": "Leakage only; other research topics not searched"
+        },
+        {
+          "query": "rotary heat exchanger most common heat recovery type air handling units Nordic Europe share Eurovent study review ventilation wheel",
+          "coverage": "Share of rotary units in European air handling units; two manufacturer guides were opened",
+          "limitations": "The Eurovent figures are quoted secondhand by a manufacturer; the Eurovent report itself was not found"
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "current_activity",
+          "claim": "According to Eurovent Market Intelligence as quoted by a manufacturer, units with rotary heat recovery were 32% of the total air handling units sold in Europe in 2020, and in Northern Europe 62% of the market is with rotors.",
+          "source_type": "retrospective",
+          "url": "https://www.systemair.com/en/blog/efficiency-performance/all-you-need-to-know-about-energy-recovery",
+          "locator": "rotary heat exchanger section; manufacturer blog, 6 July 2022, quoting Eurovent secondhand"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A 2024 paper calls the rotary air preheater a crucial component of thermal power units of medium and large size, and models radial air leakage caused by rotor thermal deformation in a 330 MW unit.",
+          "source_type": "primary",
+          "url": "https://www.mdpi.com/2227-9717/12/3/505",
+          "locator": "abstract and introduction; Processes 12(3), 505, March 2024"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "A trade article says the gas seals have evolved little from the metal strips of the first Ljungstrom preheaters; leak rates should be less than 10% with proper seals, but 15% to 20% is typical and more than 30% is not uncommon when conventional seals fail.",
+          "source_type": "retrospective",
+          "url": "https://www.powermag.com/adaptive-brush-seals-restore-air-preheater-performance/",
+          "locator": "opening paragraphs; Power Magazine, 1 March 2014; the article promotes a seal supplier's product"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A manufacturer's guide says rotary heat exchangers are normally used in commercial buildings such as offices and schools, and that frost normally never forms inside them.",
+          "source_type": "retrospective",
+          "url": "https://www.swegon.com/knowledge-hub/technical-guides/Key-facts-on-air-to-air-energy-recovery/",
+          "locator": "rotary heat exchangers section"
+        }
+      ],
+      "scores": null
+    }
+  ]
+}

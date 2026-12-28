@@ -1,5 +1,7 @@
 # Round 1 shallow pass · independent audit · 2026-12-23
 
+> **Counts here predate the review.** This audit read the batch files before import. Two of its suggested changes (090 and 022) were then adopted, so the current totals are Rediscovered 57, Refuted 33, Dormant 5, and 90 leads in use or revisited. A seventh score row (070) was also imported. Current figures are in [round-01.md](round-01.md).
+
 **Covers all 100 leads.** Batch 07 (leads 061 to 070) finished after the first version of this report and was added the same day.
 
 The auditor did not run the shallow pass or write its rubric. The audit read the ten batch files as the agents wrote them, before import into `data/`, and applied the checklist in [inclusion.md](../methodology/inclusion.md#auditing-a-shallow-pass).

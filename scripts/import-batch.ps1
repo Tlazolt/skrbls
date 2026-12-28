@@ -1,6 +1,9 @@
 # Validates one shallow-pass batch file and appends it to the data tables.
 # Usage: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/import-batch.ps1 -Path submissions/round-01/batch-01.json
 # Agents never assign evidence IDs. This script does, so parallel batches cannot collide.
+# A re-pass of a lead that already has a decision may list "prior_evidence": existing evidence IDs for the
+# same lead that still support the new decision. The new decision row becomes the lead's status, and any
+# earlier score row for the lead is replaced.
 param(
     [Parameter(Mandatory)][string]$Path,
     [string]$Date = (Get-Date -Format 'yyyy-MM-dd'),
@@ -26,6 +29,7 @@ function Write-Table($name, $rows, $columns) {
 function Flat($text) { if ($null -eq $text) { '' } else { (([string]$text) -replace '\s+', ' ').Trim() } }
 
 $leadIds = (Read-Table 'leads').id
+$priorRows = Read-Table 'evidence'
 $problems = @()
 $seen = @{}
 foreach ($l in $batch.leads) {
@@ -38,7 +42,14 @@ foreach ($l in $batch.leads) {
     if ($l.status -eq 'Refuted' -and (Flat $l.reason) -notmatch '^(never lapsed|claim contradicted):') { $problems += "$id is Refuted without a 'never lapsed:' or 'claim contradicted:' reason" }
     if ($l.status -eq 'Dormant' -and -not (Flat $l.revisit_trigger)) { $problems += "$id is Dormant without a revisit trigger" }
     if ($l.status -eq 'Promising' -and -not (Flat $l.open_question)) { $problems += "$id is Promising without an open question" }
-    if ($l.status -notin $scored -and $null -ne $l.scores) { $problems += "$id is $($l.status) but carries scores" }
+    $mayScore = ($l.status -in $scored) -or ($l.status -eq 'Rediscovered' -and (Flat $l.open_question))
+    if (-not $mayScore -and $null -ne $l.scores) { $problems += "$id is $($l.status) but carries scores" }
+    foreach ($p in @($l.prior_evidence)) {
+        if ($null -eq $p) { continue }
+        $hit = $priorRows | Where-Object { $_.id -eq $p }
+        if (-not $hit) { $problems += "$id prior_evidence $p does not exist" }
+        elseif ($hit.lead -ne $id) { $problems += "$id prior_evidence $p belongs to lead $($hit.lead)" }
+    }
     if (-not $l.evidence) { $problems += "$id has no evidence" }
     foreach ($e in $l.evidence) {
         if ($e.claim_type -notin $claimTypes) { $problems += "$id evidence has claim_type '$($e.claim_type)'" }
@@ -67,7 +78,8 @@ $next = 1 + [int](($evidence | ForEach-Object { [int]($_.id -replace '\D') } | M
 
 foreach ($l in $batch.leads) {
     $id = [string]$l.id
-    $ids = @()
+    $ids = @($l.prior_evidence | Where-Object { $_ })
+    $scores = @($scores | Where-Object { $_.lead -ne $id })
     foreach ($e in $l.evidence) {
         $eid = 'E{0:D4}' -f $next; $next++; $ids += $eid
         $evidence += [pscustomobject]@{ id=$eid; lead=$id; claim_type=$e.claim_type; claim=(Flat $e.claim); source_type=$e.source_type; url=(Flat $e.url); locator=(Flat $e.locator); reviewer=$reviewer; date=$Date; check='unchecked' }

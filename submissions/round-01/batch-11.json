@@ -1,0 +1,578 @@
+{
+  "batch": "11",
+  "leads": [
+    {
+      "id": "002",
+      "status": "Rediscovered",
+      "reason": "Prism transoms lost to electric light by the 1930s, and clerestory daylight redirection is still being tested at Berkeley Lab (2021), so the obvious reassessment is under way. Three new searches added an independent statement of the cause, the maker's own advice to mount awnings below the prisms, and current tile reproduction; they found no modern measurement of historic tiles under an awning.",
+      "summary": "Prism tiles in storefront transoms redirected daylight deeper into shops from the 1890s until the 1930s. Mass production stopped; tiles can again be pressed for restoration work, and modern films and slats do the same optical job. No source found measures what an awning mounted above the transom costs in rear-of-shop light.",
+      "open_question": "For a surviving Luxfer-type prism transom, how much rear-of-shop illuminance is lost when the awning is mounted above the transom rather than on the transom bar below it (scale-model or goniophotometer measurement of historic tiles)?",
+      "revisit_trigger": "",
+      "catalog_link": "weak",
+      "prior_evidence": ["E0013", "E0014", "E0015", "E0016", "E0017", "E0018", "E0019", "E0020", "E0021"],
+      "searches": [
+        {
+          "query": "prism glass transom awning daylight measurement historic storefront study",
+          "coverage": "Preservation guidance (NPS Tech Note, state storefront guides) and digitised Luxfer trade literature on glassian.org. No measured study of prism transoms under awnings appeared.",
+          "limitations": "One query, English only. A miss does not show that no heritage daylight study exists. The catalog page (CAMEO 'Luxfer prism glass') returned 403 again, so the catalog link stays weak."
+        },
+        {
+          "query": "Luxfer prism tile measured light redirection performance modern test simulation historic prismatic glass daylighting",
+          "coverage": "Returned Berkeley Lab and PNNL work on modern prismatic films, slats and louvers (2013-2021). Nothing on photometric tests of historic Luxfer tiles.",
+          "limitations": "No search of architectural-conservation journals or theses by name. A miss is not evidence of absence."
+        },
+        {
+          "query": "daylight redirecting film prismatic window film commercial product field study 2022 2023 2024 2025",
+          "coverage": "Returned only the 2013 and 2017 Berkeley Lab studies already in evidence.",
+          "limitations": "Found nothing dated 2022 or later, so the newest work opened is from 2021. Product pages and patents were not searched."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "cause",
+          "claim": "C stated: prismatic glass tiles were used in new construction and to update storefronts 'until changing tastes and the dominance of electricity led to their functional obsolescence by the 1930s'.",
+          "source_type": "retrospective",
+          "url": "https://www.nps.gov/orgs/1739/upload/tech-note-glass-01-prismatic-glass-transoms.pdf",
+          "locator": "NPS Preservation Tech Notes, Historic Glass Number 1, p.1; whole note read"
+        },
+        {
+          "claim_type": "history",
+          "claim": "Luxfer's 1906 catalogue entry for store fronts says 'Roller awnings set on transom bar should be used where awnings are necessary' and captions an illustration 'Luxfer Prisms Above the Awning'.",
+          "source_type": "primary",
+          "url": "https://glassian.org/Prism/Luxfer/Sweet06/page263.html",
+          "locator": "transcription of Sweet's 1906, page 263, whole page; the scan itself was not checked"
+        },
+        {
+          "claim_type": "history",
+          "claim": "The Hamm Building in St. Paul, completed in 1920, had a 'large band of prismatic glass located just above the storefront awnings'; when rehabilitation began in 1996 all but sixteen of its fifty-six panels were hidden behind plywood.",
+          "source_type": "retrospective",
+          "url": "https://www.nps.gov/orgs/1739/upload/tech-note-glass-01-prismatic-glass-transoms.pdf",
+          "locator": "pp.1-2"
+        },
+        {
+          "claim_type": "interruption",
+          "claim": "At the time of the 1996-1999 project, 'Prismatic tiles had not been mass-produced for sixty years and all of the manufacturers had either folded or were involved in completely different markets'.",
+          "source_type": "retrospective",
+          "url": "https://www.nps.gov/orgs/1739/upload/tech-note-glass-01-prismatic-glass-transoms.pdf",
+          "locator": "p.3"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "'Several companies are capable of producing new pressed glass tiles', some from historic molds; the Hamm Building transom restoration of fifty-six panels cost $80,000 in total.",
+          "source_type": "retrospective",
+          "url": "https://www.nps.gov/orgs/1739/upload/tech-note-glass-01-prismatic-glass-transoms.pdf",
+          "locator": "sidebar p.4 and the project data box on the last page; the note is undated in the text read"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "Berkeley Lab installed prototype light-redirecting slats in the clerestory of a south-facing testbed office and reported that 'the specular properties of the slats provided significantly higher work plane illuminance', with daylight glare probability 'lower than 0.35' for all systems.",
+          "source_type": "primary",
+          "url": "https://escholarship.org/content/qt4qq3f5p2/qt4qq3f5p2.pdf",
+          "locator": "Thanachareonkit et al. 2021, J. Phys.: Conf. Ser. 2042 012117, abstract only"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "Two searches for a modern photometric measurement of historic prism tiles, with or without an awning, returned none; this is a search miss, not a finding that none exists.",
+          "source_type": "inference",
+          "url": "",
+          "locator": "reviewer's note on the searches logged for this lead"
+        }
+      ],
+      "scores": {
+        "impact": 1,
+        "change": 2,
+        "gap": null,
+        "evidence": 2,
+        "feasibility": 2,
+        "affordability": 3,
+        "access": 3,
+        "transfer": 1,
+        "confidence": "medium",
+        "justification": "Cause and current optics work are sourced from pages read, but the open question rests on search misses and no measured original performance was read."
+      }
+    },
+    {
+      "id": "003",
+      "status": "Refuted",
+      "reason": "never lapsed: qanats still irrigate farmland in Iran and restoration is budgeted and studied. The new searches added the scale and cause of the decline: about half have gone dry since the 1950s as deep wells lowered water tables, and that obstacle still holds.",
+      "summary": "Qanats are gravity-fed tunnels that carry groundwater to settlements and fields. Many have dried up where pumped wells dropped the water table below them, but thousands remain in use, and Iranian agencies, UNESCO's qanat centre and researchers work on restoration. A restored qanat stays dry where nearby deep wells keep pumping.",
+      "open_question": "",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0022", "E0023", "E0024", "E0025"],
+      "searches": [
+        {
+          "query": "qanat abandoned dried number Iran deep wells cause rehabilitation project results",
+          "coverage": "Found a December 2025 feature on Iran's qanats and water crisis, a 2014 account of rehabilitation in Syria and northern Iraq, and a 2024 study of revival strategies in Razavi Khorasan.",
+          "limitations": "No quantified outcome of an Iranian national restoration programme was found. Persian-language sources were not searched. The Water History paper in the results returned 503 and was not read."
+        },
+        {
+          "query": "Iran qanats number active dried up statistics restoration programme budget 2022 2023 2024",
+          "coverage": "Found 2026 Iran Daily reports with provincial counts and statements on annual restoration budgets, plus older news figures.",
+          "limitations": "National totals in the results conflict (about 37,000, 38,000, 41,000 or 50,000) and use different definitions, so no national count is recorded. No budget figure for 2022-2024 was confirmed."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "interruption",
+          "claim": "'Iranian hydrologists estimate that in the past half century, around half of Iran's qanats have been rendered waterless through poor maintenance or as pumped wells have lowered water tables within hillsides.'",
+          "source_type": "retrospective",
+          "url": "https://e360.yale.edu/features/iran-water-drought-dams-qanats",
+          "locator": "Fred Pearce, Yale Environment 360, December 18, 2025; whole article read"
+        },
+        {
+          "claim_type": "cause",
+          "claim": "C stated: a researcher quoted in the article found that groundwater depletion began in the early 1950s and 'coincided with the gradual replacement of Persian qanats ... with deep wells'.",
+          "source_type": "retrospective",
+          "url": "https://e360.yale.edu/features/iran-water-drought-dams-qanats",
+          "locator": "same article, section on aquifer depletion; second-hand report of the study"
+        },
+        {
+          "claim_type": "cause",
+          "claim": "C stated: citing Lightfoot, the author separates environmental abandonment (earthquakes, falling water tables after irrigation expanded, silting, floods) from cultural abandonment, which 'occurs when routine maintenance ceases due to the adoption of newer technologies'.",
+          "source_type": "retrospective",
+          "url": "https://mei.edu/publication/qanats-and-water-cooperation-sustainable-future/",
+          "locator": "Joshka Wessels, Middle East Institute, January 19, 2014, section 'Qanats as Human Ecosystems'"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "Markazi Province was 'Once home to around 3,600 active qanats, the province now has only 2,388 remaining', and 'approximately 14 percent of agricultural land in Markazi Province is still irrigated through qanats', according to the head of the provincial qanat department.",
+          "source_type": "retrospective",
+          "url": "https://newspaper.irandaily.ir/8114/7/23513",
+          "locator": "Iran Daily, number 8114, 11 May 2026, page 7; whole article; official's statement, not checked against data"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "National and provincial budgets are allocated annually for qanat restoration, but the cost of dredging and repair makes recovery difficult, 'especially in areas where deep wells remain active nearby'.",
+          "source_type": "retrospective",
+          "url": "https://newspaper.irandaily.ir/8114/7/23513",
+          "locator": "same article"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "In 2010 the IOM completed the restoration of 15 qanats in the Governorate of Sulaymaniyah, northern Iraq, serving 256 families, with technical supervision from the UNESCO qanat centre in Yazd, Iran.",
+          "source_type": "retrospective",
+          "url": "https://mei.edu/publication/qanats-and-water-cooperation-sustainable-future/",
+          "locator": "section 'Qanat Rehabilitation in Northern Iraq (Kurdistan)'; the author took part in related work"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A 2024 study in Razavi Khorasan says 'many communities are abandoning these traditional and sustainable water supply systems in favor of modern and more productive methods' and ranks revival strategies from 27 factors identified with experts.",
+          "source_type": "primary",
+          "url": "https://agris.fao.org/search/en/records/67050daa53eec4696b5fb2d2",
+          "locator": "AGRIS record for Bahraseman et al., Water Research 265, 122138 (2024-11), abstract only"
+        }
+      ],
+      "scores": null
+    },
+    {
+      "id": "004",
+      "status": "Rediscovered",
+      "reason": "Johads have been revived at scale since 1985 and their hydrology was measured and modelled in 2010-2011, so the reassessment is under way. Three new searches added those measurements, a 2005 review that found no systematic evaluation before them, and a stated but contested account of why johads were neglected; no long-term observational study was found.",
+      "summary": "Johads are small earthen bunds that hold monsoon runoff and recharge groundwater in Rajasthan. An NGO has built or revived thousands since 1985; a two-year field study in the Arvari catchment estimated that the structures recharge about 7% of rainfall, and a model found only a slight drought buffer. Whether observed well levels through a real multi-year drought match that model is not answered by anything read.",
+      "open_question": "In the Arvari catchment, do observed well levels through a multi-year drought show the 'slight buffer' that the 2011 water-balance model predicts, compared with matched villages without johads and with pumping accounted for?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0026", "E0027", "E0028", "E0029", "E0030"],
+      "searches": [
+        {
+          "query": "johad Alwar groundwater recharge measured hydrological study Arvari catchment water balance",
+          "coverage": "Found the two-part Arvari study (Agricultural Water Management 2010 and 2011), a 2005 review of recharge evaluations in Rajasthan, and a 2014 IAHS paper.",
+          "limitations": "Both Arvari papers were read as abstracts only (RePEc); full text is paywalled. The Springer chapter on Arvari returned 503."
+        },
+        {
+          "query": "johad Alwar Tarun Bharat Sangh groundwater level long-term evaluation satellite study 2019 2021 2023",
+          "coverage": "Returned the same older sources and CGWB district reports; no long-term or satellite evaluation dated 2019-2023 appeared.",
+          "limitations": "A single query; a miss does not show that no such study exists. The CGWB Alwar report could not be downloaded."
+        },
+        {
+          "query": "johad history decline neglect cause colonial state control village commons Alwar before 1985 revival",
+          "coverage": "Found the EcoTipping Points narrative and a UWE paper on centralised water management; the Gupta 2011 critique already in evidence also appeared.",
+          "limitations": "The accounts of the decline are NGO-linked or popular. The UWE paper returned 403 and was seen as a snippet only. No gazetteer or archival source was found."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "performance",
+          "claim": "A 2-year field study in the 476 km2 Arvari River catchment, 'where over 366 RWH structures have been built since 1985', estimated potential recharge from structures at 'between 12 and 52 mm/day' and actual recharge reaching groundwater at '3 to 7 mm/day'; 'approximately 7% of rainfall is recharged by RWH in the catchment'.",
+          "source_type": "primary",
+          "url": "https://ideas.repec.org/a/eee/agiwat/v98y2010i2p331-342.html",
+          "locator": "Glendenning and Vervoort 2010, Agricultural Water Management 98(2):331-342, abstract only"
+        },
+        {
+          "claim_type": "performance",
+          "claim": "A water-balance model built on the Arvari field data found that added structures reach 'a limiting capacity' beyond which they reduce stream flow without benefit to groundwater, that resilience fell when irrigated area grew, and that 'RWH provided a slight buffer in the groundwater store when drought occurred'.",
+          "source_type": "primary",
+          "url": "https://ideas.repec.org/a/eee/agiwat/v98y2011i4p715-730.html",
+          "locator": "Glendenning and Vervoort 2011, Agricultural Water Management 98(4):715-730, abstract only; model result, not an observation"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "A 2005 review states that its author 'has been unable to locate any systematic scientific evaluation regarding the effectiveness of recharge techniques'; the most systematic report it found correlated johad storage with groundwater changes 'reported by villagers' in 36 villages (0.77).",
+          "source_type": "retrospective",
+          "url": "https://assets.publishing.service.gov.uk/media/57a08c6fe5274a27b20011db/R8169-AGRAR_Review_Rajasthan.pdf",
+          "locator": "Rathore, Institute of Development Studies Jaipur, February 2005, summary and pp.25-26; predates the 2010-2011 study"
+        },
+        {
+          "claim_type": "cause",
+          "claim": "I stated: a village elder is quoted that 'After independence ... village unity collapsed, and the people neglected their johad structures, because johads can only be made by a group, not by individuals', and the account adds that villagers turned to tube wells with government aid in the 1950s.",
+          "source_type": "retrospective",
+          "url": "https://ecotippingpoints.org/our-stories/indepth/india-rajasthan-rainwater-harvest-restoration-groundwater-johad.html",
+          "locator": "EcoTipping Points in-depth story by Suutari and Marten, history section; an advocacy narrative that the Gupta 2011 paper in prior evidence disputes"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "'Since 1985, 8600 johads have been built in 1086 villages' in Alwar District, according to a 2014 paper by a Central Groundwater Board author.",
+          "source_type": "retrospective",
+          "url": "https://piahs.copernicus.org/articles/364/236/2014/piahs-364-236-2014.pdf",
+          "locator": "Hussain, Husain and Arif 2014, IAHS Publ. 364, abstract and introduction; the paper gives no source for the count"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The Part 1 authors write that 'there are very few reported empirical studies of the impact of RWH' and that 'the greatest weakness in such analysis is the lack of information available on aquifer characteristics'.",
+          "source_type": "primary",
+          "url": "https://ideas.repec.org/a/eee/agiwat/v98y2010i2p331-342.html",
+          "locator": "abstract only"
+        }
+      ],
+      "scores": {
+        "impact": 3,
+        "change": 2,
+        "gap": 2,
+        "evidence": 3,
+        "feasibility": 3,
+        "affordability": 4,
+        "access": 2,
+        "transfer": 3,
+        "confidence": "medium",
+        "justification": "Modern measurements exist but were read as abstracts only, and the gap rests on the study's own stated limits plus one search miss."
+      }
+    },
+    {
+      "id": "005",
+      "status": "Refuted",
+      "reason": "never lapsed: khadin farming continues in western Rajasthan and is under current research (a 2025 field study by the arid-zone institute). The new searches added that many farmers left khadins for canal irrigation in recent decades and that communities are reviving them, so the decline is partial and already being addressed.",
+      "summary": "A khadin is an earth bund that ponds runoff so that crops can grow on the stored soil moisture. Canal irrigation and mining of catchments led many farmers to abandon khadins, and not all of the roughly 650 in Jaisalmer function, but farming on them continues, local groups are reviving them and researchers are testing supplementary irrigation.",
+      "open_question": "",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0031", "E0032", "E0033", "E0034"],
+      "searches": [
+        {
+          "query": "khadin Jaisalmer current status decline abandoned revival 2020 2022 2024",
+          "coverage": "Found a 2022 commentary and a December 2023 feature on khadins in Jaisalmer, and a 2021 NGO note.",
+          "limitations": "The current-status evidence is journalism quoting farmers and a former official; no survey of functioning khadins was found. The 2022 commentary and the NGO note could not be opened."
+        },
+        {
+          "query": "khadin CAZRI study crop yield soil moisture productivity improvement research 2018 2020 2022",
+          "coverage": "Found a 2025 Annals of Arid Zone field study on khadin crops and a 2015 soil-moisture report.",
+          "limitations": "Nothing dated 2018-2022 appeared. Only the first 30 pages of the 2025 paper were converted, and the abstract and introduction were read."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "interruption",
+          "claim": "'Over the last few decades however, many farmers quit khadeen-based cultivation to opt for canal irrigation. Khadeens therefore, were slowly destroyed and the traditional knowledge of rainwater harvesting became restricted.'",
+          "source_type": "retrospective",
+          "url": "https://india.mongabay.com/2023/12/resurrecting-khadeen-the-ancient-water-harvesting-structure-of-rajasthan/",
+          "locator": "Mongabay-India, 8 Dec 2023, whole article read via scrape; summary points at top"
+        },
+        {
+          "claim_type": "cause",
+          "claim": "C stated: a farmer who leads the revival says the Indira Gandhi Canal 'brought water to other regions in Rajasthan, prompting farmers to ditch the khadeens and migrate to areas irrigated by canals, as canal irrigation promised them more production', and that stone-mining then altered the catchments.",
+          "source_type": "retrospective",
+          "url": "https://india.mongabay.com/2023/12/resurrecting-khadeen-the-ancient-water-harvesting-structure-of-rajasthan/",
+          "locator": "same article; interview statement"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A former irrigation department official says 'There are over 650 Khadeens in Jaisalmer' and 'not all of them are functioning presently', and that 'there has been no scheme since 2005 directed towards the revival of khadeens'; a farmer-led group reports reviving hundreds and planning '40 more' that year.",
+          "source_type": "retrospective",
+          "url": "https://india.mongabay.com/2023/12/resurrecting-khadeen-the-ancient-water-harvesting-structure-of-rajasthan/",
+          "locator": "same article; self-reported counts"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "In a khadin near Jodhpur, gram with supplementary irrigation gave the highest gram equivalent yield, 2047 kg per hectare, and 'a single supplementary irrigation increased gram grain yield by 479 kg' per hectare over farmer-managed gram.",
+          "source_type": "primary",
+          "url": "https://epubs.icar.org.in/index.php/AAZ/article/download/168833/63602/500479",
+          "locator": "Kumawat et al. 2025, Annals of Arid Zone 64(4):521-535, abstract"
+        },
+        {
+          "claim_type": "performance",
+          "claim": "The 2025 paper cites an earlier institute study in which 'about 2.5 to 3.0 t ha-1 wheat and 1.5 to 2.5 t ha-1 gram yields could be achieved successfully in khadins without use of chemical fertilizers (Kolarkar, 1990)'.",
+          "source_type": "retrospective",
+          "url": "https://epubs.icar.org.in/index.php/AAZ/article/download/168833/63602/500479",
+          "locator": "introduction, p.522; second-hand figure"
+        }
+      ],
+      "scores": null
+    },
+    {
+      "id": "006",
+      "status": "Rediscovered",
+      "reason": "Amunas are being restored and monitored by a water fund, NGOs and Lima's utility framework, so the reassessment is under way. Three new searches added the full text of the 2019 study, which assumed rather than measured how much infiltrated water is recovered, and found no later measurement of that rate and no source on why most canals were abandoned.",
+      "summary": "Amunas are pre-Inca channels that divert wet-season stream water into hillslopes so that springs flow later in the dry season. Most had been abandoned or clogged; restoration has run since 2017 near Lima, and a 2019 tracer study showed water resurfacing after about 45 days. That study took the recovered fraction as 0.5 and said recovery rates were unknown, and nothing found since reports a measured value.",
+      "open_question": "At a restored amuna, what fraction of the diverted wet-season water is recovered as spring flow within the same dry season, measured by gauging rather than assumed (the 2019 study used 0.5, with 0.4-0.7 as its sensitivity range)?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0035", "E0036", "E0037", "E0038", "E0039", "E0040"],
+      "searches": [
+        {
+          "query": "amunas Huarochirí restoration monitoring tracer dry-season spring flow study 2023 2024 2025",
+          "coverage": "Found the accepted manuscript and a research summary of the 2019 study, the restoration project page already in evidence, and a 2026 preprint on wetland tracing that cites the amunas work.",
+          "limitations": "No peer-reviewed study of the Huarochiri restoration sites appeared. Project reports in Spanish were not searched by name."
+        },
+        {
+          "query": "amunas recovery rate infiltrated water springs measured Matovelle 2025 tracer infiltration ditches Andes",
+          "coverage": "Showed that the 2025 tracer study cited alongside the amunas paper concerns infiltration ditches in Ecuador; found a news item saying tracers and sensors were installed at restored amunas.",
+          "limitations": "No measured recovery rate was found. The Springer page for one result returned 503. A miss does not show that the measurement has not been made."
+        },
+        {
+          "query": "amunas abandono causas migración faenas comunales recuperación SEDAPAL MERESE inversión 2024 2025",
+          "coverage": "Found a 2021 state news agency article on restoration in San Pedro de Casta and documents on the water-tariff fund for ecosystem services.",
+          "limitations": "No source on the causes of abandonment and no 2024-2025 investment figure for amunas was found. The ombudsman report in the results was not opened."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "interruption",
+          "claim": "In Huamantanga 'up to 30 ancient infiltration canals have been identified', 'of which 11 are still in operation. The remaining were either abandoned or clogged'; the system studied is 'one of the few remaining active systems of this kind in Peru' and 'was recently restored by a local community'.",
+          "source_type": "primary",
+          "url": "https://mural.maynoothuniversity.ie/13800/1/SG_geog_potential.pdf",
+          "locator": "Ochoa-Tocachi et al. 2019, accepted manuscript of the Nature Sustainability article, introduction and system description; main text read, supplement not read"
+        },
+        {
+          "claim_type": "performance",
+          "claim": "The study did not measure the recovered fraction: 'We estimated a recovery rate of 0.5, resulting of subtracting losses from evapotranspiration and deep percolation', with a sensitivity range of 0.4-0.7; on that basis the system could raise local dry-season flow 'between 3% to 554%'.",
+          "source_type": "primary",
+          "url": "https://mural.maynoothuniversity.ie/13800/1/SG_geog_potential.pdf",
+          "locator": "results section on infiltration volumes and upscaling"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The authors state that 'recovery rates at different spatial scales are currently unknown, and depend on the local geology, as well as connectivity and exploitability of subsurface aquifers', and that 'Because of the subseasonal residence time of the infiltration systems, it is not possible to replace artificial storage systems entirely'.",
+          "source_type": "primary",
+          "url": "https://mural.maynoothuniversity.ie/13800/1/SG_geog_potential.pdf",
+          "locator": "discussion and conclusion; a statement as of 2019"
+        },
+        {
+          "claim_type": "cause",
+          "claim": "U inferred: no source opened says why most canals fell out of use; the 2019 paper says only that they 'were either abandoned or clogged', and the prior row on failed channel sealing describes how they stopped working, not why upkeep ended.",
+          "source_type": "inference",
+          "url": "",
+          "locator": "reviewer's reading of the sources for this lead"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "In San Pedro de Casta, 'Desde el 2017 se han recuperado 17 kilómetros de canales amuneros' with a water fund and private firms; 67 kilometres of channels there could potentially be recovered, and the fund proposed that Lima's utility pay communities for year-round upkeep.",
+          "source_type": "retrospective",
+          "url": "https://andina.pe/agencia/noticia-amunas-rescate-de-tradicion-andina-para-preservar-agua-843129.aspx",
+          "locator": "Agencia Andina, 28 April 2021; article text read"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A 2026 preprint names the 2019 study and a 2025 study of irrigation ditches as the work in which fluorescent tracing 'has successfully demonstrated connectivity and constrained travel times' in such Andean systems, including 'amunas'.",
+          "source_type": "retrospective",
+          "url": "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-4439/egusphere-2026-4439.pdf",
+          "locator": "Ross et al., EGUsphere preprint, discussion started 10 August 2026, introduction (numbered lines 86-88); not peer reviewed; the preprint itself is about wetlands"
+        },
+        {
+          "claim_type": "changed_constraint",
+          "claim": "Peru's water regulator supports utilities that fund watershed interventions from a water tariff, and a 2014 law on compensation for ecosystem services provides the legal framework and includes rehabilitation of water sowing and harvesting infrastructure.",
+          "source_type": "retrospective",
+          "url": "https://www.forest-trends.org/wp-content/uploads/2020/02/Resumen-Amunas_EN.pdf",
+          "locator": "Forest Trends research summary of the 2019 study, p.4"
+        }
+      ],
+      "scores": {
+        "impact": 3,
+        "change": 3,
+        "gap": 2,
+        "evidence": 3,
+        "feasibility": 2,
+        "affordability": 3,
+        "access": 3,
+        "transfer": 3,
+        "confidence": "medium",
+        "justification": "The stated gap is from the 2019 paper's own text; monitoring now under way may already have measured it, which two searches could not confirm or rule out."
+      }
+    },
+    {
+      "id": "007",
+      "status": "Rediscovered",
+      "reason": "Changed from Screened: four new searches found that others are pursuing the obvious reassessment. A chemical-company spin-off and a lighting firm built and monitored (2017-2019, published 2024) a facade-fed daylight duct in a suspended ceiling, lined with film of more than 98% reflectance and needing 30 cm of height, and the original laboratory simulated 98% coatings on the anidolic ceiling in 2009-2010. That modern duct depends on direct sun, so the anidolic collector's overcast-sky case with a shallow duct is the part not covered by what was read.",
+      "summary": "An anidolic ceiling uses non-imaging mirrors to collect diffuse sky light at the facade and duct it above a false ceiling to the back of a room. It stayed at prototype stage because the duct had to fill the ceiling void and no financially competitive product appeared. Modern high-reflectance films are now used in a 30 cm ceiling duct that carries sunlight up to 20 m, but that system needs direct sun; whether a shallow film-lined duct still works with an anidolic collector under overcast sky is open.",
+      "open_question": "Under overcast sky, what rear-of-room daylight factor does an anidolic collector deliver through a duct about 0.3 m high lined with film of 98% or higher reflectance, compared with the more than 4% measured with the full-plenum 0.9-reflectance duct (ray-tracing desk study)?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0041", "E0042", "E0043", "E0044", "E0045", "E0046", "E0047", "E0048"],
+      "searches": [
+        {
+          "query": "anidolic ceiling daylighting system study 2020 2021 2022 2023 2024",
+          "coverage": "Found the originating laboratory's pages, a 2009 SPIE article, and later anidolic studies from 2010, 2016 and 2017. Nothing anidolic-specific dated 2020-2024 appeared.",
+          "limitations": "A miss for 2020-2024 does not show that no recent anidolic work exists. The 2016 and 2017 studies were seen as snippets only (403 on download)."
+        },
+        {
+          "query": "anidolic light duct high reflectance film 98% reflectance duct height reduced daylight",
+          "coverage": "Found patents on mirror-lined daylight ducts using multilayer films above 98% reflectance, and reflector product literature.",
+          "limitations": "No source quantified how duct height trades against reflectance for an anidolic collector. USPTO PDF links returned 403; one patent was read on Google Patents instead."
+        },
+        {
+          "query": "anidolic integrated ceiling parametric study coating material duct height dimensions efficiency Linhart Wittkopf Scartezzini tropical",
+          "coverage": "Found the 2010 Solar Energy parametric study and its repository record.",
+          "limitations": "Abstract only. The paper names 'system dimensions' as a main factor, so it may already contain duct-height results that were not read; this limits the gap score."
+        },
+        {
+          "query": "Skynative daylight system facade mirrored light duct offices BASF",
+          "coverage": "Found the 2018 company press release and a 2024 open-access conference paper on the ceiling daylight duct, which was read in full.",
+          "limitations": "A fourth search for this lead, taken from the batch allowance left unused by other leads. No independent evaluation and no completed building project were found; the system's market status after 2024 was not established."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "interruption",
+          "claim": "In 2009 the originating group wrote of anidolic daylighting systems: 'However, so far ADS exist mainly as prototypes.'",
+          "source_type": "retrospective",
+          "url": "https://spie.org/news/1743-splitting-up-anidolic-daylighting-systems",
+          "locator": "Linhart, Wittkopf and Scartezzini, SPIE Newsroom, 13 August 2009, whole article"
+        },
+        {
+          "claim_type": "cause",
+          "claim": "E stated: the 2010 parametric study says anidolic systems are promising 'but commercial solutions that are not only well-performing but also financially competitive are not yet widely available'.",
+          "source_type": "primary",
+          "url": "https://infoscience.epfl.ch/record/148709",
+          "locator": "Linhart, Wittkopf and Scartezzini 2010, Solar Energy 84:1085-1094, abstract only (repository record, read via scrape)"
+        },
+        {
+          "claim_type": "changed_constraint",
+          "claim": "The original design was calculated at 'an overall system efficiency of 32%' with 'a global specular reflectance of 90%'; the 2009 model applied 'a highly reflective silver-dot coating (98% specular reflectance)' to single elements, and the 2010 study concluded that 'AIC overall efficiencies can reach up to almost 50% in Singapore', with coating material and system dimensions among the main factors.",
+          "source_type": "primary",
+          "url": "https://spie.org/news/1743-splitting-up-anidolic-daylighting-systems",
+          "locator": "SPIE article for the 32%, 90% and 98% figures; the 'almost 50%' figure is from the 2010 abstract at https://infoscience.epfl.ch/record/148709; simulations for Singapore skies"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The duct size comes from the light source, not only the mirrors: 'When direct sunlight is the main daylight source, a high concentration factor is feasible, allowing a smaller duct system', but for overcast sky 'concentration is limited to a factor of 2 or 3 so a large light duct is required'.",
+          "source_type": "primary",
+          "url": "https://eta-publications.lbl.gov/sites/default/files/daylight-in-buildings.pdf",
+          "locator": "IEA SHC Task 21 source book, section 4.12.2, pp.4-85 to 4-86; re-read this session"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A lighting firm and a chemical company developed 'from 2017 to 2019 the concept of a horizontal daylight duct' in the suspended ceiling; 'In 2019, BASF outsourced the development and founded the start-up Skynative'. A real-scale mock-up was installed in Aldrans, Austria in 2017 and monitored from October 2018 to the end of December 2019.",
+          "source_type": "primary",
+          "url": "https://iopscience.iop.org/article/10.1088/1755-1315/1320/1/012019/pdf",
+          "locator": "Hauer et al. 2024, IOP Conf. Ser.: Earth Environ. Sci. 1320 012019, sections 2-3; whole paper read; authors are the developers"
+        },
+        {
+          "claim_type": "changed_constraint",
+          "claim": "The mock-up ducts were lined with a polymeric specular film and with coated aluminium sheet of 'high light reflectivity (>98%)'; the paper says daylight can be carried 'up to 20 meters into the depth of the building' and that 'at least 30 centimeters of installation height are required', and it gives a matrix of maximum duct length against duct width and height.",
+          "source_type": "primary",
+          "url": "https://iopscience.iop.org/article/10.1088/1755-1315/1320/1/012019/pdf",
+          "locator": "sections 2.1, 3 and 5; developer-reported"
+        },
+        {
+          "claim_type": "performance",
+          "claim": "In the windowless mock-up, 'For the 2019 measurement period, average continuous daylight autonomy (cDA) at the standing desk was 58.5% based on 300 lx and 46.8% based on 500 lx.'",
+          "source_type": "primary",
+          "url": "https://iopscience.iop.org/article/10.1088/1755-1315/1320/1/012019/pdf",
+          "locator": "section 4.1"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The modern duct depends on sunlight, not diffuse sky: 'a maximum number of direct sunlight hours on the duct inlet is required to achieve high performance values', and fitting ducts into 'the very limited space of a suspended ceiling' is called 'one of the biggest challenges in the design of horizontal light ducts'.",
+          "source_type": "primary",
+          "url": "https://iopscience.iop.org/article/10.1088/1755-1315/1320/1/012019/pdf",
+          "locator": "conclusion and section 1.1"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A patent filed 2017-11-02 and granted 2020-10-06, originally assigned to the chemical company and assigned to the spin-off on 2024-02-22, claims a facade-sealed horizontal light transport tube lined with a layer of reflectivity 'of 96.5% or more'; its prototype tubes were '29 cm height and 87 cm width' and '11.39 m long'.",
+          "source_type": "primary",
+          "url": "https://patents.google.com/patent/US10794557B2/en",
+          "locator": "US 10,794,557 B2, bibliographic data, description and Example 3; legal-status data as shown by Google Patents"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "The 2024 paper's review cites a 2016 study of an anidolic daylighting system in the tropics and 2019-2022 studies of horizontal light pipes at high latitudes, including a full-scale test office in southern Norway.",
+          "source_type": "retrospective",
+          "url": "https://iopscience.iop.org/article/10.1088/1755-1315/1320/1/012019/pdf",
+          "locator": "section 1.1, references 14-17; the cited studies were not opened"
+        },
+        {
+          "claim_type": "changed_constraint",
+          "claim": "No source read tests the combination in the open question: the anidolic studies read use the full-size duct, and the shallow film-lined duct read about is fed by a sunlight-redirecting film, not an anidolic collector.",
+          "source_type": "inference",
+          "url": "",
+          "locator": "reviewer's reasoning from the rows above; the 2010 full text was not read"
+        }
+      ],
+      "scores": {
+        "impact": 2,
+        "change": 2,
+        "gap": 2,
+        "evidence": 4,
+        "feasibility": 4,
+        "affordability": 2,
+        "access": 3,
+        "transfer": 2,
+        "confidence": "medium",
+        "justification": "The modern duct work and the original measurements were read in full, but the 2010 parametric study was read as an abstract only and may already cover duct dimensions."
+      }
+    },
+    {
+      "id": "008",
+      "status": "Refuted",
+      "reason": "never lapsed: mirrored tubular daylight devices are commercial products that were laboratory-tested in 2023 and are sold by several named makers. The two new searches added that test and current research on horizontal light pipes; nothing suggested a lapse.",
+      "summary": "Mirrored tubes carry daylight from a roof or wall into interior rooms. They are a mature product category under continuing measurement, and horizontal, facade-fed versions are an active research topic.",
+      "open_question": "",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0049", "E0050", "E0051", "E0052"],
+      "searches": [
+        {
+          "query": "tubular daylight guidance systems review 2022 2023 2024 research market mirrored light pipe",
+          "coverage": "Found the CIE report listing, the 2014 digest already in evidence, a 2019 literature review and a 2023 Berkeley Lab experimental study of commercial devices.",
+          "limitations": "No market-size figure and no review dated 2022 or later was found. The 2019 review page needed JavaScript and was not read."
+        },
+        {
+          "query": "horizontal mirrored light pipe facade deep-plan office daylighting built installation research status",
+          "coverage": "Found 2022 and 2024 studies of horizontal light pipes, 1990s Berkeley Lab scale-model work and a patent on a facade-sealed mirrored duct.",
+          "limitations": "The 2022 and 2024 journal records returned 403 and were seen as snippets only. No completed commercial building with a horizontal mirrored pipe and published measurements was found."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "current_activity",
+          "claim": "A 2023 study measured 'multiple configurations of commercially available TDDs', with diameters of 53 and 35 cm, and found, for example, estimated daily lighting energy use of 34 Wh/m2 and 69 Wh/m2 for the two diameters on a low-sun day and 'no discomfort glare for any of the conditions tested'.",
+          "source_type": "primary",
+          "url": "https://escholarship.org/content/qt1v3726f4/qt1v3726f4.pdf",
+          "locator": "Fernandes and Regnier 2023, Solar Energy 251, abstract and introduction"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A 2024 paper states that light tubes 'have been established as one variant of daylighting systems for many years and are offered by well-known companies such as Velux, Solatube, Suntek and SunPipe'.",
+          "source_type": "retrospective",
+          "url": "https://iopscience.iop.org/article/10.1088/1755-1315/1320/1/012019/pdf",
+          "locator": "Hauer et al. 2024, IOP Conf. Ser.: Earth Environ. Sci. 1320 012019, section 1.1"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A 2024 study reports that integrating a horizontal light pipe with reflective light shelves and blinds can improve daylight uniformity in deep rooms.",
+          "source_type": "primary",
+          "url": "https://doaj.org/article/1ecfa14a5b8f412fbe90148b2b6e2702",
+          "locator": "Journal of Asian Architecture and Building Engineering (Sep 2024), search snippet only"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "A 2020 patent says vertical roof-fed light tubes 'are of only minor interest for multistory office buildings, where distances from the roof to the offices are mostly too long' to give 500 lx, which is the stated reason for developing facade-fed horizontal ducts.",
+          "source_type": "primary",
+          "url": "https://patents.google.com/patent/US10794557B2/en",
+          "locator": "US 10,794,557 B2, background of the invention"
+        }
+      ],
+      "scores": null
+    }
+  ]
+}

@@ -1,12 +1,19 @@
 # Mechanical spot check of data/evidence.csv: fetches each cited page and looks for the figures the claim quotes.
 # It cannot tell whether a source supports a claim. It only finds rows where the quoted figures are absent from the page,
 # which a person or agent should then read. Output: reports/evidence-check.csv
-# Usage: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/check-evidence.ps1 [-Leads 001,002]
-param([string]$Leads = '', [int]$TimeoutSec = 25)
+# Usage: powershell -NoProfile -ExecutionPolicy Bypass -File scripts/check-evidence.ps1 [-Leads 001,002] [-NewOnly]
+# -NewOnly checks only evidence rows that the report does not hold yet and keeps the earlier results.
+param([string]$Leads = '', [int]$TimeoutSec = 25, [switch]$NewOnly)
 $ErrorActionPreference = 'Continue'
 $root = Split-Path $PSScriptRoot
 $rows = @(Import-Csv -Encoding UTF8 -LiteralPath (Join-Path $root 'data/evidence.csv'))
 if ($Leads) { $want = $Leads -split ','; $rows = @($rows | Where-Object { $_.lead -in $want }) }
+$kept = @()
+if ($NewOnly) {
+    $kept = @(Import-Csv -Encoding UTF8 -LiteralPath (Join-Path $root 'reports/evidence-check.csv'))
+    $done = @{}; $kept | ForEach-Object { $done[$_.id] = $true }
+    $rows = @($rows | Where-Object { -not $done[$_.id] })
+}
 $tmp = Join-Path ([IO.Path]::GetTempPath()) ("skrbls-check-" + [guid]::NewGuid().ToString('N'))
 New-Item -ItemType Directory -Path $tmp | Out-Null
 $cache = @{}
@@ -40,5 +47,6 @@ $out = foreach ($r in $rows) {
     [pscustomobject]@{ id = $r.id; lead = $r.lead; result = $result; missing = $missing; locator = $r.locator; url = $r.url }
 }
 Remove-Item -Recurse -Force $tmp
+if ($NewOnly) { $out = @($kept) + @($out) }
 $out | Export-Csv -NoTypeInformation -Encoding UTF8 -LiteralPath (Join-Path $root 'reports/evidence-check.csv')
 $out | Group-Object result | Sort-Object Count -Descending | ForEach-Object { '{0,-16} {1}' -f $_.Name, $_.Count }

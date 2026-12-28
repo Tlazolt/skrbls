@@ -1,11 +1,11 @@
-# Shallow pass rubric v0.3 · 2026-12-23
+# Shallow pass rubric v0.5 · 2026-12-25
 
 The shallow pass decides which leads deserve a closer look. It does not validate any discovery. It adds to [screening.md](screening.md) and replaces two of its rules for this round: leads are worked in parallel batches instead of rotating field order, and a search budget replaces the 20-minute box.
 
 ## Questions for each lead
 
 1. What was built or demonstrated, where and when, and what performance was measured?
-2. Did it lapse? When, and what does a source say about why?
+2. Did it lapse? When, and what does a source say about why? Start the `cause` claim with the cause code from [inclusion.md](inclusion.md#stop-causes-and-what-to-check-for-each) and `stated` or `inferred`, for example `F stated: ...`.
 3. Has that constraint changed?
 4. Who works on it now? Research, products, restoration programmes, patents if they surface.
 5. What is the narrowest open question that could be tested?
@@ -38,7 +38,7 @@ Each lead gets exactly one.
 
 ## Scores
 
-Score Promising, Screened and Dormant leads, and from round 2 also Rediscovered leads that name an open question (others are active but a stated gap remains). Use whole numbers from 0 to 4 and leave unknowns blank.
+Score Promising, Screened and Dormant leads, and Rediscovered leads that name an open question (others are active but a stated gap remains). The import script refuses scores on any other lead. Use whole numbers from 0 to 4 and leave unknowns blank.
 
 | Criterion (weight) | 4 | 2 | 0 |
 |---|---|---|---|
@@ -57,7 +57,7 @@ Confidence is `low`, `medium` or `high`, with a one-sentence justification.
 
 ## Known limits
 
-One reviewer per lead and no independent review. No systematic patent search, no non-English archives, no paywalled full text.
+One reviewer per lead. Round 1 had an audit after the fact and no second reading of sources beyond a sample. No systematic patent search, no non-English archives, no paywalled full text.
 
 ## Submitting a batch
 
@@ -67,7 +67,15 @@ One reviewer per lead and no independent review. No systematic patent search, no
 4. Run `scripts/check.ps1`, then `scripts/check-evidence.ps1` for the mechanical figure check.
 5. A second reviewer appends a row to `data/decisions.csv` only where they disagree. The latest row for a lead is its status.
 
+### Re-passing a lead
+
+A lead that already has a decision can go into a later batch, for example to finish a pass that ran short of searches. Judge the status on the old and new evidence together. List in `prior_evidence` the IDs of earlier evidence rows for that lead that still support the decision, and put only new rows in `evidence` and only new queries in `searches`. On import the new decision becomes the lead's status and any earlier score row for it is replaced. Batches 11 to 14 of round 1 are examples.
+
+`scripts/check-evidence.ps1 -NewOnly` checks only the rows added since the last run and keeps the earlier results.
+
 ## Changes
 
+- v0.5: re-pass rules and the `prior_evidence` field. Scores for Rediscovered leads with an open question now apply at once and are enforced by the import script. Used for the round 1 re-pass.
+- v0.4: cause codes on `cause` rows, settling the differences listed in inclusion.md. Applied from round 2.
 - v0.3: per-batch search allowance and the provisional rule, scoring for Rediscovered leads with an open question, the submission steps. Changed after round 1 and applied from round 2.
 - v0.2: first version, used for round 1.
