@@ -1,4 +1,4 @@
-# Lead inclusion rubric v0.2 · 2026-12-24
+# Lead inclusion rubric v0.3 · 2026-12-26
 
 This rubric decides what enters the catalog and how a lead is found and vetted before anyone spends a shallow pass on it. It was written independently of [shallow-pass.md](shallow-pass.md), which governs what happens after a lead is in. The differences between the two are listed at the end with how each was settled.
 
@@ -24,7 +24,7 @@ A lead is one row that states a claim someone could check. Record these fields a
 | `claim` | One sentence: who showed what, when. |
 | `anchor` | The source that reports the result: DOI, report number, patent number, thesis record or archive locator. |
 | `stop_signal` | What indicates the work stopped (codes below) and the source for it. |
-| `stop_cause` | Cause code below, with `stated` (a source says so) or `inferred` (the reviewer's reading). |
+| `stop_cause` | Cause code below, with the tier of the evidence under it: `primary_documented`, `secondary_reported` or `inferred`, as defined in [evidence-tiers.md](evidence-tiers.md). `stated` is no longer a value — it did not distinguish a minute written at the time from a review written in 2019. |
 | `modern_lever` | The present-day ability that might remove the cause (codes below), or `none identified`. |
 | `found_via` | The discovery channel (A to K below) and the exact query or record that surfaced it. |
 | `aliases` | Other names for the same idea, including modern terms and other languages. |
@@ -127,7 +127,7 @@ About fifteen minutes per candidate, in this order. Stop at the first failure an
 1. **Existence.** Open the anchor. Confirm author, date and that it says what the hit suggested. Record the locator.
 2. **Result.** Copy the key figure or claim exactly as written, with its conditions and comparator if given.
 3. **Stop.** Find the stop signal. For S1 and S2, quote the sentence. For S3 to S6, record the counts and the date range checked.
-4. **Cause.** Code it. Mark `stated` only if a source says it. Later accounts often give a tidy reason that the records of the time do not support, so note whether the source is from the time or retrospective.
+4. **Cause.** Code it, and tier it by [evidence-tiers.md](evidence-tiers.md). Only a passage read in a source from the time is `primary_documented`. Later accounts often give a tidy reason that the records of the time do not support, which is why a review naming a cause is `secondary_reported` and is treated as the route to the record from the time rather than as the answer. If no source states a cause, record whether you searched and found nothing or did not search.
 5. **Aliases.** List at least two other names, including the modern functional term.
 6. **Continuity.** Run the three look-ups under G4.
 7. **Duplicate check.** Search the catalog for the aliases. Link related leads instead of adding a second row.
@@ -152,6 +152,7 @@ Used for the [round 1 audit](../reports/round-01-audit.md) and reusable for late
 | Deciding claim was read | The row that decides the status has a locator that is a page or section, not `abstract only` or `search snippet only` |
 | Source strength | The deciding row is not from a general encyclopedia. Wikipedia can point to a source but should not be the source |
 | Cause is sourced | A `cause` row exists and is not `inference`, or the reason says the cause is unknown |
+| Cause tier is stated | Any claim that the cause is known names its tier, and a verified claim names a `primary_documented` basis row that a second reader has checked |
 | "Never lapsed" is dated | A Refuted lead shows use or research at two or more dates spanning the supposed gap |
 | "Rediscovered" is specific | The modern work named addresses the same question, not only the same device family |
 | Open question is narrow | It names what would be measured and against what |
@@ -171,5 +172,6 @@ Raised against shallow-pass v0.2. Settled on 2026-12-24 in shallow-pass v0.4 unl
 
 ## Changes
 
+- v0.3: `stop_cause` carries an evidence tier instead of `stated` or `inferred`. See [evidence-tiers.md](evidence-tiers.md).
 - v0.2: seed list named, differences from the shallow pass settled or marked open.
 - v0.1: first version.
