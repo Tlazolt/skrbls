@@ -1,0 +1,216 @@
+{
+  "batch": "17",
+  "leads": [
+    {
+      "id": "058",
+      "status": "Screened",
+      "reason": "Still Screened, on firmer ground than before. The 2005-06 trial, the two-car service from 2009 and operator-reported reliability of 99.44% for 2025/26 are now sourced beyond Wikipedia. cause secondary_reported: a 2017 MSc dissertation says the onboard generator and difficulties on long gradients kept the design from spreading; no record from the company or a railway body giving a reason was read. No source says that limit has been removed, and no measured fuel figure was found.",
+      "summary": "Parry People Movers built light railcars that store braking energy in a flywheel. After a 2005-06 trial two LPG-fuelled flywheel hybrid units have worked the Stourbridge Town branch since 2009, and the operator reports high reliability. No further buyers were found and the maker was liquidated in 2023. A 2017 student review attributes the limited uptake to the onboard generator and long gradients; measured in-service fuel use was not found.",
+      "open_question": "What are the measured fuel use per car-km and vehicle availability of the two Class 139 units in service, compared with the Class 153 diesel unit they replaced?",
+      "revisit_trigger": "",
+      "catalog_link": "weak",
+      "prior_evidence": ["E0375", "E0376", "E0377", "E0378", "E0379"],
+      "searches": [
+        { "query": "Parry People Movers Class 139 Stourbridge fuel consumption availability measured operator London Midland evaluation report", "coverage": "Encyclopedia and enthusiast pages only.", "limitations": "No fuel or availability figures." },
+        { "query": "Parry People Movers why no further orders flywheel railcar barrier approval Network Rail branch lines report", "coverage": "Encyclopedia and blog pages.", "limitations": "No statement of why orders did not follow." },
+        { "query": "RSSB research T Parry flywheel railcar Stourbridge Sunday trial 2006 evaluation results fuel litres per km lightweight railcar branch lines study", "coverage": "Trial dates and RSSB part-funding in secondary pages.", "limitations": "The trial evaluation report was not found." },
+        { "query": "Network Rail OR Stourbridge \"Class 139\" fuel litres per km saving compared \"Class 153\" Parry claimed measured availability 99% Pre-Metro Operations", "coverage": "No fuel figures.", "limitations": "Sources disagree on the engine fuel." },
+        { "query": "Very Light Rail 2024 2025 flywheel railcar branch line reassessment Parry prototype VLR National Innovation Centre Dudley flywheel", "coverage": "Battery very light rail demonstrators in Coventry and Dudley.", "limitations": "No flywheel reassessment surfaced. That does not show none exists." },
+        { "query": "Pre-Metro Operations Stourbridge Shuttle reliability percentage passengers Parry People Mover anniversary news fuel per mile", "coverage": "Operator reliability figures for 2019 and 2025/26.", "limitations": "Reliability, not fuel use or vehicle availability; no independent audit read." },
+        { "query": "Parry People Mover Class 139 fuel consumption litres per km measured Stourbridge lightweight rail report pdf", "coverage": "Firecrawl web search: a 2017 rolling stock dissertation, a 2005 committee evidence volume, a lessor's 2019 sheet.", "limitations": "No fuel measurement. The dissertation was read on a third-party mirror." },
+        { "query": "\"Dudley Dasher\" very light rail Stourbridge Brierley Hill Dudley vehicle flywheel OR battery Pre Metro 2026", "coverage": "Pre Metro's proposed extension on very light rail.", "limitations": "Drive type for the proposed line not established." }
+      ],
+      "evidence": [
+        {
+          "claim_type": "history",
+          "claim": "A prototype Parry railcar entered service on the Stourbridge Town branch between 2005 and 2006 to test viability on branch lines; the trial was made permanent, two Class 139 LPG fuelled/flywheel hybrid railcars were built, and Pre Metro Operations began running the line in June 2009.",
+          "source_type": "retrospective",
+          "url": "https://www.railpro.co.uk/white-papers/pre-metro-operations",
+          "locator": "Rail Professional operator profile, 2018, updated 2019, whole page"
+        },
+        {
+          "claim_type": "performance",
+          "claim": "For 2025/6 the Stourbridge Shuttle carried over 576,000 passengers with two Parry vehicles and recorded average reliability of 99.44%.",
+          "source_type": "retrospective",
+          "url": "https://www.britishtramsonline.co.uk/news/?p=62697",
+          "locator": "British Trams Online, 22 April 2026, whole article; figure appears to come from the operator and is service reliability, not vehicle availability"
+        },
+        {
+          "claim_type": "cause",
+          "claim": "T stated: of Parry's flywheel railcars, 'Limitations such as the need for an onboard generator, difficulties on long gradients, etc. - have meant that these designs have not been promulgated and it is not yet considered as a viable alternative to electric traction.'",
+          "source_type": "retrospective",
+          "url": "https://cdn.tinn.ir/servev2/reQ9cHzwP2AK/cqCseSn02n6q0Z_ylhQ4-_AjBqXEeV7VlCNT7uFGFKFR38pQd5vcsMaGg78cr5jNPI6IRjh61w91LVrIQHv69-D8KOnmr0IhsuSQ-x2ZQ4Y,/%DA%AF%D8%B2%D8%A7%D8%B1%D8%B4+%D8%A8%D8%B1%D9%82%DB%8C+%D8%B3%D8%A7%D8%B2%DB%8C+%D8%B4%D8%A8%DA%A9%D9%87+%D8%B1%DB%8C%D9%84%DB%8C+%D8%A7%D9%86%DA%AF%D9%84%D8%B3%D8%AA%D8%A7%D9%86.pdf",
+          "locator": "G. Pettit, MSc dissertation, University of Birmingham, 5 March 2017, section 3.4.4 (third-party mirror copy); the author gives no source for the reason"
+        }
+      ],
+      "scores": {
+        "impact": 1, "change": null, "gap": null, "evidence": 2, "feasibility": 2, "affordability": 2, "access": 2, "transfer": 2,
+        "confidence": "low",
+        "justification": "Operator reliability and a student review were read; no trial report or fuel data."
+      }
+    },
+    {
+      "id": "043",
+      "status": "Refuted",
+      "reason": "never lapsed: contour strip cropping has shrunk but stayed in use and under study. A nine-year field study published in 2009 included it, a 2013 article reports strips still being installed in Vernon County, Wisconsin, and the conservation service proposed revisions to its Stripcropping standard (Code 585) in 2023. cause secondary_reported for the shrinkage: loss of dairy farms and hay demand, with no-till, as a county conservationist and a journalist put it; no survey of strip acreage since 1992 was found.",
+      "summary": "Alternating contour bands of row crops and hay or small grain was promoted by the Soil Conservation Service from the 1930s. It remains a federal practice standard. In southwest Wisconsin strips have been removed as dairy and hay declined and corn and soybeans spread, while some are still installed, mostly on organic dairies as of 2013. How many acres remain is not established.",
+      "open_question": "",
+      "revisit_trigger": "",
+      "catalog_link": "weak",
+      "prior_evidence": ["E0285", "E0287", "E0288", "E0289", "E0290"],
+      "searches": [
+        { "query": "contour strip cropping decline 1990s 2000s why farmers removed strips Driftless Area study alfalfa acreage equipment", "coverage": "A 2013 regional article giving dairy decline and no-till as reasons.", "limitations": "No peer-reviewed acreage trend." },
+        { "query": "Driftless Area contour strip cropping acreage change aerial imagery study 1990s 2010s conversion to corn soybeans quantified", "coverage": "Row-crop expansion studies.", "limitations": "None measures contour strips." },
+        { "query": "\"strip cropping\" acreage Wisconsin transect survey decline county land and water resource management plan contour strips removed no-till equipment size", "coverage": "A Dane County transect thesis (not opened) and method documents.", "limitations": "No strip acreage series found; equipment width not addressed." },
+        { "query": "contour strip cropping 2023 2024 2025 field study runoff soil loss evaluation alfalfa corn strips Midwest research", "coverage": "A 2009 nine-year Iowa watershed study and extension guidance.", "limitations": "No 2023-2025 field study surfaced." },
+        { "query": "NRCS conservation practice standard Stripcropping code 585 current revision 2024 OR 2025 OR 2026 Federal Register", "coverage": "The 2023 notice proposing revisions to Code 585.", "limitations": "No final notice for that revision was found." }
+      ],
+      "evidence": [
+        {
+          "claim_type": "cause",
+          "claim": "E stated: the use of contour strips 'is dependent upon the health of the dairy industry'; Vernon County, Wisconsin, lost an estimated 50 percent of its conventional family dairy farms between 1980 and 2005, and by 2012 hay had decreased by 70 percent from 1985 while soybeans rose, alongside no-till farming that resulted in further removal of contour strips.",
+          "source_type": "retrospective",
+          "url": "https://ediblemadison.com/stories/contour-farming-wisconsin",
+          "locator": "J. Luhning, Edible Madison, 7 September 2013, section 'Contours at Risk'; quotes a former county conservationist and cites NASS figures, which were not checked"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "In 2013 Vernon County had more acres in contour strips than any other US county, and according to the county conservation department 75 percent of the contour strips installed there in recent years were on organic dairy farms.",
+          "source_type": "retrospective",
+          "url": "https://ediblemadison.com/stories/contour-farming-wisconsin",
+          "locator": "same article, sections 'Anatomy of a Contour' and 'Contours at Risk'"
+        },
+        {
+          "claim_type": "performance",
+          "claim": "In a nine-year study on two field-scale watersheds in western Iowa, no-till plus contour strip-cropping in a six-year corn, soybean and alfalfa rotation reduced runoff 20% for rainfall amounts of 35 to 80 mm per day, while no-tillage alone resulted in increased runoff; the same record's plain-language summary says the six-year rotation decreased runoff by more than 50%.",
+          "source_type": "primary",
+          "url": "https://www.ars.usda.gov/research/publications/publication/?seqNo115=231431",
+          "locator": "Karlen et al. 2009, abstract only (ARS publication record)"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "In June 2023 the Natural Resources Conservation Service sought comments on proposed revisions to its Stripcropping (Code 585) practice standard, editing the Definition, Criteria and Considerations sections for clarity.",
+          "source_type": "primary",
+          "url": "https://public-inspection.federalregister.gov/2023-13929.pdf",
+          "locator": "Federal Register doc. 2023-13929, Docket NRCS-2023-0013, summary and Code 585 paragraph"
+        }
+      ],
+      "scores": null
+    },
+    {
+      "id": "055",
+      "status": "Rediscovered",
+      "reason": "Changed from Inconclusive. The Fink bridge truss had disappeared from American practice by 1889 (a source from the time), and a later engineering record says why. cause secondary_reported: suspension trusses were too flexible for heavier railway loads, triangular trusses were stiffer and stronger for their weight, and cast iron was distrusted. An inverted form is now used and studied for pedestrian bridges. That is a different, lighter duty and configuration, so it is not a reassessment of the railway truss, for which no changed constraint was found.",
+      "summary": "Albert Fink's cast and wrought iron suspension truss carried American railways from the 1850s. By the 1870s heavier loads and distrust of cast iron favoured triangulated trusses, and by 1889 it had gone from American practice. Inverted Fink forms have since appeared in footbridges, with design studies as recent as 2025; the form also survives in roof trusses.",
+      "open_question": "",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0360", "E0361", "E0362", "E0363"],
+      "searches": [
+        { "query": "Fink truss replaced reason heavier locomotives HAER Zoarville OR \"Fink truss\" historic American engineering record obsolete", "coverage": "HistoricBridges page and the HAER NJ-18 record for the Hamden Fink bridge, both opened.", "limitations": "No railway company record on a specific replacement." },
+        { "query": "Theodore Cooper 1889 \"American railroad bridges\" Transactions ASCE Fink truss Bollman abandoned reason full text", "coverage": "Found the Internet Archive scan of Cooper 1889; its Fink passages were read.", "limitations": "OCR text. Cooper does not give a reason specific to the Fink truss." },
+        { "query": "Carpentieri Skelton Fraternali minimum mass bridge tensegrity Fink substructure optimal simply supported bridge", "coverage": "Minimal-mass bridge papers.", "limitations": "The arXiv paper opened does not mention Fink; not used." },
+        { "query": "inverted Fink truss footbridge recent study structural efficiency deflection vibration comparison 2015..2026", "coverage": "A 2025 design-parameter study of inverted Fink bridges.", "limitations": "Abstract only; no comparison with the original form." },
+        { "query": "under-deck Fink truss footbridge OR under-deck cable-stayed suspension bridge modern revival study Ruiz-Teran Aparicio review Fink", "coverage": "Under-deck cable-stayed bridge literature.", "limitations": "None read; no link to Fink found in results." }
+      ],
+      "evidence": [
+        {
+          "claim_type": "interruption",
+          "claim": "Writing in 1889, Theodore Cooper reported that 'The old forms, like the Bollman, Fink, Lowthorp and Post trusses', 'have disappeared from American practice.'",
+          "source_type": "primary",
+          "url": "https://archive.org/stream/americanrailroad00coop/americanrailroad00coop_djvu.txt",
+          "locator": "Cooper, American Railroad Bridges, 1889, about p.45, the passage on pin-connected spans and truss forms (OCR text); no reason specific to Fink is stated there"
+        },
+        {
+          "claim_type": "cause",
+          "claim": "C stated: 'By the 1870s, railways found suspension trusses too flexible for increasingly heavier loads.' Triangular trusses were stiffer and stronger for a given weight of metal, and the industry was growing distrustful of cast iron.",
+          "source_type": "retrospective",
+          "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/nj/nj0100/nj0143/data/nj0143data.pdf",
+          "locator": "HAER No. NJ-18 addendum, p.12; its note 7 cites C. Shaler Smith, Comparative Analysis of the Fink, Murphy, Bollman, and Triangular Trusses (1866), not read"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A 2025 paper calls the inverted Fink truss bridge a system first appearing in the United Kingdom with increasing use in urban pedestrian bridges over the past decade, and models tower height and cable tension for one newly built example.",
+          "source_type": "primary",
+          "url": "https://stru-en.tongji.edu.cn/EN/10.15935/j.cnki.jggcs.202501.0003",
+          "locator": "Xu, Shao and Chen, Structural Engineers 41(1):17-24, abstract only"
+        }
+      ],
+      "scores": null
+    },
+    {
+      "id": "025",
+      "status": "Refuted",
+      "reason": "never lapsed: weight-loaded accumulators stayed in service, one in Bristol until 2010, and a fluid power handbook says a few facilities with central hydraulic systems, such as rolling mills, use them. What declined was central hydraulic power distribution. cause secondary_reported: the London network lost business as electricity spread. The piston gravity stores now being studied are bulk grid storage, a different use, and are not counted as a reassessment.",
+      "summary": "A weighted piston holds water or oil at steady pressure for cranes, presses and mills. Public hydraulic networks that used them lost business to electricity and London's closed in 1977, but the device did not disappear: it survives where there is room for it, while gas-charged types are far more common. Grid-scale piston gravity storage is a separate line of work on a similar principle.",
+      "open_question": "",
+      "revisit_trigger": "",
+      "catalog_link": "weak",
+      "prior_evidence": ["E0159", "E0160", "E0161", "E0162", "E0163", "E0164", "E0165"],
+      "searches": [
+        { "query": "weight-loaded hydraulic accumulator still used today manufacturer 2020s constant pressure large volume industrial press wind turbine lubrication", "coverage": "Current catalogues of gas-charged accumulators.", "limitations": "No current maker of weight-loaded units found." },
+        { "query": "piston gravity energy storage heavy piston water pilot plant built commissioned 2025 2026 Gravity Power OR Heindl OR \"hydraulic gravity storage\"", "coverage": "A 2026 lab-scale piston gravity storage experiment.", "limitations": "No commissioned piston gravity plant found." },
+        { "query": "\"dead weight accumulator\" OR \"weight loaded accumulator\" still in service rolling mill OR forging press OR test bench recent installation", "coverage": "A fluid power handbook chapter.", "limitations": "No recent installation found; the chapter's date was not established." }
+      ],
+      "evidence": [
+        {
+          "claim_type": "current_activity",
+          "claim": "Weight-loaded accumulators 'work well in central hydraulic systems', but 'central hydraulic systems are falling out of favor, so only a few facilities use weight-loaded accumulators. (Rolling mills are one application where space to place large items is not a problem.)'",
+          "source_type": "retrospective",
+          "url": "https://www.powermotiontech.com/technologies/other-technologies/article/21884186/chapter-16-accumulators",
+          "locator": "Power & Motion, chapter 16 Accumulators, paragraph 'Weight loaded'; publication date not established"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "A 2026 study built a piston gravity energy-storage experiment (piston mass 185 kg) as a grid storage technology and reports 65% charge-discharge efficiency counting only friction and hydraulic losses, with pump and turbine losses neglected.",
+          "source_type": "primary",
+          "url": "https://www.mdpi.com/1996-1073/19/11/2543",
+          "locator": "Energies 19, 2543, abstract, introduction and section 4"
+        }
+      ],
+      "scores": null
+    },
+    {
+      "id": "059",
+      "status": "Dormant",
+      "reason": "Changed from Rediscovered. Commercial gravity working on the Ffestiniog ended with passenger services in 1939 (one heritage page says 1940), and slate traffic ceased in 1946; demonstration runs since about 1986 are heritage events. Fortescue's battery locomotives are a different mechanism: the Ffestiniog never stored downhill energy, horses or steam took the empties back. The obstacle still holds: the traffic is gone and the revived line no longer has a continuous falling gradient. cause inferred: no source read says why gravity working in particular was stopped.",
+      "summary": "Loaded slate trains ran down the Ffestiniog line without a locomotive from 1836 until the Second World War, with horses and later steam hauling the empties up. It ended as the slate trade shrank and war stopped passenger services. Demonstration runs continue. It is an operating method with no research question found, so it would not pass the current inclusion gates.",
+      "open_question": "",
+      "revisit_trigger": "A source proposing or measuring locomotive-free coasting for a present-day downhill freight flow.",
+      "catalog_link": "weak",
+      "prior_evidence": ["E0380", "E0381", "E0382", "E0383"],
+      "searches": [
+        { "query": "Festiniog Railway closed 1946 why decline of slate traffic road transport gravity trains end 1939 passenger withdrawal reason", "coverage": "Closure history in encyclopedia and heritage pages.", "limitations": "No company minute or other record from the time." },
+        { "query": "gravity-powered loaded ore wagons downhill without locomotive modern proposal study gravity railway freight today energy recovery return empties", "coverage": "Battery regenerative haulage and histories of gravity railways.", "limitations": "No modern locomotive-free freight proposal surfaced. That does not show none exists." }
+      ],
+      "evidence": [
+        {
+          "claim_type": "interruption",
+          "claim": "After ordinary passenger services ceased on 15 September 1939, 'Slate trains were from then onwards operated three days each week but gravity operation was discontinued. Slate traffic ceased on 1 August 1946'.",
+          "source_type": "retrospective",
+          "url": "https://en.wikipedia.org/wiki/Ffestiniog_Railway",
+          "locator": "history section after 'Decline of slate and development of tourism' (page source)"
+        },
+        {
+          "claim_type": "cause",
+          "claim": "I inferred: gravity working stopped when the war ended passenger services and cut slate running to three days a week, on a line whose slate traffic had been declining since the 1920s as newer roofing materials and lost export markets reduced demand.",
+          "source_type": "inference",
+          "url": "https://en.wikipedia.org/wiki/Ffestiniog_Railway",
+          "locator": "reviewer's reading of the section 'Decline of slate and development of tourism' and the paragraph on 1939; no source states why gravity operation ended"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "Gravity slate trains were reintroduced about 1986 as a gala attraction and continue on special occasions; because of the Deviation there is no longer a continuous descending gradient.",
+          "source_type": "retrospective",
+          "url": "https://www.festipedia.org.uk/wiki/Gravity_slate_trains",
+          "locator": "sections 'Gravity trains on the revived FR' and 'Modern gravity train working'"
+        }
+      ],
+      "scores": {
+        "impact": 0, "change": 0, "gap": null, "evidence": 2, "feasibility": 4, "affordability": 4, "access": 2, "transfer": 1,
+        "confidence": "low",
+        "justification": "Heritage-group and encyclopedia pages only; cause is inferred."
+      }
+    }
+  ]
+}
