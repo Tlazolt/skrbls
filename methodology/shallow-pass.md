@@ -1,4 +1,4 @@
-# Shallow pass rubric v0.5 · 2026-12-25
+# Shallow pass rubric v0.6 · 2026-12-26
 
 The shallow pass decides which leads deserve a closer look. It does not validate any discovery. It adds to [screening.md](screening.md) and replaces two of its rules for this round: leads are worked in parallel batches instead of rotating field order, and a search budget replaces the 20-minute box.
 
@@ -19,9 +19,15 @@ Two to four web searches per lead: original work and performance, why it stopped
 - One claim per row, saying no more than its source supports.
 - `claim_type`: `performance`, `history`, `interruption`, `cause`, `changed_constraint`, `current_activity`, `contrary`.
 - `source_type`: `primary` (a record from the time, or a study reporting its own measurements), `retrospective` (a later account or review), `inference` (the reviewer's reasoning).
-- `locator` says how much was read: a page or section, `abstract only`, or `search snippet only`.
+- `locator` says how much was read: a page or section, `abstract only`, or `search snippet only`. This field decides the lead's evidence tier, so it is not optional and not approximate.
 - Memory can suggest what to search for. It is never evidence.
 - A search that finds nothing does not show that nothing exists.
+
+### Tier of the cause
+
+`source_type` and `locator` on the `cause` rows set the lead's `cause_tier` and `cause_evidence`, derived by `scripts/tier-causes.ps1` into [cause_tiers.csv](../data/cause_tiers.csv). The rubric is [evidence-tiers.md](evidence-tiers.md). Nothing extra goes in the batch file.
+
+Only a cause read in a source from the time, in a passage a second reader has opened, counts as verified. A cause taken from a later account is `secondary_reported`: kept, useful as the route to the record from the time, and never reported as a finding. A reason that turns on a cause states the tier, as in `cause secondary_reported: ...`.
 
 ## Status
 
@@ -57,14 +63,14 @@ Confidence is `low`, `medium` or `high`, with a one-sentence justification.
 
 ## Known limits
 
-One reviewer per lead. Round 1 had an audit after the fact and no second reading of sources beyond a sample. No systematic patent search, no non-English archives, no paywalled full text.
+One reviewer per lead. Round 1 had an audit after the fact and no second reading of sources beyond a sample: 862 of its 866 evidence rows are still `unchecked`, so no cause in the catalog is verified. No systematic patent search, no non-English archives, no paywalled full text.
 
 ## Submitting a batch
 
 1. A lead must pass the gates in [inclusion.md](inclusion.md) before it gets a shallow pass. Round 1 leads predate that rubric.
 2. Write one JSON file per batch to `submissions/round-NN/batch-XX.json`, in the shape that the existing files use. Do not edit `data/*.csv` by hand and do not assign evidence IDs.
 3. Run `scripts/import-batch.ps1 -Path <file> -CheckOnly` to validate it, then without `-CheckOnly` to append it to the tables.
-4. Run `scripts/check.ps1`, then `scripts/check-evidence.ps1` for the mechanical figure check.
+4. Run `scripts/check.ps1`, then `scripts/check-evidence.ps1` for the mechanical figure check, then `scripts/tier-causes.ps1` to rebuild the cause tiers and print the verified count.
 5. A second reviewer appends a row to `data/decisions.csv` only where they disagree. The latest row for a lead is its status.
 
 ### Re-passing a lead
@@ -75,6 +81,7 @@ A lead that already has a decision can go into a later batch, for example to fin
 
 ## Changes
 
+- v0.6: evidence tiers for stop causes, in [evidence-tiers.md](evidence-tiers.md). Derived from existing rows, so no change to the batch format.
 - v0.5: re-pass rules and the `prior_evidence` field. Scores for Rediscovered leads with an open question now apply at once and are enforced by the import script. Used for the round 1 re-pass.
 - v0.4: cause codes on `cause` rows, settling the differences listed in inclusion.md. Applied from round 2.
 - v0.3: per-batch search allowance and the provisional rule, scoring for Rediscovered leads with an open question, the submission steps. Changed after round 1 and applied from round 2.
