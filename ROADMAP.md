@@ -12,7 +12,7 @@ Since 2026-12-26 the catalog also measures how strong the evidence under each st
 
 ## Priorities, highest first
 
-1. **Develop the two eligible grade B seeds** (S004, S006). They are the only candidates that came from records of stopping and passed second-reader checks. Take them through the inclusion gates and, if they pass, a shallow pass. S005 stays on HOLD until [#3](https://github.com/Tlazolt/skrbls/issues/3) is decided by the owner.
+1. **Develop the remaining eligible grade B seed** (S006). Take it through the inclusion gates and, if it passes, a shallow pass. S004 was closed on 2026-12-28: a funded Dutch project is working on the same idea. S005 stays on HOLD until [#3](https://github.com/Tlazolt/skrbls/issues/3) is decided by the owner.
 2. **Finish the recovery benchmark** ([#26](https://github.com/Tlazolt/skrbls/issues/26)). The [first part](reports/recovery-benchmark-01.md) replayed the NASA channel: phrases about stopping found 2 of 15 revived programmes, and a fall in publications flagged 9 of 15 with 1 false alarm in 15. Next, test the publication signal without naming topics in advance, and source the remaining control dates.
 3. **Expand discovery from records of stopping** ([#6](https://github.com/Tlazolt/skrbls/issues/6)): more terminated-project archives. The NTRS pilot had the better yield per unit read, but the benchmark shows that rewording its queries is not worth the effort.
 4. **Round 1 follow-ups** ([#4](https://github.com/Tlazolt/skrbls/issues/4), [#5](https://github.com/Tlazolt/skrbls/issues/5)): desk studies on the open questions and the named loose ends. Worth doing, but after the above — round 1's selection bias caps what these can return.

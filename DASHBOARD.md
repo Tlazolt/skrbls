@@ -31,19 +31,19 @@ Priorities and open work: [ROADMAP.md](ROADMAP.md) and the [issues](https://gith
 
 6 candidates in [mining/seeds.csv](mining/seeds.csv). A seed moves to the catalog only at grade A or B, after a second reader has opened its anchor. HOLD seeds are not developed.
 
-| Seed | Grade | Found via | Hold |
+| Seed | Grade | Found via | Hold or closed |
 |---|---|---|---|
 | S001 | C | A: "project was discontinued", run 2026-12-23 |  |
 | S002 | C | A: "awaits the development of", run 2026-12-23 |  |
 | S003 | C | A: "must await the development of", run 2026-12-23 |  |
-| S004 | B | B: NASA NTRS "was terminated", run 2026-12-24 |  |
+| S004 | B | B: NASA NTRS "was terminated", run 2026-12-24 | closed |
 | S005 | B | B: NASA NTRS "was terminated", run 2026-12-24 | HOLD |
 | S006 | B | B: NASA NTRS "program termination", run 2026-12-24 |  |
 
 ## Evidence and searches
 
 - 941 evidence rows; 16 checked by a second reader, 925 unchecked.
-- 368 searches logged in [data/searches.csv](data/searches.csv), plus 9 rows recording that no search was run.
+- 374 searches logged in [data/searches.csv](data/searches.csv), plus 9 rows recording that no search was run.
 
 ## Why the work stopped
 

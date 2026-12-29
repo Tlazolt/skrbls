@@ -70,10 +70,10 @@ foreach ($t in $top) { [void]$sb.AppendLine("| $($t.Lead) | $($t.Score) | $($t.C
 [void]$sb.AppendLine()
 [void]$sb.AppendLine("$($seeds.Count) candidates in [mining/seeds.csv](mining/seeds.csv). A seed moves to the catalog only at grade A or B, after a second reader has opened its anchor. HOLD seeds are not developed.")
 [void]$sb.AppendLine()
-[void]$sb.AppendLine('| Seed | Grade | Found via | Hold |')
+[void]$sb.AppendLine('| Seed | Grade | Found via | Hold or closed |')
 [void]$sb.AppendLine('|---|---|---|---|')
 foreach ($s in $seeds) {
-    $hold = if ($s.note -match '\bHOLD\b') { 'HOLD' } else { '' }
+    $hold = if ($s.note -match '\bHOLD\b') { 'HOLD' } elseif ($s.note -cmatch '\bCLOSED\b') { 'closed' } else { '' }
     [void]$sb.AppendLine("| $($s.seed) | $($s.grade) | $($s.found_via) | $hold |")
 }
 [void]$sb.AppendLine()
