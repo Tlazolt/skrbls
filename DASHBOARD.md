@@ -1,6 +1,6 @@
 ﻿# Dashboard
 
-Generated 2026-12-28 by `scripts/make-dashboard.ps1`. Do not edit by hand; rerun the script after changing the CSVs.
+Generated 2026-12-29 by `scripts/make-dashboard.ps1`. Do not edit by hand; rerun the script after changing the CSVs.
 
 Priorities and open work: [ROADMAP.md](ROADMAP.md) and the [issues](https://github.com/Tlazolt/skrbls/issues).
 
@@ -17,7 +17,7 @@ Priorities and open work: [ROADMAP.md](ROADMAP.md) and the [issues](https://gith
 
 ## Top scored leads
 
-27 leads scored. Highest first (0-100):
+27 leads scored in full, 11 more in part. Highest first (0-100), ties included:
 
 | Lead | Score | Confidence |
 |---|---:|---|
@@ -31,30 +31,30 @@ Priorities and open work: [ROADMAP.md](ROADMAP.md) and the [issues](https://gith
 
 6 candidates in [mining/seeds.csv](mining/seeds.csv). A seed moves to the catalog only at grade A or B, after a second reader has opened its anchor. HOLD seeds are not developed.
 
-| Seed | Grade | Found via | Hold |
+| Seed | Grade | Found via | Hold or closed |
 |---|---|---|---|
 | S001 | C | A: "project was discontinued", run 2026-12-23 |  |
 | S002 | C | A: "awaits the development of", run 2026-12-23 |  |
 | S003 | B | A: "must await the development of", run 2026-12-23 |  |
-| S004 | B | B: NASA NTRS "was terminated", run 2026-12-24 |  |
+| S004 | B | B: NASA NTRS "was terminated", run 2026-12-24 | closed |
 | S005 | B | B: NASA NTRS "was terminated", run 2026-12-24 | HOLD |
 | S006 | B | B: NASA NTRS "program termination", run 2026-12-24 |  |
 
 ## Evidence and searches
 
-- 952 evidence rows; 4 checked by a second reader, 948 unchecked.
-- 384 searches logged in [data/searches.csv](data/searches.csv).
+- 952 evidence rows; 16 checked by a second reader, 936 unchecked.
+- 381 searches logged in [data/searches.csv](data/searches.csv), plus 9 rows recording that no search was run.
 
 ## Why the work stopped
 
-Tiers derived by `scripts/tier-causes.ps1` into [data/cause_tiers.csv](data/cause_tiers.csv); rubric in [evidence-tiers.md](methodology/evidence-tiers.md). 65 leads have a stop to explain. **0 causes are verified** -- documented in a source from the time and checked by a second reader. 8 are documented and waiting on that check.
+Tiers derived by `scripts/tier-causes.ps1` into [data/cause_tiers.csv](data/cause_tiers.csv); rubric in [evidence-tiers.md](methodology/evidence-tiers.md). 65 leads have a stop to explain. **2 causes are verified** -- documented in a source from the time and checked by a second reader. 0 more are documented and waiting on that check. The table counts all leads, Refuted ones included.
 
 | Tier | Leads |
 |---|---:|
-| secondary_reported | 62 |
+| secondary_reported | 66 |
 | not_established | 28 |
-| primary_documented | 9 |
-| inferred | 2 |
+| inferred | 4 |
+| primary_documented | 3 |
 
 ## Mining runs
 
@@ -66,4 +66,5 @@ Tiers derived by `scripts/tier-causes.ps1` into [data/cause_tiers.csv](data/caus
 - [Round 1](reports/round-01.md) and its [audit](reports/round-01-audit.md): 100 leads, none Promising.
 - [Phrase mining pilot 1](reports/phrase-mining-pilot-01.md): 3 grade C seeds.
 - [NTRS terminated-programme pilot 1](reports/ntrs-terminated-pilot-01.md): 3 grade B seeds.
+- [Recovery benchmark 1](reports/recovery-benchmark-01.md): stop wording found 2 of 15 revived programmes; a fall in publications flagged 9 of 15.
 

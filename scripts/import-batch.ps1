@@ -4,17 +4,21 @@
 # A re-pass of a lead that already has a decision may list "prior_evidence": existing evidence IDs for the
 # same lead that still support the new decision. The new decision row becomes the lead's status, and any
 # earlier score row for the lead is replaced.
+# The reviewer is recorded as <model>:batch-NN. The model identifier comes from "model" in the JSON, or from
+# -Model for a file that lacks it; importing without one fails.
 param(
     [Parameter(Mandatory)][string]$Path,
     [string]$Date = (Get-Date -Format 'yyyy-MM-dd'),
     [string]$Index = 'WebSearch',
+    [string]$Model,
     [switch]$CheckOnly
 )
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot
 $file = (Resolve-Path -LiteralPath $Path).Path
 $batch = Get-Content -Raw -Encoding UTF8 -LiteralPath $file | ConvertFrom-Json
-$reviewer = "agent:batch-$($batch.batch)"
+if (-not $Model) { $Model = [string]$batch.model }
+$reviewer = "${Model}:batch-$($batch.batch)"
 
 $statuses = 'Promising','Screened','Rediscovered','Refuted','Dormant','Inconclusive'
 $scored = 'Promising','Screened','Dormant'
@@ -67,10 +71,17 @@ foreach ($l in $batch.leads) {
 }
 if ($problems) { $problems | ForEach-Object { Write-Output "PROBLEM: $_" }; throw "$($problems.Count) problems in $file" }
 Write-Output "$($batch.leads.Count) leads valid in batch $($batch.batch)"
-if ($CheckOnly) { return }
+$modelOk = $Model -match '^[a-z][a-z0-9.\-]*\d[a-z0-9.\-]*$'
+if ($CheckOnly) {
+    if (-not $modelOk) { Write-Warning "No exact model identifier. Add ""model"" to the JSON, for example ""claude-opus-5-5"", before importing." }
+    return
+}
+if (-not $modelOk) { throw "An exact model identifier is needed, for example ""model"": ""claude-opus-5-5"" in the JSON or -Model. Got '$Model'." }
 
 $decisions = @(Read-Table 'decisions')
-if ($decisions | Where-Object { $_.reviewer -eq $reviewer }) { throw "$reviewer is already imported" }
+# Compare the batch number, not the whole reviewer: round 1 batches were recorded as agent:batch-NN.
+$prior = $decisions | Where-Object { $_.reviewer -match ":batch-$([regex]::Escape([string]$batch.batch))$" } | Select-Object -First 1
+if ($prior) { throw "Batch $($batch.batch) is already imported as $($prior.reviewer)" }
 $evidence = @(Read-Table 'evidence')
 $searches = @(Read-Table 'searches')
 $scores = @(Read-Table 'scores')

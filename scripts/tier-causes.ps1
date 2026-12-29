@@ -34,7 +34,8 @@ $status = @{}
 foreach ($d in $decisions) { $status[$d.lead] = $d.status }
 
 $searched = @{}
-foreach ($s in $searches) { $searched[$s.lead] = $true }
+# A row reading (not run) records that no search was made.
+foreach ($s in $searches) { if ($s.query -ne '(not run)') { $searched[$s.lead] = $true } }
 
 $overrides = @{}
 if (Test-Path data/cause_tier_overrides.csv) {
@@ -85,14 +86,12 @@ $rows = foreach ($lead in $leads) {
 
     $source = 'derived'
     $note = ''
-    $checked = 'no'
-    if (@($basis | Where-Object { $_.check -and $_.check -ne 'unchecked' }).Count -gt 0) { $checked = 'yes' }
     $ids = ($basis | Select-Object -Expand id) -join '|'
 
     if ($overrides.ContainsKey($lead.id)) {
         $o = $overrides[$lead.id]
         foreach ($e in ($o.basis_evidence_ids -split '\|' | Where-Object { $_ })) {
-            if ($e -notin $evidence.id) { throw "Override for $($lead.id) cites missing evidence $e" }
+            if ($e -notin $cause.id) { throw "Override for $($lead.id) cites $e, which is not a cause row of that lead" }
         }
         $tier = $o.cause_tier
         $state = $o.cause_evidence
@@ -100,6 +99,11 @@ $rows = foreach ($lead in $leads) {
         $source = "override:$($o.reviewer)"
         $note = $o.reason
     }
+
+    # After any override, so that it describes the basis rows actually listed.
+    $listed = $ids -split '\|'
+    $checked = 'no'
+    if (@($cause | Where-Object { $_.id -in $listed -and $_.check -match '^confirmed by ' }).Count -gt 0) { $checked = 'yes' }
 
     [pscustomobject]@{
         lead                 = $lead.id
@@ -137,7 +141,7 @@ $candidates = @($inScope | Where-Object cause_tier -eq 'primary_documented')
 $confirmed = @($candidates | Where-Object second_reader_checked -eq 'yes')
 Write-Output ''
 Write-Output "Leads with a stop to explain: $($inScope.Count) of $($rows.Count) in the catalog (Refuted leads have no stop)."
-Write-Output "  cause documented in a source from the time, second reader still to check: $($candidates.Count)"
+Write-Output "  cause documented in a source from the time, second reader still to check: $($candidates.Count - $confirmed.Count)"
 Write-Output "  cause verified -- second reader opened the source and agreed:             $($confirmed.Count)"
 Write-Output ''
 Write-Output 'cause_tier'
