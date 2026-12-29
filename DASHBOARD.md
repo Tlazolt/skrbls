@@ -6,14 +6,14 @@ Priorities and open work: [ROADMAP.md](ROADMAP.md) and the [issues](https://gith
 
 ## Catalog
 
-100 leads in [data/leads.csv](data/leads.csv); 100 have a status. 39 carry an open question.
+101 leads in [data/leads.csv](data/leads.csv); 101 have a status. 40 carry an open question.
 
 | Status | Leads |
 |---|---:|
 | Rediscovered | 57 |
 | Refuted | 36 |
 | Dormant | 6 |
-| Screened | 1 |
+| Screened | 2 |
 
 ## Top scored leads
 
@@ -35,23 +35,23 @@ Priorities and open work: [ROADMAP.md](ROADMAP.md) and the [issues](https://gith
 |---|---|---|---|
 | S001 | C | A: "project was discontinued", run 2026-12-23 |  |
 | S002 | C | A: "awaits the development of", run 2026-12-23 |  |
-| S003 | C | A: "must await the development of", run 2026-12-23 |  |
+| S003 | B | A: "must await the development of", run 2026-12-23 |  |
 | S004 | B | B: NASA NTRS "was terminated", run 2026-12-24 |  |
 | S005 | B | B: NASA NTRS "was terminated", run 2026-12-24 | HOLD |
 | S006 | B | B: NASA NTRS "program termination", run 2026-12-24 |  |
 
 ## Evidence and searches
 
-- 941 evidence rows; 4 checked by a second reader, 937 unchecked.
-- 377 searches logged in [data/searches.csv](data/searches.csv).
+- 952 evidence rows; 4 checked by a second reader, 948 unchecked.
+- 384 searches logged in [data/searches.csv](data/searches.csv).
 
 ## Why the work stopped
 
-Tiers derived by `scripts/tier-causes.ps1` into [data/cause_tiers.csv](data/cause_tiers.csv); rubric in [evidence-tiers.md](methodology/evidence-tiers.md). 64 leads have a stop to explain. **0 causes are verified** -- documented in a source from the time and checked by a second reader. 8 are documented and waiting on that check.
+Tiers derived by `scripts/tier-causes.ps1` into [data/cause_tiers.csv](data/cause_tiers.csv); rubric in [evidence-tiers.md](methodology/evidence-tiers.md). 65 leads have a stop to explain. **0 causes are verified** -- documented in a source from the time and checked by a second reader. 8 are documented and waiting on that check.
 
 | Tier | Leads |
 |---|---:|
-| secondary_reported | 61 |
+| secondary_reported | 62 |
 | not_established | 28 |
 | primary_documented | 9 |
 | inferred | 2 |
