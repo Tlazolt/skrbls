@@ -19,13 +19,14 @@ skrbls looks for research that was dropped early for a reason that may no longer
 | `DASHBOARD.md` | Generated status page. Rerun `scripts/make-dashboard.ps1` after changing the CSVs; never edit it by hand. |
 | `ROADMAP.md` | Current priorities and why. Hand-written; update it when priorities change. |
 | `data/leads.csv` | The catalog. IDs are text, three digits or more. |
+| `data/intake.csv` | The lead record from `inclusion.md` for every lead after round 1: claim, anchor, stop signal, cause, lever, channel, aliases, grade, second reader. |
 | `data/evidence.csv` | One claim per row with its source, and whether a second reader has checked it. |
 | `data/decisions.csv` | Status decisions, append-only. The latest row for a lead is its status. |
 | `data/scores.csv`, `data/searches.csv` | Scores and the search log. |
 | `data/evidence_tiers.csv` | The vocabulary for how strong a stop cause's evidence is. |
 | `data/cause_tiers.csv` | One row per lead with its derived tier. Rebuilt by `tier-causes.ps1`; never edited by hand. Corrections go in `data/cause_tier_overrides.csv`. |
 | `submissions/round-NN/` | Raw batch files as agents wrote them. Never edited after import. |
-| `scripts/` | `import-batch.ps1`, `check.ps1`, `check-evidence.ps1`, `tier-causes.ps1`, `mine-phrases.ps1`, `mine-ntrs.ps1`, `make-dashboard.ps1`. PowerShell 5.1, no other runtime needed. |
+| `scripts/` | `import-batch.ps1`, `check.ps1`, `check-evidence.ps1` (needs `curl` and `pdftotext`, both in Git for Windows), `tier-causes.ps1`, `test-scripts.ps1`, `mine-phrases.ps1`, `mine-ntrs.ps1`, `make-dashboard.ps1`. PowerShell 5.1. |
 | `docs/` | Background documents, such as the daylighting proposal behind lead 002. |
 | `mining/` | Lead discovery from records of stopping: phrase and query lists, raw run output under `runs/`, and `seeds.csv` for candidates not yet in the catalog. `mine-phrases.ps1` runs in GitHub Actions with the OpenAlex key (change `mining/run-request.txt` to start it). `mine-ntrs.ps1` runs locally with no key. |
 
@@ -45,8 +46,9 @@ skrbls looks for research that was dropped early for a reason that may no longer
 ## Doing work
 
 - New candidates: add them to `mining/seeds.csv` with a grade. A seed moves to `data/leads.csv` only at grade A or B, after a second reader has opened its anchor. A seed marked HOLD is not developed.
-- New leads: follow `inclusion.md`, then add rows to `data/leads.csv` in one commit per batch.
-- Shallow pass: write `submissions/round-NN/batch-XX.json`, then run the import and check scripts as `shallow-pass.md` describes.
+- New leads: follow `inclusion.md`, then add rows to `data/leads.csv` and `data/intake.csv` in one commit per batch. `query` and `result_label` can stay empty for these leads.
+- Shallow pass: write `submissions/round-NN/batch-XX.json`, then run the import and check scripts as `shallow-pass.md` describes. The file needs a `model` with the exact model identifier.
+- After changing a script, run `scripts/test-scripts.ps1`. It works on a temporary copy.
 - After any change to the CSVs, rerun `scripts/make-dashboard.ps1` and commit `DASHBOARD.md` in the same commit.
 - Open work is in the repository's GitHub issues. Pick one up there and say so in a comment before starting.
 - Disagreeing with a decision: append a decision row under your own reviewer name and give the reason. Do not edit the earlier row.

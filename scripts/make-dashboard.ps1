@@ -25,7 +25,12 @@ $ranked = foreach ($r in (Import-Csv data/scores.csv)) {
     }
     if ($complete) { [pscustomobject]@{Lead=$r.lead;Score=$sum/4;Confidence=$r.confidence} }
 }
-$top = $ranked | Sort-Object Score -Descending | Select-Object -First 5
+$ranked = @($ranked | Sort-Object @{e='Score';Descending=$true}, Lead)
+# Five rows, plus any lead tied with the fifth.
+$cut = if ($ranked.Count -gt 5) { $ranked[4].Score } else { 0 }
+$top = @($ranked | Where-Object Score -ge $cut)
+$partial = @(Import-Csv data/scores.csv).Count - $ranked.Count
+$notRun = @($searches | Where-Object query -eq '(not run)').Count
 
 $checked = @($evidence | Where-Object { $_.check -and $_.check -ne 'unchecked' }).Count
 $runs = Get-ChildItem mining/runs -Directory | Sort-Object Name | ForEach-Object { $_.Name }
@@ -55,7 +60,7 @@ foreach ($g in $statusCounts) { [void]$sb.AppendLine("| $($g.Name) | $($g.Count)
 [void]$sb.AppendLine()
 [void]$sb.AppendLine('## Top scored leads')
 [void]$sb.AppendLine()
-[void]$sb.AppendLine("$(@($ranked).Count) leads scored. Highest first (0-100):")
+[void]$sb.AppendLine("$(@($ranked).Count) leads scored in full, $partial more in part. Highest first (0-100), ties included:")
 [void]$sb.AppendLine()
 [void]$sb.AppendLine('| Lead | Score | Confidence |')
 [void]$sb.AppendLine('|---|---:|---|')
@@ -75,12 +80,12 @@ foreach ($s in $seeds) {
 [void]$sb.AppendLine('## Evidence and searches')
 [void]$sb.AppendLine()
 [void]$sb.AppendLine("- $($evidence.Count) evidence rows; $checked checked by a second reader, $($evidence.Count - $checked) unchecked.")
-[void]$sb.AppendLine("- $($searches.Count) searches logged in [data/searches.csv](data/searches.csv).")
+[void]$sb.AppendLine("- $($searches.Count - $notRun) searches logged in [data/searches.csv](data/searches.csv), plus $notRun rows recording that no search was run.")
 [void]$sb.AppendLine()
 if ($tiers.Count) {
     [void]$sb.AppendLine('## Why the work stopped')
     [void]$sb.AppendLine()
-    [void]$sb.AppendLine("Tiers derived by ``scripts/tier-causes.ps1`` into [data/cause_tiers.csv](data/cause_tiers.csv); rubric in [evidence-tiers.md](methodology/evidence-tiers.md). $($tierScope.Count) leads have a stop to explain. **$($tierVerified.Count) causes are verified** -- documented in a source from the time and checked by a second reader. $($tierCandidates.Count) are documented and waiting on that check.")
+    [void]$sb.AppendLine("Tiers derived by ``scripts/tier-causes.ps1`` into [data/cause_tiers.csv](data/cause_tiers.csv); rubric in [evidence-tiers.md](methodology/evidence-tiers.md). $($tierScope.Count) leads have a stop to explain. **$($tierVerified.Count) causes are verified** -- documented in a source from the time and checked by a second reader. $($tierCandidates.Count - $tierVerified.Count) more are documented and waiting on that check. The table counts all leads, Refuted ones included.")
     [void]$sb.AppendLine()
     [void]$sb.AppendLine('| Tier | Leads |')
     [void]$sb.AppendLine('|---|---:|')

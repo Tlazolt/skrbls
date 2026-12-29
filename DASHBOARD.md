@@ -17,7 +17,7 @@ Priorities and open work: [ROADMAP.md](ROADMAP.md) and the [issues](https://gith
 
 ## Top scored leads
 
-27 leads scored. Highest first (0-100):
+27 leads scored in full, 10 more in part. Highest first (0-100), ties included:
 
 | Lead | Score | Confidence |
 |---|---:|---|
@@ -43,11 +43,11 @@ Priorities and open work: [ROADMAP.md](ROADMAP.md) and the [issues](https://gith
 ## Evidence and searches
 
 - 941 evidence rows; 4 checked by a second reader, 937 unchecked.
-- 377 searches logged in [data/searches.csv](data/searches.csv).
+- 368 searches logged in [data/searches.csv](data/searches.csv), plus 9 rows recording that no search was run.
 
 ## Why the work stopped
 
-Tiers derived by `scripts/tier-causes.ps1` into [data/cause_tiers.csv](data/cause_tiers.csv); rubric in [evidence-tiers.md](methodology/evidence-tiers.md). 64 leads have a stop to explain. **0 causes are verified** -- documented in a source from the time and checked by a second reader. 8 are documented and waiting on that check.
+Tiers derived by `scripts/tier-causes.ps1` into [data/cause_tiers.csv](data/cause_tiers.csv); rubric in [evidence-tiers.md](methodology/evidence-tiers.md). 64 leads have a stop to explain. **0 causes are verified** -- documented in a source from the time and checked by a second reader. 8 more are documented and waiting on that check. The table counts all leads, Refuted ones included.
 
 | Tier | Leads |
 |---|---:|

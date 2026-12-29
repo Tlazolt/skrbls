@@ -17,7 +17,7 @@ Round 1 shows why the first part matters. Of the 100 leads in that round, the sh
 
 ## The lead record
 
-A lead is one row that states a claim someone could check. Record these fields at intake. Unknown is an allowed value. A guess is not.
+A lead is one row that states a claim someone could check. Record these fields at intake, in [data/intake.csv](../data/intake.csv), one row per lead. The row also holds `seed`, the seed it came from if any, and `second_reader`, who opened the anchor to confirm it. `scripts/check.ps1` requires a row for every lead numbered above 100. Unknown is an allowed value. A guess is not.
 
 | Field | Content |
 |---|---|
@@ -114,7 +114,7 @@ Each channel finds a different kind of stop. Record the channel for every lead s
 
 Rules that apply to every channel:
 
-- Log every query with date, index, result count and how many results were read, in `data/searches.csv`.
+- Log every query with date, index, result count and how many results were read, in `data/searches.csv`. For a candidate that is still a seed, put its seed ID in the `lead` column.
 - Fix a stopping rule before searching: the first N results, or all results if fewer.
 - A hit is a pointer. Open the source before recording a claim from it.
 - Memory may suggest a query. It is never an anchor and never evidence.
@@ -166,7 +166,7 @@ Raised against shallow-pass v0.2. Settled on 2026-12-24 in shallow-pass v0.4 unl
 
 1. **Scope.** Settled. From round 2 a lead must pass the gates here before it gets a shallow pass. Round 1 leads predate this, and most would have stopped at G1 or G4.
 2. **Rediscovered is too wide.** Settled without a new status. A Rediscovered lead that names an open question is scored, so it can be ranked. A separate `Active-gap` status would need the import and check scripts changed and can follow if the scored set grows.
-3. **Cause codes.** Settled. A `cause` evidence row starts with the code and `stated` or `inferred`.
+3. **Cause codes.** Settled. A `cause` evidence row starts with the cause code and a colon. The tier is derived, not written into the claim.
 4. **Intake check.** Settled. The continuity check under G4 runs at intake.
 5. **Scoring impact.** Open. Impact is scored before anyone knows whether the idea works. The suggestion is to score it only for Promising leads and rank the rest on change, gap and evidence. Round 1 has two complete score sets, too few to judge, so decide after round 2.
 
