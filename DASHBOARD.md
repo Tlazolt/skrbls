@@ -42,19 +42,19 @@ Priorities and open work: [ROADMAP.md](ROADMAP.md) and the [issues](https://gith
 
 ## Evidence and searches
 
-- 941 evidence rows; 4 checked by a second reader, 937 unchecked.
+- 941 evidence rows; 15 checked by a second reader, 926 unchecked.
 - 368 searches logged in [data/searches.csv](data/searches.csv), plus 9 rows recording that no search was run.
 
 ## Why the work stopped
 
-Tiers derived by `scripts/tier-causes.ps1` into [data/cause_tiers.csv](data/cause_tiers.csv); rubric in [evidence-tiers.md](methodology/evidence-tiers.md). 64 leads have a stop to explain. **0 causes are verified** -- documented in a source from the time and checked by a second reader. 8 more are documented and waiting on that check. The table counts all leads, Refuted ones included.
+Tiers derived by `scripts/tier-causes.ps1` into [data/cause_tiers.csv](data/cause_tiers.csv); rubric in [evidence-tiers.md](methodology/evidence-tiers.md). 64 leads have a stop to explain. **2 causes are verified** -- documented in a source from the time and checked by a second reader. 0 more are documented and waiting on that check. The table counts all leads, Refuted ones included.
 
 | Tier | Leads |
 |---|---:|
-| secondary_reported | 61 |
+| secondary_reported | 65 |
 | not_established | 28 |
-| primary_documented | 9 |
-| inferred | 2 |
+| inferred | 4 |
+| primary_documented | 3 |
 
 ## Mining runs
 
