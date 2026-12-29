@@ -6,19 +6,20 @@
 # gives what the same queries would have returned on that date, apart from records added to NTRS later.
 # No key needed. PowerShell 5.1.
 param(
-    [string]$Pool = "$PSScriptRoot/../runs/2026-12-24-ntrs/hits.csv",
+    [string]$PoolFile = "$PSScriptRoot/../runs/2026-12-24-ntrs/hits.csv",
     [string]$Controls = "$PSScriptRoot/controls.csv",
     [string]$OutDir = $PSScriptRoot,
     [int]$MaxPerTopic = 1000
 )
 $ErrorActionPreference = 'Stop'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-$stopWords = 'terminat|cancel|discontinu|abandon|curtail|shelved|phased out|halted|budget cut|lack of fund|funding cut|not pursued|not continued|ended in|was ended|suspended'
-$pool = @(Import-Csv -Encoding UTF8 -LiteralPath $Pool)
+$stopWords = '\b(terminat|cancel|discontinu|abandon|curtail|shelved|phased out|halted|budget cut|lack of fund|funding cut|not pursued|not continued|ended in|was ended|suspended)'
+$poolRows = @(Import-Csv -Encoding UTF8 -LiteralPath $PoolFile)
+if ($poolRows.Count -lt 100) { throw "Pool file has only $($poolRows.Count) records" }
 $hits = @(); $wide = @(); $summary = @()
 foreach ($c in (Import-Csv -Encoding UTF8 -LiteralPath $Controls)) {
     $freeze = [int]$c.freeze_year
-    $mine = @($pool | Where-Object { $_.year -and [int]$_.year -lt $freeze -and "$($_.title) $($_.abstract)" -match $c.topic_pattern })
+    $mine = @($poolRows | Where-Object { $_.year -and [int]$_.year -lt $freeze -and "$($_.title) $($_.abstract)" -match $c.topic_pattern })
     foreach ($m in $mine) { $hits += [pscustomobject]@{ control = $c.control; id = $m.id; year = $m.year; title = $m.title; queries = $m.queries } }
     $field = @{}; $total = 0
     foreach ($q in ($c.topic_query -split '\|')) {
