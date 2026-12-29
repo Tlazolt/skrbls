@@ -70,10 +70,10 @@ foreach ($t in $top) { [void]$sb.AppendLine("| $($t.Lead) | $($t.Score) | $($t.C
 [void]$sb.AppendLine()
 [void]$sb.AppendLine("$($seeds.Count) candidates in [mining/seeds.csv](mining/seeds.csv). A seed moves to the catalog only at grade A or B, after a second reader has opened its anchor. HOLD seeds are not developed.")
 [void]$sb.AppendLine()
-[void]$sb.AppendLine('| Seed | Grade | Found via | Hold |')
+[void]$sb.AppendLine('| Seed | Grade | Found via | Hold or closed |')
 [void]$sb.AppendLine('|---|---|---|---|')
 foreach ($s in $seeds) {
-    $hold = if ($s.note -match '\bHOLD\b') { 'HOLD' } else { '' }
+    $hold = if ($s.note -match '\bHOLD\b') { 'HOLD' } elseif ($s.note -cmatch '\bCLOSED\b') { 'closed' } else { '' }
     [void]$sb.AppendLine("| $($s.seed) | $($s.grade) | $($s.found_via) | $hold |")
 }
 [void]$sb.AppendLine()
@@ -101,6 +101,7 @@ foreach ($r in $runs) { [void]$sb.AppendLine("- mining/runs/$r") }
 [void]$sb.AppendLine('- [Round 1](reports/round-01.md) and its [audit](reports/round-01-audit.md): 100 leads, none Promising.')
 [void]$sb.AppendLine('- [Phrase mining pilot 1](reports/phrase-mining-pilot-01.md): 3 grade C seeds.')
 [void]$sb.AppendLine('- [NTRS terminated-programme pilot 1](reports/ntrs-terminated-pilot-01.md): 3 grade B seeds.')
+[void]$sb.AppendLine('- [Recovery benchmark 1](reports/recovery-benchmark-01.md): stop wording found 2 of 15 revived programmes; a fall in publications flagged 9 of 15.')
 
 Set-Content -LiteralPath DASHBOARD.md -Value $sb.ToString() -Encoding utf8
 Write-Output 'Wrote DASHBOARD.md'

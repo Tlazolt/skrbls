@@ -134,6 +134,23 @@ Nine `primary_documented` leads appear in the tier table but only eight are in
 the headline, because lead 079 is Refuted and so has no stop to explain. It
 keeps its derived tier; it is out of the denominator.
 
+## Second reading, 2026-12-28
+
+One second reader (an agent, `claude-opus-5-6`) opened the sources behind the
+eight leads. **Two causes are verified: 071 and 098.** The other six were
+downgraded in `data/cause_tier_overrides.csv`, each with its reason. In every
+source that could be opened the quoted passage was accurate. It just did not
+say why that work stopped: it was about a wider subject (010, 072), a different
+machine (070), a design limit (094), or it was a later account (033, 074). One
+source, for 070, could not be opened.
+
+So a page locator on a `primary` row shows that something was read, not that it
+states the cause. When writing a `cause` row, quote the words that give the
+reason. If there are none, use another claim type.
+
+The two verified causes are narrow. 071 documents the reason the department
+gave, which others dispute. 098 covers the flexible-sided prototype only.
+
 ## Using it
 
 - Every batch submission is scored by `scripts/tier-causes.ps1` after import.
@@ -148,7 +165,7 @@ keeps its derived tier; it is out of the denominator.
   has confirmed. Never publish the first alone.
 - A second reader confirming a basis row sets its `check` field in
   `data/evidence.csv` from `unchecked`, which is what moves a lead into the
-  verified count. 862 of 866 rows are currently `unchecked`.
+  verified count. The value must start with `confirmed by`.
 
 ## Known limits
 
