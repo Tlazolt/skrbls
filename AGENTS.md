@@ -7,10 +7,11 @@ skrbls looks for research that was dropped early for a reason that may no longer
 0. [DASHBOARD.md](DASHBOARD.md) for the current state in numbers, and [ROADMAP.md](ROADMAP.md) for what matters most right now.
 1. [methodology/inclusion.md](methodology/inclusion.md): what counts as a lead, where to look for one, and the gates it must pass to enter the catalog.
 2. [methodology/shallow-pass.md](methodology/shallow-pass.md): how an included lead is investigated, given a status and scored.
-3. [methodology/evidence-tiers.md](methodology/evidence-tiers.md): how strong the evidence under a stop cause is, and what the project may call verified. No cause in the catalog is verified yet.
+3. [methodology/evidence-tiers.md](methodology/evidence-tiers.md): how strong the evidence under a stop cause is, and what the project may call verified. Two causes in the catalog are verified (leads 071 and 098).
 4. [methodology/literature-mapping.md](methodology/literature-mapping.md): the design for finding leads across the whole published record.
 5. [reports/round-01.md](reports/round-01.md) and [reports/round-01-audit.md](reports/round-01-audit.md): what round 1 found and where it fell short.
 6. [reports/phrase-mining-pilot-01.md](reports/phrase-mining-pilot-01.md) and [reports/ntrs-terminated-pilot-01.md](reports/ntrs-terminated-pilot-01.md): the first two searches that start from records of stopping.
+7. [reports/recovery-benchmark-01.md](reports/recovery-benchmark-01.md): how well those searches recover known cases.
 
 ## Where things live
 

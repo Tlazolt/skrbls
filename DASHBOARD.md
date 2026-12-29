@@ -42,7 +42,7 @@ Priorities and open work: [ROADMAP.md](ROADMAP.md) and the [issues](https://gith
 
 ## Evidence and searches
 
-- 941 evidence rows; 15 checked by a second reader, 926 unchecked.
+- 941 evidence rows; 16 checked by a second reader, 925 unchecked.
 - 368 searches logged in [data/searches.csv](data/searches.csv), plus 9 rows recording that no search was run.
 
 ## Why the work stopped
@@ -66,4 +66,5 @@ Tiers derived by `scripts/tier-causes.ps1` into [data/cause_tiers.csv](data/caus
 - [Round 1](reports/round-01.md) and its [audit](reports/round-01-audit.md): 100 leads, none Promising.
 - [Phrase mining pilot 1](reports/phrase-mining-pilot-01.md): 3 grade C seeds.
 - [NTRS terminated-programme pilot 1](reports/ntrs-terminated-pilot-01.md): 3 grade B seeds.
+- [Recovery benchmark 1](reports/recovery-benchmark-01.md): stop wording found 2 of 15 revived programmes; a fall in publications flagged 9 of 15.
 
