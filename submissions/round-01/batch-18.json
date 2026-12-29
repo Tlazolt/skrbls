@@ -1,0 +1,371 @@
+{
+  "batch": "18",
+  "leads": [
+    {
+      "id": "011",
+      "status": "Rediscovered",
+      "reason": "Traditional badgirs have largely been abandoned in Yazd since air conditioning arrived, while modern windcatchers are commercial products and an established research field. The search for this re-pass found no full-summer monitoring of an unassisted badgir in an occupied house, which shows only that the search found none.",
+      "summary": "A roof tower that catches wind or draws air out by buoyancy, used for centuries to ventilate and cool buildings in Iran and the Gulf. In Yazd the practice has largely lapsed; modern versions are installed in UK public buildings. In hot climates a 2017 review finds that extra cooling is needed.",
+      "open_question": "Over a full summer in an occupied hot-dry house, for how many hours does an unassisted traditional badgir keep indoor conditions within adaptive comfort limits, compared with a matched room without it?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0064", "E0065", "E0066", "E0067", "E0068", "E0069"],
+      "evidence": [
+        {"claim_type": "current_activity", "claim": "A study of modern UK windcatchers says analysis of their performance has largely been limited to laboratory measurements and computational fluid dynamics.", "source_type": "retrospective", "url": "https://bura.brunel.ac.uk/bitstream/2438/12666/1/Fulltext.pdf", "locator": "abstract"}
+      ],
+      "searches": [
+        {"query": "traditional windcatcher field measurement occupied house Yazd summer thermal comfort hours, lack of long-term monitoring research gap", "coverage": "First page of results read as summaries; no long-term monitoring of an occupied Yazd house surfaced", "limitations": "No Persian-language search; summaries only"},
+        {"query": "windcatcher review 2024 2025 \"field measurements\" lacking occupied buildings most studies CFD wind tunnel long-term monitoring needed", "coverage": "First page read as summaries; one abstract opened", "limitations": "The newer 147-study review was not opened"}
+      ],
+      "scores": {"impact": 2, "change": 1, "gap": 2, "evidence": 2, "feasibility": 2, "affordability": 3, "access": 1, "transfer": 2, "confidence": "low", "justification": "The gap statement read concerns modern UK windcatchers, not traditional badgirs, and no measured performance of a traditional one was read."}
+    },
+    {
+      "id": "013",
+      "status": "Rediscovered",
+      "reason": "Hay's movable-insulation roofpond stayed marginal, reportedly because the sliding insulation never worked reliably and water is heavy; variants without sliding panels are being tested now. A 2015 systematic review asked for life-cycle cost analysis and the new search found no study that supplies it.",
+      "summary": "Water bags on a metal roof under movable insulation heated or cooled the room below; a 1967 Phoenix test room stayed at 70-80 F about 91% of the year. Panel faults and roof weight hampered adoption. Thermal tests of pond variants continued in 2025, but cost over a building's life was not found.",
+      "open_question": "What is the life-cycle cost per unit of cooling of a floating-insulation, night-spray roof pond on an occupied single-storey building, against an insulated reflective roof plus efficient air conditioning?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0077", "E0078", "E0079", "E0080", "E0081", "E0082"],
+      "evidence": [
+        {"claim_type": "current_activity", "claim": "A preprint posted in February 2025 tested two roof pond prototypes and a green roof, each joined to a water-to-air heat exchanger, in test units of 1.35 x 1.35 x 1.35 m.", "source_type": "primary", "url": "https://www.preprints.org/frontend/manuscript/c98a9baf0cd11983637f89317208fe5a/download_pub", "locator": "abstract, plus a text search for cost terms; not peer reviewed"}
+      ],
+      "searches": [
+        {"query": "roof pond passive cooling life cycle cost analysis occupied building 2023 2024 review research gap", "coverage": "First page read as summaries; one preprint opened; no life-cycle cost study surfaced", "limitations": "No subscription database; the 2015 review was not re-read in full"}
+      ],
+      "scores": {"impact": 2, "change": 2, "gap": 3, "evidence": 2, "feasibility": 2, "affordability": 2, "access": 2, "transfer": 3, "confidence": "low", "justification": "The statement that cost analysis is missing dates from 2015 and was read only as an abstract; later work may have filled it."}
+    },
+    {
+      "id": "014",
+      "status": "Rediscovered",
+      "reason": "The Trombe wall did not reach large-scale use after its 1970s popularity (search snippet only for that history); its summer behaviour, including venting, is now studied. One study reports a year of monitoring in an occupied home in Sinai, and earlier work found shading more effective than cross-ventilation.",
+      "summary": "A glazed, sun-facing mass wall with vents, popularized from a 1967 house at Odeillo for winter heating and sometimes vented in summer. Summer overheating is a known weakness. Recent work tests shading, venting and new geometries, including an occupied retrofit monitored for a year.",
+      "open_question": "In an occupied building over a full cooling season, does opening a Trombe wall as a solar chimney lower measured cooling energy at all, compared with the same wall shaded and sealed?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0083", "E0084", "E0085", "E0086", "E0087", "E0088", "E0089"],
+      "evidence": [
+        {"claim_type": "current_activity", "claim": "A Trombe wall retrofitted to a home in Sinai was monitored for one year with post-occupancy evaluation; the abstract reports that it 'did in fact enhance indoor heating and cooling loads' and gives no comparison with a shaded, sealed wall.", "source_type": "primary", "url": "https://vbn.aau.dk/en/publications/an-urban-living-lab-monitoring-and-post-occupancy-evaluation-for--2", "locator": "abstract only (Dabaieh et al., Solar Energy 2019)"}
+      ],
+      "searches": [
+        {"query": "Trombe wall summer solar chimney measured cooling energy occupied building full cooling season monitoring review gap", "coverage": "First page read as summaries; one abstract opened", "limitations": "No review stating the gap was found; full texts not read"}
+      ],
+      "scores": {"impact": 2, "change": 1, "gap": 1, "evidence": 3, "feasibility": 2, "affordability": 2, "access": 2, "transfer": 2, "confidence": "low", "justification": "Modern work is active and already points to shading over venting; the Sinai study may answer more than its abstract shows."}
+    },
+    {
+      "id": "017",
+      "status": "Rediscovered",
+      "reason": "Crosley's hand-cycled ammonia-water unit faded by the mid-1930s, partly as electricity reached rural users; others have since taken up the intermittent cycle for off-grid ice and vaccine cooling.",
+      "summary": "Two joined steel balls: heating one for about 90 minutes stored liquid ammonia in the other, which then cooled an icebox for about a day. Demand fell as rural electrification spread and because the units did not wear out. Later off-grid versions are designs, developer reports and prototypes; current production was not established.",
+      "open_question": "With a modern solar or biomass heat source, what daily cooling and ammonia leak rate does a sealed hand-cycled unit achieve, and is its cooling cheaper than that of a PV direct-drive refrigerator of equal capacity?",
+      "revisit_trigger": "",
+      "catalog_link": "weak",
+      "prior_evidence": ["E0102", "E0103", "E0104", "E0105", "E0106", "E0107"],
+      "evidence": [
+        {"claim_type": "current_activity", "claim": "A 2019 paper designs and sizes a 132 W solar intermittent water-ammonia ice maker for places without an electricity network, including for vaccine storage.", "source_type": "primary", "url": "https://mdpi.com/2071-1050/11/12/3346", "locator": "abstract and calculation section; a design calculation, not a tested unit"}
+      ],
+      "searches": [
+        {"query": "intermittent ammonia-water absorption refrigerator Icyball solar prototype ice production COP experimental 2023 2024", "coverage": "First page read as summaries; one paper opened", "limitations": "No 2023-2024 experimental result surfaced; no patent review"}
+      ],
+      "scores": {"impact": 2, "change": 1, "gap": null, "evidence": 2, "feasibility": 2, "affordability": 2, "access": 2, "transfer": 2, "confidence": "low", "justification": "Original figures come from later accounts, and no source read says the cost comparison is missing, so gap is left blank."}
+    },
+    {
+      "id": "018",
+      "status": "Rediscovered",
+      "reason": "An old clay-pot method that Mohammed Bah Abba popularized again in Nigeria in 1995; NGOs and university groups now study and disseminate it. Uptake stays limited, and the longest follow-up read is about 10 months after training.",
+      "summary": "A clay pot inside a larger one, with wet sand between, cools food by evaporation. It has been studied in the laboratory and in MIT D-Lab field work, works in hot dry weather only, and cannot reach temperatures for meat, dairy or many medicines. In Mali, 73% of trained participants reported adopting it within 10 months.",
+      "open_question": "Which dissemination approach leaves households in a hot-dry vegetable-growing area still using the cooler 12 months or more later?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0108", "E0109", "E0110", "E0111", "E0112"],
+      "evidence": [
+        {"claim_type": "current_activity", "claim": "Interviews roughly 10 months after clay pot cooler training in Mali found that 73% of respondents had adopted the technology; 264 of 289 people trained were reached.", "source_type": "primary", "url": "https://d-lab.mit.edu/sites/default/files/inline-files/Clay%20Pot%20Cooler%20Training%20in%20Mali%20-%20Outcomes%20and%20Impact%20Study%2012-24-2022.pdf", "locator": "interview approach, respondent demographics and adoption sections (self-reported)"}
+      ],
+      "searches": [
+        {"query": "clay pot-in-pot cooler adoption follow-up study households continued use after 12 months evaporative cooling evaluation", "coverage": "First page read as summaries; the Mali outcomes study opened", "limitations": "English only; other NGO evaluations may be unindexed"}
+      ],
+      "scores": {"impact": 3, "change": 1, "gap": 2, "evidence": 3, "feasibility": 2, "affordability": 4, "access": 2, "transfer": 3, "confidence": "medium", "justification": "A cheap method with a specific gap between 10-month self-reports and sustained use; dissemination is actively studied."}
+    },
+    {
+      "id": "032",
+      "status": "Rediscovered",
+      "reason": "The slow, heavy pump became obsolete with fast steam engines, was rebuilt in plastic pipe from the 1980s, and a commercial river-driven version and new lab studies now pursue the obvious reassessment.",
+      "summary": "A rotating coil of pipe that takes in alternate water and air to raise water above the wheel, devised by H. A. Wirtz in Zurich in 1746. It fell out of use, was revived with light plastic pipe, and one version was in commercial production for smallholder irrigation by 2021. A 2019 evaluation in Nepal asked users about benefits; no independent measurement of discharge and head in the field turned up.",
+      "open_question": "What discharge, delivery head and uptime does a current commercial spiral pump achieve in farmers' fields when measured independently of its maker?",
+      "revisit_trigger": "",
+      "catalog_link": "weak",
+      "prior_evidence": ["E0214", "E0215", "E0216", "E0217", "E0218", "E0219", "E0220", "E0221"],
+      "evidence": [
+        {"claim_type": "current_activity", "claim": "An evaluation with fieldwork in Nepal in July and August 2019 found that about 80 percent of interviewed end-users felt the Barsha pump had benefited them; its abstract reports no discharge or head measurement.", "source_type": "primary", "url": "https://usaid-archive.aiddata.org/evaluations/PA00W6VS", "locator": "abstract only"}
+      ],
+      "searches": [
+        {"query": "Barsha pump spiral pump independent field performance evaluation farmers discharge head Nepal Indonesia thesis", "coverage": "First page read as summaries; one evaluation record opened", "limitations": "The full evaluation PDF was not read"}
+      ],
+      "scores": {"impact": 2, "change": 3, "gap": 2, "evidence": 3, "feasibility": 2, "affordability": 3, "access": 3, "transfer": 2, "confidence": "low", "justification": "Plastic pipe removes the weight limit and a maker-linked source names field challenges, but the field-measurement gap rests partly on search misses."}
+    },
+    {
+      "id": "037",
+      "status": "Rediscovered",
+      "reason": "Freeze desalination stayed at pilot and laboratory scale, and researchers are now pursuing the obvious reassessment using cold from LNG regasification; a 2026 paper says that literature is still mainly conceptual.",
+      "summary": "Seawater is partly frozen and the ice separated, washed and melted; the US built a demonstration plant for it near Wilmington, North Carolina, in the 1960s. A 2022 review reports no working plants beyond research units, with ice washing a persistent cost. LNG cold has renewed research interest.",
+      "open_question": "Can a pilot freeze unit driven by LNG cold produce potable water from seawater continuously without using 40-50% of the ice mass as wash water?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0249", "E0250", "E0251", "E0252", "E0253", "E0254"],
+      "evidence": [
+        {"claim_type": "current_activity", "claim": "A 2026 paper says work on LNG-driven multi-effect freezing desalination remains predominantly conceptual or qualitative, and offers a system design based on single-effect freezing experiments and optimisation.", "source_type": "primary", "url": "https://researchportal.northumbria.ac.uk/en/publications/performance-optimization-of-a-multi-effect-freezing-desalination-/", "locator": "abstract only (Zhang et al., Energy Conversion and Management 350)"}
+      ],
+      "searches": [
+        {"query": "freeze desalination LNG cold energy continuous pilot plant potable water washing 2025 2026", "coverage": "First page read as summaries; one abstract opened; no continuous pilot surfaced", "limitations": "No patent search; Chinese-language pilot work not searched"}
+      ],
+      "scores": {"impact": 2, "change": 2, "gap": 2, "evidence": 2, "feasibility": 1, "affordability": 1, "access": 2, "transfer": 2, "confidence": "medium", "justification": "A recent source confirms the work is still largely on paper, but testing needs a cryogenic pilot and the washing cost has not been shown to be solved."}
+    },
+    {
+      "id": "041",
+      "status": "Rediscovered",
+      "reason": "A traditional pit technique that was reintroduced and enlarged around 1980 in Yatenga has since spread widely. Others are already working on its main limit, digging labour, with a motorised auger.",
+      "summary": "Zai are planting pits dug into crusted soil to hold water and manure. An improved form emerged in northern Burkina Faso in the early 1980s and was taken up over large areas. A project factsheet reports the auger cuts working time from 330 to 61 hours per hectare. What is open is whether it keeps the yield and pays for itself across farms and seasons.",
+      "open_question": "Across several seasons and farms, does auger-dug (Zainer) zai match hand-dug zai in grain yield and net return after fuel and equipment costs?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0266", "E0267", "E0268", "E0269", "E0270", "E0271", "E0272", "E0273", "E0274"],
+      "evidence": [
+        {"claim_type": "performance", "claim": "The factsheet's table comparing manual, mechanised and Zainer zai is attributed to a single study of the Central Region (Zongo et al. 2023) and states no number of seasons or farms; it gives investment of 4,000 FCFA/ha for manual and 42,000 FCFA/ha for Zainer zai.", "source_type": "retrospective", "url": "https://ifdc.org/wp-content/uploads/2025/12/Zainer-English.pdf", "locator": "both pages of the factsheet"}
+      ],
+      "searches": [
+        {"query": "Zainer mechanized zai auger on-farm trial yield net return comparison manual zai Burkina Faso multi-season", "coverage": "First page read as summaries; factsheet re-opened; no multi-season Zainer comparison surfaced", "limitations": "The 2023 article itself was not read; French-language search not run"}
+      ],
+      "scores": {"impact": 3, "change": 3, "gap": 2, "evidence": 3, "feasibility": 2, "affordability": 3, "access": 2, "transfer": 2, "confidence": "low", "justification": "The labour saving and margins come from one study read through a promoter's factsheet."}
+    },
+    {
+      "id": "042",
+      "status": "Rediscovered",
+      "reason": "Simple stone lines had largely been forgotten until an Oxfam-funded project revived and improved them on the contour from the early 1980s. They are now widespread and studied, though long-term studies are still few.",
+      "summary": "Contour stone bunds are low lines of stone that slow runoff so that water and sediment stay on the field. Revived in Yatenga, Burkina Faso, they spread widely from the mid-1980s. Less is known about how much yield gain survives after many years, as bunds silt up; an Ethiopian study says upkeep and raising are needed to keep their sediment trapping effective.",
+      "open_question": "After ten or more years, how much yield gain remains on silted stone bunds that were maintained compared with those that were not?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0275", "E0276", "E0277", "E0278", "E0279", "E0280", "E0281", "E0282", "E0283", "E0284"],
+      "evidence": [
+        {"claim_type": "performance", "claim": "In Tigray, Ethiopia, taking bund space into account, stone bunds (3 to 21 years old on the sampled plots) led to cereal yield increases from 632 to 683 kg per hectare; new bunds trap sediment best and regular maintenance and raising are needed to keep them effective.", "source_type": "primary", "url": "https://www.africamuseum.be/publication_docs/nyssen%20et%20al%20interdisciplinarystone%20bunds%20jstr%202007.pdf", "locator": "abstract, sections 3.1 and crop-yield results (Nyssen et al. 2007); outside the Sahel"}
+      ],
+      "searches": [
+        {"query": "stone bunds long-term effect on crop yield sedimentation maintenance age of bunds Sahel Ethiopia 10 years study", "coverage": "First page read as summaries; one field study opened", "limitations": "No study of maintained against unmaintained old bunds surfaced; French-language search not run"}
+      ],
+      "scores": {"impact": 3, "change": 2, "gap": 2, "evidence": 3, "feasibility": 2, "affordability": 3, "access": 3, "transfer": 3, "confidence": "medium", "justification": "A review records few long-term studies and the 1990 project record calls silting unresolved; a cross-age field survey could test it."}
+    },
+    {
+      "id": "044",
+      "status": "Rediscovered",
+      "reason": "Most of the wide-row 1930s field shelterbelts have been removed. Researchers are already reassessing whether windbreaks still pay under no-till and modern crops.",
+      "summary": "The Prairie States Forestry Project planted shelterbelts across the Great Plains from 1935 to 1942 against wind erosion. Many were later removed or narrowed to make room for centre-pivot irrigation, field consolidation and larger equipment. Recent farm data show yield gains in many but not all crop-years, and older modelling gave modest positive returns, so when a belt pays under current practice is still open.",
+      "open_question": "Do one- or two-row belts laid out around centre-pivot fields raise whole-field net return compared with no belt, across more states, tillage systems and dry years than the 2018 study covered?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0292", "E0293", "E0294", "E0295", "E0296", "E0297", "E0298", "E0299", "E0300"],
+      "evidence": [
+        {"claim_type": "performance", "claim": "An integer-programming model over 70 years found optimal windbreak spacing of about 13 times windbreak height, with net returns 7.61% (corn) and 9.23% (soybeans) above unprotected production, assuming maturity at 40 years.", "source_type": "primary", "url": "https://digitalcommons.unl.edu/greatplainsresearch/781/", "locator": "abstract only (Helmers and Brandle, Great Plains Research); modelled"}
+      ],
+      "searches": [
+        {"query": "windbreak center pivot irrigation net economic return shelterbelt whole field profit Great Plains 2022 2024", "coverage": "First page read as summaries; one abstract opened; no centre-pivot net-return study surfaced", "limitations": "Extension publications not searched directly"}
+      ],
+      "scores": {"impact": 2, "change": 1, "gap": 2, "evidence": 3, "feasibility": 3, "affordability": 2, "access": 3, "transfer": 2, "confidence": "medium", "justification": "The 2018 authors ask for wider data and yield-monitor records allow desk work, but the land and irrigation reasons for removal have not gone."}
+    },
+    {
+      "id": "045",
+      "status": "Rediscovered",
+      "reason": "Raised fields fell out of use centuries ago, were revived by projects in the 1980s and then often abandoned again. Communities and NGOs are rehabilitating some of them now. A 2006 field experiment found the frost and yield benefits might show only in exceptionally bad years.",
+      "summary": "Waru waru are raised planting platforms separated by water canals around Lake Titicaca. Projects in the 1980s reported much higher tuber yields and rehabilitated 500 to 1,500 hectares, but many fields were later left for labour, livestock and funding reasons. Controlled trials in Bolivia were more cautious. Whether they pay without outside support is open.",
+      "open_question": "With building and upkeep labour costed and no outside incentives, do raised fields give a higher multi-year net return than flat plots, including frost and flood years?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0301", "E0302", "E0303", "E0304", "E0305", "E0306", "E0307"],
+      "evidence": [
+        {"claim_type": "contrary", "claim": "Field experiments at two sites in the Bolivian Altiplano suggest that, under the experimental conditions, frost mitigation or higher yields from raised fields might be observable only in exceptionally bad years.", "source_type": "primary", "url": "https://scielo.br/j/sa/a/mzDZQ4QZBNPTQHLs3XYb5yJ/?lang=en", "locator": "abstract and discussion passages (Scientia Agricola 63(5), 2006)"}
+      ],
+      "searches": [
+        {"query": "waru waru raised fields yields net returns labour cost multi-year evaluation Titicaca frost flood economic analysis", "coverage": "First page read as summaries; one field study opened; no multi-year net-return study surfaced", "limitations": "Spanish-language search not run"}
+      ],
+      "scores": {"impact": 2, "change": 1, "gap": 2, "evidence": 3, "feasibility": 2, "affordability": 3, "access": 2, "transfer": 2, "confidence": "low", "justification": "The trials read weaken the early yield claims and the labour and funding barriers are not shown to have changed."}
+    },
+    {
+      "id": "048",
+      "status": "Rediscovered",
+      "reason": "The recipe was lost and research groups and a company are now pursuing its durability and self-healing features. The popular claim that it is stronger than modern concrete is wrong for compressive strength.",
+      "summary": "Roman harbour concrete used volcanic ash and lime set in seawater, and new minerals kept growing inside it at ambient temperature over long periods. It has less compressive strength than typical Portland cement concrete, but its durability has prompted current research. Reproducing the marine behaviour with other materials is still open.",
+      "open_question": "Can a lime and volcanic-ash seawater mix made from non-Italian materials grow the reinforcing Al-tobermorite at ambient temperature within a practical test period?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0321", "E0322", "E0323", "E0324", "E0325", "E0326"],
+      "evidence": [
+        {"claim_type": "history", "claim": "Microdiffraction of Roman harbour concrete indicates multiple pathways to phillipsite and Al-tobermorite crystallization at ambient seawater and surface temperatures, driven by alkaline pore fluids reacting with Campi Flegrei ash.", "source_type": "primary", "url": "https://escholarship.org/uc/item/881113j7", "locator": "abstract only (Jackson et al., American Mineralogist 102, 2017)"}
+      ],
+      "searches": [
+        {"query": "Al-tobermorite crystallization ambient temperature seawater lime volcanic ash mortar experiment non-Italian pozzolan", "coverage": "First page read as summaries; one abstract opened; no non-Italian ambient-growth experiment surfaced", "limitations": "Recent laboratory literature not searched systematically"}
+      ],
+      "scores": {"impact": 3, "change": 2, "gap": 2, "evidence": 3, "feasibility": 2, "affordability": 2, "access": 2, "transfer": 2, "confidence": "low", "justification": "The field is very active and ancient growth took an unknown time, so a practical test period may not be achievable."}
+    },
+    {
+      "id": "050",
+      "status": "Rediscovered",
+      "reason": "Lime-based mortars lost mainstream ground to Portland cement from the late 19th century and have been revived for conservation, where a RILEM committee has reassessed them. One earlier study already reports that dry curing cuts lime-pozzolan strength, which narrows the open question.",
+      "summary": "Lime mortars, with or without pozzolans, were used long before Portland cement, which sets faster and stronger. Damage from incompatible repairs renewed interest, and lime-based mortars are now accepted for restoration. Dry curing can halt the hydration reactions; a test for damage under continuously dry conditions was still lacking in 2022.",
+      "open_question": "What test predicts damage to lime-pozzolan mortars under continuously dry service conditions, and how large is the loss for pozzolans of low and high reactivity?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0332", "E0333", "E0334", "E0335", "E0336", "E0337"],
+      "evidence": [
+        {"claim_type": "performance", "claim": "Competition between hydration and carbonation can occur in lime-pozzolana mortars with a low-reactivity pozzolan; curing under dry conditions does not sufficiently increase their strength.", "source_type": "primary", "url": "https://www.scientific.net/AMR.133-134.241", "locator": "abstract only (Advanced Materials Research vols. 133-134)"}
+      ],
+      "searches": [
+        {"query": "lime-pozzolan mortar carbonation competes with pozzolanic reaction strength curing humidity 2024 study durability dry conditions", "coverage": "First page read as summaries", "limitations": "The 2021 review returned a server error and was not read"},
+        {"query": "lime-pozzolan mortar hydration carbonation competition dry curing strength loss 2025 study no standard test durability", "coverage": "First page read as summaries; one abstract opened", "limitations": "No source on a newer test method surfaced"}
+      ],
+      "scores": {"impact": 2, "change": 2, "gap": 3, "evidence": 2, "feasibility": 2, "affordability": 3, "access": 2, "transfer": 2, "confidence": "low", "justification": "The 2022 committee report says there is still no adequate test, but newer test work was not searched in depth."}
+    },
+    {
+      "id": "051",
+      "status": "Rediscovered",
+      "reason": "Commercial Guastavino vaulting ended in the 1960s, and research groups are now reassessing tile and earthen vaulted floors for cost, embodied carbon and seismic safety.",
+      "summary": "The Guastavino Company built thousands of thin tile vaults and ran its last contract in 1962; a 2024 paper gives rising labour costs and concrete slabs as the causes. MIT researchers and the Block Research Group are among those studying low-carbon vaulted floors, and a Cambridge project is studying the seismic behaviour of tile vaults.",
+      "open_question": "Do the proposed unreinforced earthen vaulted floors stay safe under physical seismic testing?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0338", "E0339", "E0340", "E0341", "E0342", "E0343", "E0344"],
+      "evidence": [
+        {"claim_type": "current_activity", "claim": "A University of Cambridge project says there is a lack of knowledge about the seismic behaviour of tile vaults and sets out to study it with computational and experimental modelling.", "source_type": "primary", "url": "https://trimble-fund.eng.cam.ac.uk/Trimble2019/seismic_performance", "locator": "project description page (2019 programme); no results"}
+      ],
+      "searches": [
+        {"query": "earthen tile vault floor shaking table seismic test unreinforced compressed earth block vaulted floor 2025 2026", "coverage": "First page read as summaries; one project page opened; no shake-table result for a vaulted floor surfaced", "limitations": "Outputs of the Cambridge project not traced"}
+      ],
+      "scores": {"impact": 3, "change": 2, "gap": 2, "evidence": 2, "feasibility": 1, "affordability": 2, "access": 2, "transfer": 3, "confidence": "low", "justification": "Seismic safety is a stated gap, but a Cambridge project has been working on it since about 2019 and its results were not traced; testing needs a shake table."}
+    },
+    {
+      "id": "052",
+      "status": "Rediscovered",
+      "reason": "The system did not become established, reportedly because assembly was slow and analysis demanding, and several groups now rework it with new joints, prefabrication, finite-element models and load tests.",
+      "summary": "Friedrich Zollinger's 1920s lamella roof used short standard boards and much less timber than ordinary roofs, but had many low-stiffness joints and slow assembly. It is being actively revisited. HTWK Leipzig and partners load-tested prefabricated shell elements and report that earlier models significantly overestimated what the lamellas carry.",
+      "open_question": "Can a re-calibrated model predict the tested behaviour of prefabricated Zollinger elements without lamella-to-lamella contact, including at other spans and under half-sided load?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0345", "E0346", "E0347", "E0348", "E0350"],
+      "evidence": [
+        {"claim_type": "performance", "claim": "Three large curved shell elements in four design variants were loaded in a test stand; the results show the load-bearing effect of the lamellas was significantly overestimated in previous model assumptions.", "source_type": "primary", "url": "https://app.iass2024.org/files/IASS_2024_Paper_541.pdf", "locator": "abstract (IASS 2024 paper 541)"},
+        {"claim_type": "current_activity", "claim": "The same paper concludes that variants without contact between lamellas need further investigation and that transfer to other system parameters must be checked.", "source_type": "primary", "url": "https://app.iass2024.org/files/IASS_2024_Paper_541.pdf", "locator": "section 6, summary and outlook"}
+      ],
+      "searches": [
+        {"query": "Zollinger lamella roof physical load test prefabricated elements experimental validation finite element 2025 2026", "coverage": "First page read as summaries", "limitations": "No 2025-2026 result surfaced"},
+        {"query": "\"Zollinger\" lamella shell elements load test HTWK Leipzig 2025 results physical testing prefabricated timber roof", "coverage": "First page read as summaries; the 2024 paper re-opened", "limitations": "The ribbed-shell load-test article record could not be fetched"}
+      ],
+      "scores": {"impact": 2, "change": 2, "gap": 2, "evidence": 2, "feasibility": 2, "affordability": 2, "access": 2, "transfer": 2, "confidence": "low", "justification": "The first load tests exist, so only a narrower model-calibration gap remains, and the same groups are likely to pursue it."}
+    },
+    {
+      "id": "054",
+      "status": "Rediscovered",
+      "reason": "Reciprocal frames were used only patchily in the past and are now a broad research and building topic, including large-span timber work published in December 2025.",
+      "summary": "Short members supporting one another were sketched and built from the 13th century to span more than the available timber length. The history is fragmented, and modern work on geometry, joints, digital fabrication and redundancy is extensive, though whole-unit physical tests are not always done.",
+      "open_question": "Do the modelled advantages of the 2025 redundant reciprocal-frame configuration hold in a full-size roof load test?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0356", "E0357", "E0358", "E0359"],
+      "evidence": [
+        {"claim_type": "current_activity", "claim": "A 2022 study of salvaged-timber reciprocal units ran preliminary bending tests on single elements and says the entire unit or system still needs to be tested experimentally (a different design from the 2025 configuration).", "source_type": "primary", "url": "https://acris.aalto.fi/ws/portalfiles/portal/88423672/Ruan_et_al_IASS_APCS.pdf", "locator": "preliminary experiments and conclusions (Ruan, Filz and Fink, IASS 2022)"}
+      ],
+      "searches": [
+        {"query": "redundant reciprocal frame timber full-scale load test experimental 2025 2026", "coverage": "First page read as summaries; no full-scale test of the 2025 configuration surfaced", "limitations": "Summaries only"},
+        {"query": "experimental load test reciprocal frame timber roof full-size prototype redundancy member removal 2025", "coverage": "First page read as summaries; one paper opened", "limitations": "A 2026 dissertation on steel reciprocal structures was not read"}
+      ],
+      "scores": {"impact": 1, "change": 2, "gap": null, "evidence": 2, "feasibility": 1, "affordability": 2, "access": 2, "transfer": 2, "confidence": "low", "justification": "No source says the 2025 configuration lacks a test; the gap rests on search misses, so it is left blank."}
+    },
+    {
+      "id": "069",
+      "status": "Rediscovered",
+      "reason": "Ducted turbines stayed marginal and are still being researched and field tested, although the commercial obstacle (extra material and cost for less augmentation than hoped) has not been shown to be solved.",
+      "summary": "Model tests in the 1970s nearly doubled turbine power with a diffuser, but the company behind New Zealand's Vortec 7 wound up in 2001, calling the technology uneconomic. Research and small field tests continue; a 2018 review reported no commercially viable ducted turbine. Whether a duct can beat simply using a larger rotor on cost per kWh is open.",
+      "open_question": "Can any duct design give a lower levelised cost per kWh than simply enlarging the open rotor, once low-wind sites, shorter towers and smaller generators are counted?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0657", "E0658", "E0659", "E0660", "E0661", "E0662", "E0663", "E0664", "E0665", "E0666", "E0667"],
+      "evidence": [
+        {"claim_type": "contrary", "claim": "The preprint of the Clarkson study argues that a ducted turbine could still help by using lower wind speeds, a lower tower or a smaller generator for the same annual energy, without costing those options.", "source_type": "primary", "url": "https://wes.copernicus.org/preprints/wes-2017-54/wes-2017-54.pdf", "locator": "section 4.3, final considerations (discussion preprint)"}
+      ],
+      "searches": [
+        {"query": "ducted wind turbine levelized cost of energy compared with larger open rotor 2024 2025 techno-economic", "coverage": "First page read as summaries; one preprint opened; no 2024-2025 cost comparison surfaced", "limitations": "Subscription techno-economic papers not read"}
+      ],
+      "scores": {"impact": 2, "change": 1, "gap": 2, "evidence": 4, "feasibility": 3, "affordability": 2, "access": 4, "transfer": 2, "confidence": "medium", "justification": "Measured 1970s results and modern tests are public and the cost question is stated as open, but the material cost barrier still appears to hold."}
+    },
+    {
+      "id": "074",
+      "status": "Rediscovered",
+      "reason": "Pelamis failed in 2014 for want of further funding; its lessons were captured for later developers and hinged attenuators are still being pursued. Nothing read shows the cost-of-energy barrier has gone, and the Energy Technologies Institute said in 2015 that current attenuator technologies were unlikely to contribute significantly soon.",
+      "summary": "Pelamis was a jointed floating attenuator driving hydraulic generators, and the first offshore wave converter to feed a national grid. The company went into administration in November 2014; its own economic record says early yield and cost projections were far too optimistic. Its operating data are public and attenuator work continues with other designs.",
+      "open_question": "Which of the highest-ranked cost-reduction innovations from Pelamis's Energy Technologies Institute study have since been tested at sea by anyone?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0418", "E0419", "E0420", "E0421", "E0422", "E0423", "E0424", "E0425", "E0426", "E0427"],
+      "evidence": [
+        {"claim_type": "history", "claim": "The ETI WEC project narrowed a large set of options to approximately 60 innovations or adaptations for faster cost reduction and set out to rank them by expected impact.", "source_type": "primary", "url": "https://www.waveenergyscotland.co.uk/media/tygfq42q/economics-non-confidential-summary-report_c2.pdf", "locator": "section 4, ETI WEC models"},
+        {"claim_type": "contrary", "claim": "The ETI said on 25 February 2015 that even with aggressive cost reduction and innovation, current attenuator wave technologies were unlikely to make a significant contribution to the UK energy system in the coming years.", "source_type": "primary", "url": "https://politicshome.com/members/article/tidal-stream-energy-has-the-potential-to-compete-on-cost-with-other-low-carbon-sources-but-wave-energy-needs-radical-innovation", "locator": "article body (ETI partner content)"}
+      ],
+      "searches": [
+        {"query": "Wave Energy Scotland Pelamis innovations cost of energy reduction ETI study sea tested by later developers", "coverage": "First page read as summaries", "limitations": "No follow-up of individual innovations surfaced"},
+        {"query": "Energy Technologies Institute Pelamis cost of energy project innovations ranking report attenuator developers 2024 2025 Mocean sea trial hinged", "coverage": "First page read as summaries; the economics report and the ETI article opened", "limitations": "Later developers' reports not traced"}
+      ],
+      "scores": {"impact": 3, "change": 0, "gap": null, "evidence": 4, "feasibility": 4, "affordability": 3, "access": 4, "transfer": 2, "confidence": "medium", "justification": "Original operating and cost records are public, the barrier holds, and no source says the innovation follow-up is undone."}
+    },
+    {
+      "id": "075",
+      "status": "Rediscovered",
+      "reason": "The single Norwegian pilot was destroyed, with accounts differing on how, and planned follow-ons were not built; the overtopping-reservoir principle is now being pursued inside breakwaters.",
+      "summary": "Tapchan funnelled waves up a narrowing channel into a raised reservoir that drained through a turbine; one 350 kW plant was built at Toftestallen, Norway, in 1985. It needs an unusual coast, with small tides, deep water close in and somewhere to hold the reservoir. Newer overtopping designs share costs with breakwaters instead. No measured output was found.",
+      "open_question": "What annual energy did the Toftestallen Tapchan actually deliver while it operated?",
+      "revisit_trigger": "",
+      "catalog_link": "weak",
+      "prior_evidence": ["E0428", "E0429", "E0430", "E0431", "E0432", "E0433", "E0434", "E0435", "E0436"],
+      "evidence": [
+        {"claim_type": "contrary", "claim": "A visitors' description says two wave power plants were built on Kval\u00f8yni in 1985, ran for only a few years and were completely destroyed in winter storms.", "source_type": "retrospective", "url": "https://www.geocaching.com/geocache/GCKRTE", "locator": "cache description page; an amateur source"}
+      ],
+      "searches": [
+        {"query": "Toftestallen Tapchan 350 kW annual energy production measured output MWh Norwave", "coverage": "First page read as summaries; nothing on the plant surfaced", "limitations": "English-language terms"},
+        {"query": "Toftestallen b\u00f8lgekraftverk Tapchan 1985 kilerenne produksjon kWh \u00d8ygarden b\u00f8lgekraft", "coverage": "First page read as summaries; one amateur account opened", "limitations": "Norwegian archives not searched"},
+        {"query": "Mehlum TAPCHAN tapered channel wave power plant Toftestallen operating experience produced energy 1985-1991", "coverage": "First page read as summaries", "limitations": "Mehlum's 1986 chapter could not be opened"}
+      ],
+      "scores": {"impact": 1, "change": 1, "gap": null, "evidence": 1, "feasibility": 3, "affordability": 3, "access": 1, "transfer": 1, "confidence": "low", "justification": "No measured output was read and the accounts of the plant disagree; retrieving Norwegian records may not succeed."}
+    },
+    {
+      "id": "080",
+      "status": "Rediscovered",
+      "reason": "After a 1953 Tel Aviv operation it was reportedly not applied again until the 1980s, and landfill and urban mining have since become an active research field with EU-funded programmes. A review of 15 economic assessments says profitability claims cannot yet be made.",
+      "summary": "Landfill mining digs up buried waste to recover soil, materials, fuel or space, first documented in Tel Aviv in 1953 to obtain a soil amendment. Later research aims at resource recovery. A review of 15 economic assessments found mostly weak potential but says methods and data do not yet support a general profitability claim.",
+      "open_question": "At one surveyed old landfill, run at pilot scale, do recovered materials, fuel and reclaimed land cover the cost of excavation and processing?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0459", "E0460", "E0461", "E0462", "E0463", "E0464", "E0465", "E0466"],
+      "evidence": [
+        {"claim_type": "current_activity", "claim": "A review of 15 economic assessments found they mostly concluded that landfill mining has weak economic potential, but says the field is not yet in a position to make profitability claims and calls for well-planned pilot studies.", "source_type": "retrospective", "url": "https://repository.uantwerpen.be/docman/irua/d259aa/165758.pdf", "locator": "abstract and concluding section (Esguerra et al.)"}
+      ],
+      "searches": [
+        {"query": "enhanced landfill mining pilot excavation actual costs and revenues net profit case study results 2023 2024", "coverage": "First page read as summaries; one review opened", "limitations": "Cardiff and Southampton reports refused the fetch; no 2023-2024 actual figures surfaced"}
+      ],
+      "scores": {"impact": 2, "change": 1, "gap": 3, "evidence": 2, "feasibility": 1, "affordability": 1, "access": 2, "transfer": 3, "confidence": "medium", "justification": "A review states that real pilot data are missing, but filling the gap needs excavation at a real site and the field is active."}
+    },
+    {
+      "id": "098",
+      "status": "Rediscovered",
+      "reason": "The Bombardon was a wartime design destroyed by a gale far beyond its design sea; its underlying ideas (entrained water mass for a long natural period, compliant walls) are now pursued in floating-breakwater research.",
+      "summary": "Moored cruciform steel units sheltered the 1944 Mulberry harbours and halved wave height in moderate seas before a June gale broke them. Floating breakwaters remain an active field, including flexible and membrane designs; this pass found no modern re-test of the earlier flexible-sided, concrete-keeled prototype.",
+      "open_question": "Does a flexible-sided, heavy-keeled long-period breakwater like Lochner's first prototype, built with modern coated fabric, attenuate waves as well in a flume as a rigid design of similar material cost?",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "prior_evidence": ["E0574", "E0575", "E0576", "E0577", "E0578", "E0579", "E0580", "E0581"],
+      "evidence": [
+        {"claim_type": "current_activity", "claim": "A 2026 numerical study of flexible wave-dissipating structures on a floating breakwater cites earlier physical experiments comparing rigid and water-filled flexible breakwater models.", "source_type": "retrospective", "url": "https://www.mdpi.com/2077-1312/14/1/97", "locator": "abstract and introduction (J. Mar. Sci. Eng. 14, 97)"}
+      ],
+      "searches": [
+        {"query": "flexible membrane floating breakwater flume comparison rigid breakwater long-period waves Bombardon-type 2025", "coverage": "First page read as summaries; one paper opened; no Bombardon-type flume test surfaced", "limitations": "The earlier rigid-against-flexible experiments were not opened"}
+      ],
+      "scores": {"impact": 2, "change": 1, "gap": 1, "evidence": 4, "feasibility": 2, "affordability": 2, "access": 4, "transfer": 2, "confidence": "low", "justification": "The wartime measurements are excellent, but flexible floating breakwaters are actively studied and the specific re-test gap rests on search misses."}
+    }
+  ]
+}

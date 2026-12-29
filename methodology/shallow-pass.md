@@ -5,7 +5,7 @@ The shallow pass decides which leads deserve a closer look. It does not validate
 ## Questions for each lead
 
 1. What was built or demonstrated, where and when, and what performance was measured?
-2. Did it lapse? When, and what does a source say about why? Start the `cause` claim with the cause code from [inclusion.md](inclusion.md#stop-causes-and-what-to-check-for-each) and `stated` or `inferred`, for example `F stated: ...`.
+2. Did it lapse? When, and what does a source say about why? Start the `cause` claim with the cause code from [inclusion.md](inclusion.md#stop-causes-and-what-to-check-for-each) and a colon, for example `F: ...`. Do not write `stated` or `inferred`: `source_type` and `locator` already say how the cause is known, and [evidence-tiers.md](evidence-tiers.md) derives the tier from them. Rows from batches 11 to 18 keep the older `F stated:` form.
 3. Has that constraint changed?
 4. Who works on it now? Research, products, restoration programmes, patents if they surface.
 5. What is the narrowest open question that could be tested?
@@ -68,7 +68,7 @@ One reviewer per lead. Round 1 had an audit after the fact and no second reading
 ## Submitting a batch
 
 1. A lead must pass the gates in [inclusion.md](inclusion.md) before it gets a shallow pass. Round 1 leads predate that rubric.
-2. Write one JSON file per batch to `submissions/round-NN/batch-XX.json`, in the shape that the existing files use. Do not edit `data/*.csv` by hand and do not assign evidence IDs.
+2. Write one JSON file per batch to `submissions/round-NN/batch-XX.json`, in the shape that the existing files use, plus a top-level `model` with the exact model identifier (for example `claude-opus-5-5`). It is recorded as the reviewer, `<model>:batch-XX`. Do not edit `data/*.csv` by hand and do not assign evidence IDs.
 3. Run `scripts/import-batch.ps1 -Path <file> -CheckOnly` to validate it, then without `-CheckOnly` to append it to the tables.
 4. Run `scripts/check.ps1`, then `scripts/check-evidence.ps1` for the mechanical figure check, then `scripts/tier-causes.ps1` to rebuild the cause tiers and print the verified count.
 5. A second reviewer appends a row to `data/decisions.csv` only where they disagree. The latest row for a lead is its status.
