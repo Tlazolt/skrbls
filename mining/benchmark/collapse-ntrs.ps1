@@ -23,8 +23,8 @@ foreach ($c in (Import-Csv -Encoding UTF8 "$PSScriptRoot/controls.csv")) {
     }
     $bins += $mine
     $last = $mine[0]; $peak = $mine | Select-Object -Skip 1 | Sort-Object per_10000 -Descending | Select-Object -First 1
-    $x = if ($peak.per_10000) { [math]::Round($last.per_10000 / $peak.per_10000, 2) } else { '' }
-    $flag = $peak.records -ge $MinPeak -and $x -ne '' -and $x -lt $Ratio
+    $x = if ($peak.per_10000) { [math]::Round($last.per_10000 / $peak.per_10000, 2) } else { $null }
+    $flag = $peak.records -ge $MinPeak -and $null -ne $x -and $x -lt $Ratio
     $summary += [pscustomobject]@{ control = $c.control; kind = $c.kind; topic = $c.topic; peak_bin = "$($peak.from)-$($peak.to)"; peak_records = $peak.records; last_bin = "$($last.from)-$($last.to)"; last_records = $last.records; share_ratio = $x; flagged = $flag }
     Write-Output ('{0} {1,-38} peak {2}-{3} n={4,4}  last n={5,4}  ratio {6,5}  flagged {7}' -f $c.control, $c.topic, $peak.from, $peak.to, $peak.records, $last.records, $x, $flag)
 }
