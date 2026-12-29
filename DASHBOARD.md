@@ -1,23 +1,23 @@
 ﻿# Dashboard
 
-Generated 2026-12-28 by `scripts/make-dashboard.ps1`. Do not edit by hand; rerun the script after changing the CSVs.
+Generated 2026-12-29 by `scripts/make-dashboard.ps1`. Do not edit by hand; rerun the script after changing the CSVs.
 
 Priorities and open work: [ROADMAP.md](ROADMAP.md) and the [issues](https://github.com/Tlazolt/skrbls/issues).
 
 ## Catalog
 
-100 leads in [data/leads.csv](data/leads.csv); 100 have a status. 39 carry an open question.
+101 leads in [data/leads.csv](data/leads.csv); 101 have a status. 40 carry an open question.
 
 | Status | Leads |
 |---|---:|
 | Rediscovered | 57 |
 | Refuted | 36 |
 | Dormant | 6 |
-| Screened | 1 |
+| Screened | 2 |
 
 ## Top scored leads
 
-27 leads scored in full, 10 more in part. Highest first (0-100), ties included:
+27 leads scored in full, 11 more in part. Highest first (0-100), ties included:
 
 | Lead | Score | Confidence |
 |---|---:|---|
@@ -35,23 +35,23 @@ Priorities and open work: [ROADMAP.md](ROADMAP.md) and the [issues](https://gith
 |---|---|---|---|
 | S001 | C | A: "project was discontinued", run 2026-12-23 |  |
 | S002 | C | A: "awaits the development of", run 2026-12-23 |  |
-| S003 | C | A: "must await the development of", run 2026-12-23 |  |
+| S003 | B | A: "must await the development of", run 2026-12-23 |  |
 | S004 | B | B: NASA NTRS "was terminated", run 2026-12-24 | closed |
 | S005 | B | B: NASA NTRS "was terminated", run 2026-12-24 | HOLD |
 | S006 | B | B: NASA NTRS "program termination", run 2026-12-24 |  |
 
 ## Evidence and searches
 
-- 941 evidence rows; 16 checked by a second reader, 925 unchecked.
-- 374 searches logged in [data/searches.csv](data/searches.csv), plus 9 rows recording that no search was run.
+- 952 evidence rows; 16 checked by a second reader, 936 unchecked.
+- 381 searches logged in [data/searches.csv](data/searches.csv), plus 9 rows recording that no search was run.
 
 ## Why the work stopped
 
-Tiers derived by `scripts/tier-causes.ps1` into [data/cause_tiers.csv](data/cause_tiers.csv); rubric in [evidence-tiers.md](methodology/evidence-tiers.md). 64 leads have a stop to explain. **2 causes are verified** -- documented in a source from the time and checked by a second reader. 0 more are documented and waiting on that check. The table counts all leads, Refuted ones included.
+Tiers derived by `scripts/tier-causes.ps1` into [data/cause_tiers.csv](data/cause_tiers.csv); rubric in [evidence-tiers.md](methodology/evidence-tiers.md). 65 leads have a stop to explain. **2 causes are verified** -- documented in a source from the time and checked by a second reader. 0 more are documented and waiting on that check. The table counts all leads, Refuted ones included.
 
 | Tier | Leads |
 |---|---:|
-| secondary_reported | 65 |
+| secondary_reported | 66 |
 | not_established | 28 |
 | inferred | 4 |
 | primary_documented | 3 |

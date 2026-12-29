@@ -1,0 +1,142 @@
+{
+  "batch": "21",
+  "leads": [
+    {
+      "id": "101",
+      "status": "Screened",
+      "reason": "The history holds: the coupling test programme ended in May 1991 as the first coupling set went into the thermal-mismatch fixture. Two Promising conditions are missing. The report does not say why the programme was cancelled (cause secondary_reported: a later account says resupply cost more than most of the science spacecraft it would serve, and it speaks of the resupply plan as a whole, not this contract). No source read shows that this cost barrier has gone. The development seals also leaked far beyond specification when cold, so the result itself was not positive. The pass is limited to English web searches and two public indexes.",
+      "summary": "Moog built and Ball Aerospace was testing a coupling to refill satellites with superfluid helium in orbit. The programme was cancelled in May 1991 before cryogenic testing of the coupling began; only seal and valve development tests, two test fixtures and some room-temperature engagement cycles were completed. The SHOOT shuttle flight in 1993 moved superfluid helium between two dewars, but an astronaut-operable connector planned for a second flight had been dropped. Present coupler work found is for liquid oxygen and hydrogen, not superfluid helium.",
+      "open_question": "With flat, undamaged sealing surfaces and a realistic temperature gradient across the seal, does a separable face seal of the 1991 type meet its leak limit at about 2 K? The 1991 test had scratched seals, poorly levelled surfaces and no gradient, and the report asks for both to be corrected.",
+      "revisit_trigger": "",
+      "catalog_link": "ok",
+      "searches": [
+        {
+          "query": "superfluid helium on-orbit transfer cryogenic coupling servicing satellite space telescope helium replenishment coupler development",
+          "coverage": "WebSearch standard: 10 links, all on the 1980s and 1990s work (Moog 1989 paper, Hyatt 1991 report, SHOOT, a 2016 chapter on SHOOT). The Moog paper, the Hyatt report, the chapter and a NASA Goddard page were opened.",
+          "limitations": "No modern helium coupler surfaced. That does not show none exists."
+        },
+        {
+          "query": "cryogenic refueling coupler in-space propellant transfer NASA cryocoupler liquid hydrogen low leakage development 2023 2024 2025",
+          "coverage": "Search on the modern functional name. 10 links; opened the NASA article of 26 June 2026 on the L3Harris cryocoupler, the 2025 NASA transfer guidelines paper and a coupler patent (US 12030674).",
+          "limitations": "All of it concerns propellants. No leak-rate figures for the modern couplers were found."
+        },
+        {
+          "query": "SHOOT superfluid helium on-orbit transfer STS-57 results Moog coupling EVA \"helium\" \"coupler\" performance lessons resupply no longer planned",
+          "coverage": "10 links; opened the 1994 SHOOT flight abstract and read the 2016 chapter's introduction, operations and summary.",
+          "limitations": "The 1994 Cryogenics papers on the flight results were not opened. No statement on what became of the Moog hardware was found."
+        },
+        {
+          "query": "review on-orbit cryogenic refueling couplings disconnects valves technology status review 2018..2025 superfluid helium space telescope servicing cryogen replenishment",
+          "coverage": "Search for a recent review. Found the 2024 npj Microgravity review on cryogenic propellant management and the 2025 NASA guidelines paper. A word search of the review's full text found no use of coupler, disconnect or superfluid.",
+          "limitations": "The review was word-searched, not read in full. No review of helium servicing was found."
+        },
+        {
+          "query": "Ross \"Aerospace Coolers\" 50-year quest long-life cryogenic cooling in space stored cryogen dewars replaced mechanical cryocoolers superfluid helium missions",
+          "coverage": "Opened the 2015 course slides by the author of the 2007 chapter, which cites SHOOT.",
+          "limitations": "The 2007 chapter itself was not opened. The slides stop at 2015."
+        },
+        {
+          "query": "liquid helium refill in orbit servicing future space observatory sub-kelvin helium tanker 2015..2026 cryogen resupply concept cryocoupler helium leak test",
+          "coverage": "WebSearch extended: 10 links on past helium-cooled missions (Hitomi, Spitzer, AKARI), 1980s studies and SHOOT.",
+          "limitations": "No resupply concept after 2015 surfaced. Snippets only; none used as evidence."
+        },
+        {
+          "query": "superfluid helium user requirements on-orbit resupply AXAF SIRTF Astromag coupling cancelled cryocooler replaced \"helium\" resupply NASA early 1990s decision superfluid helium tanker SFHT terminated",
+          "coverage": "WebSearch extended, aimed at the cause. 10 links, including a 1988 tanker study under contract NAS 9-17852 that was not opened.",
+          "limitations": "No record from 1990-1993 giving a reason for the cancellation was found. NASA programme and budget records were not searched."
+        }
+      ],
+      "evidence": [
+        {
+          "claim_type": "interruption",
+          "claim": "The programme ran 'until its premature termination in May 1991' and 'was canceled just as the first coupling set - manufactured by MOOG Aerospace Group, Space Products Division - was installed in the thermal mismatch fixture for its first test sequence'. The report gives no reason: a word search of its text for fund, budget, cost and schedule found nothing.",
+          "source_type": "primary",
+          "url": "https://ntrs.nasa.gov/citations/19930002462",
+          "locator": "Hyatt 1991, NASA-CR-185681, Summary (report p.1) and Results, Conclusions and Recommendations (report p.2); text layer read"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "The candidate face seal 'almost met specifications for maximum allowable leak rate when tested at ambient temperature', but one data point at superfluid helium conditions 'suggests performance more than 7000 times worse than the maximum allowed'. The test had flaws: the test seal had two parallel depressions or scratches across the sealing surface, and the fixture's surfaces needed rework.",
+          "source_type": "primary",
+          "url": "https://ntrs.nasa.gov/citations/19930002462",
+          "locator": "Hyatt 1991, Development Test for Cryogenic Face Seals: Results and Recommendations (report pp.3-5); text layer read, page images not viewed"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "For the one flow-control ball and seal tested, leak limits were met at ambient and liquid nitrogen temperature, while liquid helium temperature and below 'resulted in leakage 20 or more times greater than the maximum allowed'. Twenty-five tests were run on this one assembly.",
+          "source_type": "primary",
+          "url": "https://ntrs.nasa.gov/citations/19930002462",
+          "locator": "Hyatt 1991, Development Test for Cryogenic Flow Control Valve Seal: Results and Conclusion (report pp.5-6); the text layer scrambles the word order of the quoted line, so check it against the page image"
+        },
+        {
+          "claim_type": "performance",
+          "claim": "Before cancellation the first coupling half went through room-temperature engagement cycles. The fourth cycle needed 21% more input torque than the first, and the gearbox lock failed after 4 1/2 of 5 planned cycles; a further 2 1/2 cycles followed the repair.",
+          "source_type": "primary",
+          "url": "https://ntrs.nasa.gov/citations/19930002462",
+          "locator": "Hyatt 1991, Experience with Hardware at Ball, Type I Coupling Half (report pp.28-29)"
+        },
+        {
+          "claim_type": "history",
+          "claim": "Moog's 1989 paper describes the design: a coupling for astronaut operation, readily adapted to robotic use, that must work at 1.8 Kelvin, with heat leak designed to be 'less than 1.0 Watt'. At that date the development units' parts were made and 'initial assembly and test is underway'.",
+          "source_type": "primary",
+          "url": "https://ntrs.nasa.gov/citations/19900009172",
+          "locator": "Superfluid Helium Orbital Resupply Coupling, May 1989, abstract, Thermal Leakage, Hardware Status (p.538) and Summary (p.539); OCR text; a design target, not a measurement"
+        },
+        {
+          "claim_type": "cause",
+          "claim": "E stated: a member of the SHOOT flight team writes that 'science missions would not be able to afford to resupply on orbit. In most cases the bill was higher than the original science spacecraft cost.' This explains the end of the resupply plan in general. It does not mention the Ball and Moog contract.",
+          "source_type": "retrospective",
+          "url": "https://inspirehep.net/files/49524722e8d4b647799761d48d18b63a",
+          "locator": "DiPirro 2016, chapter 4 in Cryostat Design (doi 10.1007/978-3-319-31150-0_4), section 4.1, p.97"
+        },
+        {
+          "claim_type": "interruption",
+          "claim": "A second flight, SHOOT-II, was to include an astronaut-compatible connector exercised on a spacewalk. After the Challenger loss the connector 'was dropped due to cost and schedule'. By the time of the flight 'the original purpose of helium resupply had disappeared'.",
+          "source_type": "retrospective",
+          "url": "https://inspirehep.net/files/49524722e8d4b647799761d48d18b63a",
+          "locator": "DiPirro 2016, section 4.1 (p.97) and section 4.8 Summary (p.115)"
+        },
+        {
+          "claim_type": "history",
+          "claim": "SHOOT flew on STS-57 in June 1993 and 'successfully demonstrated the handling and transfer of superfluid helium between two containers, called dewars, in low gravity'. So transfer was shown in orbit; mating a separable coupling in orbit was not part of that account.",
+          "source_type": "primary",
+          "url": "https://ntrs.nasa.gov/citations/19940014712",
+          "locator": "Shirron et al. 1994, full text of the record (abstract-length document)"
+        },
+        {
+          "claim_type": "contrary",
+          "claim": "Mechanical coolers did not simply end the use of stored helium. Slides on space cooling say long-life coolers were widely accepted by 2005, yet 'Stored cryogen systems continue for applications below 10K', listing Spitzer and Gravity Probe B with superfluid helium dewars.",
+          "source_type": "retrospective",
+          "url": "https://www.jlab.org/IR/Cryocooler_Fundamentals_Course_Notes/CEC-RGR_1_200dpi-final.pdf",
+          "locator": "Ross, course slides, June 2015, slide 34"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "NASA and L3Harris have tested a developmental 'cryocoupler' for refuelling with liquid hydrogen and oxygen, running liquid nitrogen at minus 321 degrees Fahrenheit through it. NASA's project manager says the couplers 'are very early in development' and that in-orbit cryogenic refuelling between two spacecraft 'has yet to be done'. Superfluid helium is not mentioned.",
+          "source_type": "primary",
+          "url": "https://www.nasa.gov/directorates/stmd/tech-demo-missions-program/cryogenic-fluid-management-cfm/nasa-tests-new-refuel-device-for-future-in-space-refueling-missions/",
+          "locator": "NASA article, 26 June 2026, full article"
+        },
+        {
+          "claim_type": "current_activity",
+          "claim": "A 2025 NASA guidelines paper has a section on cryocoupler construction and says couplers should be qualified with 'the expected working fluid to assess soft good friction and sealing performance at the operating temperature'. A word search of the paper found no mention of helium.",
+          "source_type": "primary",
+          "url": "https://ntrs.nasa.gov/citations/20250004625",
+          "locator": "Perrin et al., Guidelines for In-Space Cryogenic Propellant Transfer, draft paper, 2025, section Cryocoupler Construction"
+        }
+      ],
+      "scores": {
+        "impact": 1,
+        "change": null,
+        "gap": null,
+        "evidence": 3,
+        "feasibility": 2,
+        "affordability": 1,
+        "access": 4,
+        "transfer": 2,
+        "confidence": "low",
+        "justification": "Both original reports are public and carry measured leak results, but no source read says whether the cost barrier has moved or that the superfluid helium case is still missing, so change and gap are blank."
+      }
+    }
+  ]
+}
