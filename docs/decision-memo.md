@@ -41,6 +41,10 @@ gate-1 assessment as a clearly-labelled second layer.
 
 ## Q2. Worldwide abandonment, regional abandonment, or both? **(blocks registration)**
 
+**Decision (2026-12-30):** Adopted the memo recommendation — include **both**
+global and regional abandonment, record region as a field rather than a filter,
+and run the primary analysis on global non-development.
+
 **Recommendation: both, with region as a field rather than a filter — and the
 primary analysis run on global non-development.**
 
@@ -148,6 +152,14 @@ substitute for "language was the obstacle".
 
 ## Q6. Who is the independent human reviewer, and what is the defensible design if there is no second? **(blocks registration)**
 
+**Decision (2026-12-30):** No second human reviewer is currently available.
+Register openly as a **single-screener design** (an explicit departure from JBI
+dual screening) with deterministic Pass-1 rules (`scripts/screen1.py`), a
+blinded delayed self-audit sample to measure within-reader consistency, full
+public exclusion logs, and a strict verification cap: primary-source shelving
+reasons remain *single-reader extracted, pending independent verification*
+until a second human checks the quoted passage.
+
 **Revised advice, pending Duncan’s decision.** Seek two independent screeners
 at both stages. A 10% sample requires a second person and only measures agreement
 on that sample. With no second reader follow the single-person limitations
@@ -223,6 +235,20 @@ being filled in by inference.
 
 ## Q9. Are the funding, competing interests, authorship and institutional affiliation statements accurate? **(blocks registration)**
 
+**Decision (2026-12-30):** Confirmed by the principal researcher:
+- **Funding:** Unfunded independent personal project (begun during winter
+  break). If institutional library subscriptions or interlibrary loan are later
+  used to obtain full texts, that access will be acknowledged under resources
+  without implying institutional endorsement.
+- **Competing interests:** None (no financial or non-financial competing
+  interests; unrelated personal business entity omitted).
+- **Authorship:** Sole human author (`[Author Full Name]` placeholder in the
+  public repository; full legal name entered directly on OSF). AI assistance
+  (Anthropic Claude and other LLMs, with model/date logged) is disclosed in
+  Methods and never listed as an author.
+- **Institutional affiliation:** Independent researcher (no university
+  affiliation or endorsement claimed).
+
 **This cannot be answered for you, and the previous draft should not have tried.**
 
 It asserted "No funding. No conflicts of interest to declare." as settled fact.
@@ -247,6 +273,12 @@ until you write them. Do not submit with them as drafted.
 ---
 
 ## Q10. Would it be stronger to publish the historical evidence map independently of any later assessment of present-day relevance?
+
+**Decision (2026-12-30):** Adopted the memo recommendation — register and
+publish the **historical evidence map first** as Primary Objective 1 (standalone
+paper plus open index with DOI), and treat any present-day relevance assessment
+(Gate 1) as a separate, staged future objective requiring named subject-matter
+expertise.
 
 **Recommendation: yes. Publish the map first. This is my strongest
 recommendation in this memo.**
@@ -281,15 +313,15 @@ the index with its own DOI as soon as it exists, as `docs/scope.md` plans.
 
 ## Summary
 
-| # | Question | Recommendation | Blocks registration |
+| # | Question | Recommendation | Status / Blocks registration |
 | --- | --- | --- | --- |
-| 1 | One objective or two | Two, separate evidence standards | No |
-| 2 | Global or regional | Both; region a field; global primary | **Yes** |
-| 3 | Revived compounds | Separate group, used as validation | No |
-| 4 | Primary evidence required | Yes — already implemented | No |
-| 5 | Language hypothesis | Prespecified secondary question | No |
-| 6 | Independent reviewer | Name one, or register the fallback openly | **Yes** |
-| 7 | Work performed to date | Confirm the table above | No |
-| 8 | Expertise before relevance claims | Named adviser per compound; map needs none | No |
-| 9 | Funding, interests, authorship | Yours to confirm | **Yes** |
-| 10 | Publish the map separately | Yes — strongest recommendation here | No |
+| 1 | One objective or two | Two, separate evidence standards | Settled via Q10 (map primary, reassessment staged) |
+| 2 | Global or regional | Both; region a field; global primary | **Decided 2026-12-30** (include both; global primary) |
+| 3 | Revived compounds | Separate group, used as validation | Adopted (separate comparison/validation group) |
+| 4 | Primary evidence required | Yes — already implemented | Implemented |
+| 5 | Language hypothesis | Prespecified secondary question | Adopted |
+| 6 | Independent reviewer | Name one, or register the fallback openly | **Decided 2026-12-30** (solo screener + audit + verification cap) |
+| 7 | Work performed to date | Confirm the table above | Reflects repo state; 0 primary verified |
+| 8 | Expertise before relevance claims | Named adviser per compound; map needs none | Adopted (Gate 1 deferred to staged objective) |
+| 9 | Funding, interests, authorship | Yours to confirm | **Decided 2026-12-30** (unfunded, none, independent researcher, AI disclosed) |
+| 10 | Publish the map separately | Yes — strongest recommendation here | **Decided 2026-12-30** (yes, publish map first) |

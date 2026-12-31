@@ -1,11 +1,11 @@
 # OSF registration draft
 
-Working draft. No registration or DOI yet. The active [OSF schema](https://api.osf.io/v2/schemas/registrations/69cbc587cd7e8b69fa11ab52/) lists **Generalized Systematic Review Registration** (v6), with 61 required long-text answers and two optional uploads. These sections still need mapping to that form. [Public registrations receive a DOI](https://help.osf.io/article/330-registrations). PROSPERO currently excludes scoping reviews. See the dated checks and open decisions in [registration readiness](registration-readiness.md).
+Pre-registration summary draft (updated 2026-12-30). **The complete 61-block copy-paste submission for OSF Generalized Systematic Review Registration (v6) is in [docs/osf-v6-submission.md](osf-v6-submission.md).** No OSF registration or DOI has been minted yet. The active [OSF schema](https://api.osf.io/v2/schemas/registrations/69cbc587cd7e8b69fa11ab52/) lists **Generalized Systematic Review Registration** (v6), with 61 required long-text answers and two optional uploads. [Public registrations receive a DOI](https://help.osf.io/article/330-registrations). PROSPERO currently excludes scoping reviews. See the dated checks and settled decisions in [registration readiness](registration-readiness.md) and [decision memo](decision-memo.md).
 
 ## Title
 
-Shelved antibacterial compounds, 1909–1980: a scoping review of why development
-stopped and whether those reasons still hold
+Shelved antibacterial compounds, 1909–1980: a scoping review and historical
+evidence map of why development stopped
 
 ## Review type
 
@@ -37,16 +37,17 @@ doi:10.1038/s41598-017-17232-1).
 
 ## Objectives and review questions
 
-Primary: for antibacterial compounds first reported between 1909 and 1980 that
-did not reach sustained clinical use, what reason is recorded for development
-stopping, and does that reason still hold under present-day conditions?
+Primary (Paper 1 — Historical Evidence Map, per Q10 decision 2026-12-30): for
+antibacterial compounds first reported between 1909 and 1980 that did not reach
+sustained clinical use (globally, or in a specified region), what reason is
+documented in primary historical sources for development stopping or never
+beginning, and what is the state of the documentary evidence underlying each
+account?
 
-These are **two questions with different evidence standards**. The historical
-mapping is answerable from the literature by this team. The present-day
-assessment requires subject-matter expertise in antimicrobial pharmacology that
-this team does not currently have. Whether they remain one review or become two
-is an open decision (`docs/decision-memo.md` Q1, Q10); the registration will
-state the answer before submission.
+Staged future objective (separate from Paper 1): whether a documented historical
+blocker still holds under present-day conditions. This requires named
+subject-matter expertise in antimicrobial pharmacology/clinical medicine and is
+deferred to a subsequent study so that Paper 1 stands on its own.
 
 Secondary:
 1. How often is no reason recorded at all, and how often did we simply fail to
@@ -69,9 +70,10 @@ Secondary:
   window applies to the first published report of antibacterial activity; source
   documents may be of any date.
 
-Whether the review concerns global discontinuation, regional discontinuation or
-both is unresolved and is the most consequential open decision. Rows whose
-eligibility turns on it are held out of every denominator until it is answered.
+**Global vs. regional scope (Q2 decision 2026-12-30):** Both global and regional
+discontinuation are included, with region recorded as a structured field rather
+than a filter. **Global non-development** is the primary analytic denominator;
+region-specific non-development is reported in a separate secondary stratum.
 
 ## Eligibility criteria
 
@@ -211,16 +213,15 @@ reason" are different findings and are counted separately.
 
 ## Reviewer roles and responsibilities
 
-**To be completed before submission — see decision memo Q6 and Q9.** Confirm the actual contributors and their roles.
+Confirmed 2026-12-30 (see `docs/decision-memo.md` Q6 and Q9):
 
 | Role | Who | Responsibility |
 | --- | --- | --- |
-| Principal researcher | Duncan (confirm full name and affiliation) | Protocol, eligibility decisions, final gate judgments, guarantor |
-| Second reviewer | **not yet identified** | Independent screening and primary-source checks, subject to staffing |
-| Third reviewer / adjudicator | **not yet identified** | Resolves disagreement between the first two |
-| Subject-matter adviser | **not yet identified** | Gate 1 present-day judgments (see Q8) |
+| Principal researcher | `[Author Full Name]` (Independent Researcher; full legal name entered on OSF) | Protocol, eligibility decisions, screening, primary-source extraction, guarantor |
+| Second reviewer | **None currently staffed** (solo-screener design registered openly) | If recruited later: independent audit/verification of primary quotations and codes |
+| Subject-matter adviser | **Deferred to staged future objective** (not required for Paper 1 historical map) | Gate 1 present-day judgments only (see Q8, Q10) |
 
-**Staffing pending.** One reviewer is currently available. Seek independent dual screening at both stages. Resolve disagreements by consensus or an agreed third reader. A limited audit or a solo repeat must be disclosed as a departure from JBI. Without independent verification leave primary claims pending. Finalize the design and roles before registration.
+**Solo-screener design (explicit departure from JBI dual screening).** One human reviewer is currently available. No independent inter-rater agreement statistic is claimed. Auditability relies on: (1) deterministic Pass-1 rules (`scripts/screen1.py`), (2) a stratified Pass-1 exclusion audit (`docs/screening-validation.md`), (3) a delayed blinded solo repeat screen at Pass 2 (10% or up to 200 records after a 14-day washout, reported strictly as within-reader consistency), (4) full public exclusion logs, and (5) a strict verification cap keeping primary-source claims marked *single-reader extracted, pending independent verification* until a second human checks the quoted passage.
 
 ## Role and limits of AI assistance
 
@@ -352,8 +353,8 @@ are kept out of the public repository for the same reason.
 
 ## Funding and competing interests
 
-**To be confirmed before submission — see decision memo Q9.** The previous draft
-stated "No funding. No conflicts of interest to declare." as settled fact. The
-principal researcher must confirm, in their own words, that this is accurate,
-along with authorship and institutional affiliation. These statements are
-personal declarations and cannot be drafted on someone's behalf.
+Confirmed 2026-12-30 (see `docs/decision-memo.md` Q9):
+- **Funding:** Unfunded independent personal project (begun during winter break, December 2026). If institutional library subscriptions or interlibrary loan are later used to retrieve paywalled historical full texts, that access will be acknowledged under resources without implying institutional endorsement.
+- **Competing interests:** None (no financial or non-financial competing interests).
+- **Affiliation:** Independent Researcher (no university affiliation or unrelated business entity claimed).
+- **AI disclosure:** AI assistance (Anthropic Claude and other LLMs, logged with model and date) is disclosed transparently in Methods and never credited as an author.

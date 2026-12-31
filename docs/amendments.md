@@ -100,6 +100,16 @@ screening occurred. The preliminary prior-review search is separate.
 
 Rules 2.1 add the hyphenated Gramicidin-S form after a reproducible false exclusion. On the same 16 fixtures, kept counts changed from 10 to 11. No corpus run.
 
+### 2026-12-30 — Principal researcher decisions (Q2, Q6, Q9, Q10) and OSF v6 mapping
+
+Pre-registration decisions recorded before OSF submission:
+
+- **Q2 (scope & denominators):** Include both global and regional abandonment; record region as a field rather than a filter, with global non-development as the primary denominator.
+- **Q6 (reviewer staffing):** Register openly as a single-screener design (explicit departure from JBI dual screening) using deterministic Pass-1 rules (`scripts/screen1.py`), blinded delayed repeat self-audit for within-reader consistency, full public exclusion logs, and a verification cap keeping primary-source reasons marked *single-reader extracted, pending independent verification* until a second human checks the quoted passage.
+- **Q9 (declarations):** Unfunded independent personal project; no competing financial or non-financial interests; affiliation listed as Independent Researcher (no university affiliation or unrelated business entity claimed; any future institutional library/ILL access acknowledged under resources without implying endorsement); AI assistance disclosed in Methods and never credited as an author.
+- **Q10 (staging):** Primary Objective 1 is the historical evidence map and open bibliographic index (published first as a standalone contribution); present-day relevance reassessment (Gate 1) is registered as a separate, staged future objective requiring named subject-matter expertise.
+- **OSF v6 submission draft:** Mapped all 61 required long-text blocks (and 2 optional file inputs) of OSF Generalized Systematic Review Registration v6 into `docs/osf-v6-submission.md`.
+
 ## Post-registration deviations
 
 None. This section stays empty until an OSF registration exists, and every entry

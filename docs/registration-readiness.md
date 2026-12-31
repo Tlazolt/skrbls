@@ -1,9 +1,10 @@
-# Registration readiness • 2026-12-22
+# Registration readiness • updated 2026-12-30
 
-**Hold for methods and authorship decisions. A positive result is not a prerequisite.**
-Register before formal selection once a feasibility check shows the team can
-distinguish documented cessation, missing reasons and missing sources. Report
-the pilot separately, even if the final review also finds zero verified reasons.
+**Ready for researcher final review and OSF submission.** The blocking
+decisions (Q2, Q6, Q9, Q10) were settled on 2026-12-30 and mapped across all
+61 required OSF v6 long-text blocks in [docs/osf-v6-submission.md](osf-v6-submission.md).
+A positive result is not a prerequisite: report the pilot separately, even if
+the final review also finds zero independently verified reasons.
 
 ## Ready
 
@@ -12,13 +13,12 @@ the pilot separately, even if the final review also finds zero verified reasons.
 - [x] Pilot history, provisional class counts and zero documented reasons disclosed. Targeted [prior-review screen](prior-review-search.md) completed at metadata level.
 - [x] [PRISMA-ScR](https://www.prisma-statement.org/scoping) protocol-stage cross-check. Items 1, 3–4 identify review type, rationale and questions. Item 5 will need the actual registration link. Items 6–13 require the methods work below. Item 2 and items 14–21 belong to the finished report. Appraisal items 12 and 16 are optional, but describe any appraisal performed. Item 22 needs a confirmed funding declaration.
 
-## Requires researcher decision
+## Researcher decisions (settled 2026-12-30)
 
-- [ ] Approve scope, analytical unit and denominators (Q1–Q3). Reconcile the global definition with regional cases and choose compound or programme keys. Resolve pending rows or keep out. Set a pilot rescreening policy. Separate historical mapping from the proposed later assessment unless its expertise and methods are secured.
-- [ ] Confirm primary-source standard, multiple reasons and unknowns, descriptive language question and overlap between publications and programmes (Q4–Q5). No causal conclusion about abandonment from abandoned cases alone.
-- [ ] Confirm reviewer capacity, independence, reconciliation and who checks primary quotations (Q6). Confirm actual prior work, dates, funding, authors, affiliations and conflicts including overlapping authorships (Q7, Q9).
-- [ ] Confirm the sources, cutoffs, grey literature scope, contact policy, sampling plan and disposition of unavailable records. Reconcile provisional watchlist and criteria before freezing.
-- [ ] Q8 blocks only a present-day conclusion. Q10 publication sequence can wait once the registered objectives are settled.
+- [x] **Q1 / Q2 / Q3 / Q10 — Scope, denominators, and staging:** Historical evidence map registered as Primary Objective 1 (standalone paper + open index); present-day relevance reassessment (Gate 1) separated into a staged future objective requiring named expertise. Both global and regional abandonment included, with region as a field and global non-development as the primary denominator. Revived comparators and out-of-window controls reported separately; no pilot row enters a formal denominator without rescreening.
+- [x] **Q4 / Q5 — Evidence standard and language question:** Primary-source standard enforced (`primary_documented` only); multiple contributing reasons and explicit missingness categories retained; language barrier prespecified as a descriptive secondary question (`LANG` requires affirmative historical evidence).
+- [x] **Q6 / Q9 — Staffing and personal declarations:** Single human screener registered openly as a departure from JBI dual screening (deterministic Pass 1, blinded delayed self-audit, open exclusion logs, and strict verification cap leaving primary-source claims *pending independent verification* until a second human checks the passage). Unfunded independent personal project; Independent Researcher affiliation (no university affiliation or unrelated LLC); no competing interests; AI assistance disclosed in Methods.
+- [x] **OSF v6 61-block crosswalk:** All 61 required long-text blocks drafted in [docs/osf-v6-submission.md](osf-v6-submission.md) against the live OSF v6 schema (`69cbc587cd7e8b69fa11ab52`). Confirm author legal name and submission date directly in the OSF form before clicking Register.
 
 ## Requires independent verification
 
