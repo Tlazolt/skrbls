@@ -2,15 +2,14 @@
 
 - **OSF Schema:** Generalized Systematic Review Registration, version 6 (`69cbc587cd7e8b69fa11ab52`)
 - **Structure:** 61 required long-text blocks + 2 optional file uploads across 5 pages
-- **Status:** Ready for researcher final check and paste into OSF (not yet submitted; no DOI assigned yet)
-- **Before clicking Register on OSF:** Replace `[Author Full Name]` in the OSF contributor/metadata form (and in blocks #14–#16 if needed) and verify the actual submission date in block #4.
+- **Status:** Registered publicly on OSF (`2027-01-02T07:18:48Z` UTC / `2027-01-01` PST) — DOI: [10.17605/OSF.IO/5A4NM](https://doi.org/10.17605/OSF.IO/5A4NM) ([https://osf.io/5a4nm/](https://osf.io/5a4nm/)).
 
 ---
 
 ## Metadata (OSF Registration Form Header)
 
 - **Title:** Shelved antibacterial compounds, 1909–1980: a scoping review and historical evidence map of why development stopped
-- **Contributors / Author:** `[Author Full Name]` (Principal Researcher, Guarantor)
+- **Contributors / Author:** `Duncan Lawrence` (Principal Researcher, Guarantor)
 - **Affiliation:** Independent Researcher
 - **License:** CC-BY 4.0 (recommended for open protocol and dataset)
 - **Project Repository:** `https://github.com/Tlazolt/skrbls` (branch `screen-scaffold`)
@@ -98,7 +97,7 @@ Not applicable in the intervention-trial sense. The scoping review maps historic
 Unfunded independent personal research project (initiated during winter break, December 2026). No external grant, commercial sponsorship, or institutional funding was received. If institutional library subscriptions or interlibrary loan services are later used to obtain paywalled historical full texts, that access will be acknowledged in the final report without implying institutional sponsorship or endorsement.
 
 ### 15. Conflicts of interest (`376-36`)
-The author (`[Author Full Name]`, Independent Researcher) declares no financial or non-financial competing interests. The author has no pharmaceutical, biotechnology, or antimicrobial commercial affiliations, patents, or financial stakes in any compound examined.
+The author (`Duncan Lawrence`, Independent Researcher) declares no financial or non-financial competing interests. The author has no pharmaceutical, biotechnology, or antimicrobial commercial affiliations, patents, or financial stakes in any compound examined.
 
 ### 16. Overlapping authorships (`376-38`)
 None. The author has not authored any primary or secondary studies eligible for inclusion in this review (1909–1980 antibacterial literature or subsequent compound reviews).
@@ -198,10 +197,10 @@ Screening rules and decision procedures are codified in `docs/protocol.md`, `dat
 - Never tighten Pass-1 rules solely to reduce workload; any rule revision requires a new version number, `--follows` run linkage, and reporting of before-and-after counts.
 
 ### 33. Screener instructions file (`376-76`, optional upload)
-*Optional upload on OSF:* Upload `docs/protocol.md`, `data/screen_rules.json`, and `docs/screening-validation.md` from `https://github.com/Tlazolt/skrbls` (branch `screen-scaffold`).
+*Uploaded to OSF registration `5a4nm`:* `docs/protocol.md`, `data/screen_rules.json`, and `docs/screening-validation.md` from `https://github.com/Tlazolt/skrbls` (branch `screen-scaffold`).
 
 ### 34. Screening reliability (`376-78`)
-**Explicit departure from JBI dual screening (Q6 Decision):** One human reviewer (`[Author Full Name]`) is currently available; independent dual screening at Pass 2 and Pass 3 is not staffed. No inter-rater reliability statistic (e.g., Cohen's kappa) will be claimed unless a second independent human reviewer joins the project.
+**Explicit departure from JBI dual screening (Q6 Decision):** One human reviewer (`Duncan Lawrence`) is currently available; independent dual screening at Pass 2 and Pass 3 is not staffed. No inter-rater reliability statistic (e.g., Cohen's kappa) will be claimed unless a second independent human reviewer joins the project.
 
 To provide transparent auditability under a solo-screener design:
 1. Pass 1 is 100% deterministic and reproducible via versioned code (`scripts/screen1.py`).
@@ -253,7 +252,7 @@ Codified in `docs/protocol.md`, `data/reason_codes.csv`, and `data/evidence_stat
 - Non-English decision passages must be verified via a second translation route (e.g., independent translation tool + glossary check, or bilingual reader) before coding.
 
 ### 43. Extractor instructions file (`376-98`, optional upload)
-*Optional upload on OSF:* Upload `data/reason_codes.csv`, `data/evidence_states.csv`, and `scripts/validate.py` from `https://github.com/Tlazolt/skrbls` (branch `screen-scaffold`).
+*Uploaded to OSF registration `5a4nm`:* `data/reason_codes.csv`, `data/evidence_states.csv`, and `scripts/validate.py` from `https://github.com/Tlazolt/skrbls` (branch `screen-scaffold`).
 
 ### 44. Extractor masking (`376-100`)
 No blinding of bibliographic metadata or hypotheses during extraction; the sole extractor is also the protocol author. To mitigate confirmation bias, extraction requires verbatim quotations, explicit "what this quote does and does not establish" fields, strict controlled vocabularies enforced by `scripts/validate.py`, and separation of primary vs. secondary evidence tiers.

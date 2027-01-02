@@ -14,8 +14,13 @@ a problem if it is later described as prospective design. Everything after
 registration is a *post-registration deviation* and must be submitted to OSF as
 a registration update with a written justification.
 
-**Registration status: NOT YET REGISTERED.** No OSF registration exists. No DOI
-has been assigned. Nothing below is a post-registration deviation yet.
+**Registration status: REGISTERED on OSF.** Registered `2027-01-02T07:18:48Z` UTC
+(`2027-01-01` PST) under OSF Generalized Systematic Review Registration v6:
+[https://doi.org/10.17605/OSF.IO/5A4NM](https://doi.org/10.17605/OSF.IO/5A4NM)
+([osf.io/5a4nm](https://osf.io/5a4nm/)). Everything under *Pre-registration
+history* predates registration; any material protocol change from this point
+forward is a post-registration deviation recorded below with a matching OSF
+registration update.
 
 ---
 
@@ -109,6 +114,15 @@ Pre-registration decisions recorded before OSF submission:
 - **Q9 (declarations):** Unfunded independent personal project; no competing financial or non-financial interests; affiliation listed as Independent Researcher (no university affiliation or unrelated business entity claimed; any future institutional library/ILL access acknowledged under resources without implying endorsement); AI assistance disclosed in Methods and never credited as an author.
 - **Q10 (staging):** Primary Objective 1 is the historical evidence map and open bibliographic index (published first as a standalone contribution); present-day relevance reassessment (Gate 1) is registered as a separate, staged future objective requiring named subject-matter expertise.
 - **OSF v6 submission draft:** Mapped all 61 required long-text blocks (and 2 optional file inputs) of OSF Generalized Systematic Review Registration v6 into `docs/osf-v6-submission.md`.
+
+### 2027-01-02 UTC (2027-01-01 PST) — Public OSF registration minted
+
+Submitted and publicly approved OSF Generalized Systematic Review Registration
+v6 (`69cbc587cd7e8b69fa11ab52`):
+- **DOI:** [10.17605/OSF.IO/5A4NM](https://doi.org/10.17605/OSF.IO/5A4NM) ([osf.io/5a4nm](https://osf.io/5a4nm/))
+- **Timestamp:** `2027-01-02T07:18:48Z` UTC (`2027-01-01` PST)
+- **Author / License:** Duncan Lawrence (Independent Researcher), CC-BY 4.0
+- **Uploaded supporting files:** `docs/protocol.md`, `docs/screening-validation.md`, and `data/screen_rules.json` (Screening #33); `data/evidence_states.csv`, `data/reason_codes.csv`, and `scripts/validate.py` (Extraction #43).
 
 ## Post-registration deviations
 

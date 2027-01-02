@@ -1,6 +1,6 @@
 # Screening protocol
 
-**Status: pre-registration draft, revised after piloting.** This protocol was
+**Status: registered on OSF ([10.17605/OSF.IO/5A4NM](https://doi.org/10.17605/OSF.IO/5A4NM), 2027-01-02 UTC / 2027-01-01 PST), revised after piloting.** This protocol was
 not written before extraction started. A pilot of eighteen compounds was
 extracted first, and several decisions here — two reason codes, then a third, the
 1909–1980 window, the two-mode screen — were shaped by what that pilot found.
@@ -17,10 +17,12 @@ For antibacterial compounds reported between 1909 and 1980 and not developed
 into sustained clinical use: what reason is recorded for stopping, and does that
 reason still hold under present-day conditions?
 
-These are two questions with different evidence standards, and the decision on
-whether to keep them joined is open — see `docs/decision-memo.md` Q1 and Q10. The
-historical question is answerable from the literature. The present-day question
-needs subject-matter expertise this project does not have.
+These are two questions with different evidence standards. Per the Q10 decision
+(2026-12-30; `docs/decision-memo.md`), the historical evidence map is registered
+as Primary Objective 1 (Paper 1, standalone) and present-day reassessment is
+deferred to a separate staged future objective. The historical question is
+answerable from the literature. The present-day question needs subject-matter
+expertise this project does not have.
 
 The window opens at 1909, with Ehrlich's salvarsan — the first deliberately
 screened antimicrobial, and the start of the practice this review is searching

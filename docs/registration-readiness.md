@@ -1,10 +1,13 @@
-# Registration readiness • updated 2026-12-30
+# Registration readiness • registered 2027-01-02 UTC
 
-**Ready for researcher final review and OSF submission.** The blocking
-decisions (Q2, Q6, Q9, Q10) were settled on 2026-12-30 and mapped across all
-61 required OSF v6 long-text blocks in [docs/osf-v6-submission.md](osf-v6-submission.md).
-A positive result is not a prerequisite: report the pilot separately, even if
-the final review also finds zero independently verified reasons.
+**Registered on OSF.** Live public registration (`2027-01-02T07:18:48Z` UTC /
+`2027-01-01` PST, CC-BY 4.0): **[https://doi.org/10.17605/OSF.IO/5A4NM](https://doi.org/10.17605/OSF.IO/5A4NM)**
+([osf.io/5a4nm](https://osf.io/5a4nm/)). All 61 required OSF v6 long-text blocks
+and 6 supporting files are archived in [docs/osf-v6-submission.md](osf-v6-submission.md).
+PRISMA-ScR Item 5 (registration link) is now complete, and Stage 1 (corpus
+harvest) is unblocked. A positive result is not a prerequisite: report the pilot
+separately, even if the final review also finds zero independently verified
+reasons.
 
 ## Ready
 

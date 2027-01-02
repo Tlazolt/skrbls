@@ -1,6 +1,6 @@
-# OSF registration draft
+# OSF registration
 
-Pre-registration summary draft (updated 2026-12-30). **The complete 61-block copy-paste submission for OSF Generalized Systematic Review Registration (v6) is in [docs/osf-v6-submission.md](osf-v6-submission.md).** No OSF registration or DOI has been minted yet. The active [OSF schema](https://api.osf.io/v2/schemas/registrations/69cbc587cd7e8b69fa11ab52/) lists **Generalized Systematic Review Registration** (v6), with 61 required long-text answers and two optional uploads. [Public registrations receive a DOI](https://help.osf.io/article/330-registrations). PROSPERO currently excludes scoping reviews. See the dated checks and settled decisions in [registration readiness](registration-readiness.md) and [decision memo](decision-memo.md).
+**Registered on OSF** (`2027-01-02T07:18:48Z` UTC / `2027-01-01` PST) under the [OSF Generalized Systematic Review Registration v6 schema](https://api.osf.io/v2/schemas/registrations/69cbc587cd7e8b69fa11ab52/) (CC-BY 4.0): **[https://doi.org/10.17605/OSF.IO/5A4NM](https://doi.org/10.17605/OSF.IO/5A4NM)** ([osf.io/5a4nm](https://osf.io/5a4nm/)). **The archived 61-block text submitted to OSF is in [docs/osf-v6-submission.md](osf-v6-submission.md).** PROSPERO currently excludes scoping reviews. See the dated checks and settled decisions in [registration readiness](registration-readiness.md) and [decision memo](decision-memo.md).
 
 ## Title
 
@@ -217,7 +217,7 @@ Confirmed 2026-12-30 (see `docs/decision-memo.md` Q6 and Q9):
 
 | Role | Who | Responsibility |
 | --- | --- | --- |
-| Principal researcher | `[Author Full Name]` (Independent Researcher; full legal name entered on OSF) | Protocol, eligibility decisions, screening, primary-source extraction, guarantor |
+| Principal researcher | Duncan Lawrence (Independent Researcher) | Protocol, eligibility decisions, screening, primary-source extraction, guarantor |
 | Second reviewer | **None currently staffed** (solo-screener design registered openly) | If recruited later: independent audit/verification of primary quotations and codes |
 | Subject-matter adviser | **Deferred to staged future objective** (not required for Paper 1 historical map) | Gate 1 present-day judgments only (see Q8, Q10) |
 

@@ -194,7 +194,7 @@ done outside the repo — that matters for the registration's status section.
 | Corpus harvest | — | **Not started** |
 | Pass 1 on the corpus | — | **Not started** |
 | Validation set | — | **Not assembled** |
-| OSF registration | — | **Not submitted, no DOI** |
+| OSF registration | `https://doi.org/10.17605/OSF.IO/5A4NM` (`osf.io/5a4nm`) | **Registered 2027-01-02 UTC** |
 
 The thing to be most careful about: **no human has read a primary source and
 confirmed a shelving reason.** If that is wrong — if you have read any of these

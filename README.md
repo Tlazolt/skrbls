@@ -58,7 +58,8 @@ data/index/             the harvested pointer file (gitignored; rebuild it)
 data/screen_runs/       one directory per screening run, never overwritten
 
 docs/protocol.md        question, units, evidence states, criteria, gates
-docs/registration.md    the OSF registration draft (not yet submitted)
+docs/registration.md    the OSF registration summary (registered: 10.17605/OSF.IO/5A4NM)
+docs/osf-v6-submission.md  exact 61-block OSF v6 registration text (archived)
 docs/scope.md           real corpus counts, and what each stage costs
 docs/amendments.md      dated history of pilot work and protocol changes
 docs/citation-audit.md  every reference, audited row by row
@@ -134,8 +135,7 @@ version of record that travels with the repo.
 
 ## Status
 
-**Pilot extraction, revised after independent review. Not registered, not
-harvested, not screened.**
+**Registered on OSF ([10.17605/OSF.IO/5A4NM](https://doi.org/10.17605/OSF.IO/5A4NM), 2027-01-02 UTC / 2027-01-01 PST). Pilot revised after independent review; corpus not yet harvested or screened.**
 
 Eighteen compounds are seeded in the extraction table:
 
@@ -164,6 +164,7 @@ rather than stopped) — and `LANG` was added before registration, requiring a
 source that *states* language was a barrier rather than inferring it from the
 language column. `data/reason_codes.csv` is the authority for the count.
 
-Next: the open decisions in `docs/decision-memo.md`, which need the principal
-researcher rather than more code. `docs/registration-readiness.md` lists what is
-ready to register and what is not.
+Next: now that the protocol is registered on OSF
+([10.17605/OSF.IO/5A4NM](https://doi.org/10.17605/OSF.IO/5A4NM)), run Stage 1
+(`scripts/harvest.py` and `scripts/index_stats.py`) to freeze and summarize the
+PubMed metadata index.
